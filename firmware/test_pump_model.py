@@ -36,6 +36,33 @@ class SafetyContract(unittest.TestCase):
         self.assertFalse(self.p.command('START',0,False,True))
         self.assertFalse(self.p.command('START',0,True,False))
         self.assertFalse(self.p.relay)
+    def test_overdue_warning_cancels_start(self):
+        self.start(); self.p.tick(60)
+        self.assertFalse(self.p.relay); self.assertFalse(self.p.buzzer)
+        self.assertEqual(self.p.state, 'OFF')
+        self.assertTrue(self.p.command('START',61,True,True))
+    def test_slightly_late_tick_still_starts(self):
+        self.start(); self.p.tick(5.9); self.assertTrue(self.p.relay)
+    def test_late_start_boundary(self):
+        self.start(); self.p.tick(6); self.assertTrue(self.p.relay)
+        self.setUp(); self.start(); self.p.tick(6.001)
+        self.assertFalse(self.p.relay); self.assertEqual(self.p.state, 'OFF')
+    def test_stop_at_warning_deadline_wins(self):
+        self.start(); self.p.command('STOP',5,True,True); self.p.tick(5)
+        self.assertFalse(self.p.relay); self.assertEqual(self.p.state, 'OFF')
+    def test_override_at_warning_deadline_wins(self):
+        self.start(); self.p.mode(False); self.p.tick(5)
+        self.assertFalse(self.p.relay); self.assertFalse(self.p.buzzer)
+    def test_stop_and_override_at_run_deadline(self):
+        self.start(); self.p.tick(5)
+        self.p.command('STOP',1805,True,True); self.p.tick(1805); self.assertFalse(self.p.relay)
+        self.setUp(); self.start(); self.p.tick(5)
+        self.p.mode(False); self.p.tick(1805); self.assertFalse(self.p.relay)
+    def test_deadline_takes_effect_at_next_tick(self):
+        # Documents the model's tick semantics; firmware must enforce on the output path.
+        self.start(); self.p.tick(5); self.assertTrue(self.p.relay)
+        self.assertTrue(self.p.relay)  # no tick past 1805 yet
+        self.p.tick(1805); self.assertFalse(self.p.relay)
     def test_reboot_no_restart(self):
         self.start(); self.p.tick(5)
         self.p=Pump(); self.p.mode(True); self.p.tick(100); self.assertFalse(self.p.relay)
