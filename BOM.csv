@@ -1,0 +1,37 @@
+Reference,Description,Population,Notes
+U1,ESP32-C3 Super Mini,Base,"2 x 8 female, assumed 15.24 mm row spacing, USB up; verify physical board"
+J2,RA02 adapter / cable 2x8,Base,2x8 cable connector; NOT direct RA02B socket
+JP1,Signal mapping 2x11,Base,"2x11 header, 2.54mm; 11 signal shunts; column-major numbering"
+U3,MCP23S17-E/SP,Optional,28-pin narrow DIP 7.62 mm socket
+J3,Native left,Base,2.54 mm pitch unless specified; verify component lead pitch
+J14,Native right,Base,2.54 mm pitch unless specified; verify component lead pitch
+J4,Port B,Optional,2.54 mm pitch unless specified; verify component lead pitch
+J5,Port A,Optional,2.54 mm pitch unless specified; verify component lead pitch
+J6,SPI breakout,Base,2.54 mm pitch unless specified; verify component lead pitch
+J8,5V external input,Base,2.54 mm pitch unless specified; verify component lead pitch
+JP2,External 5V enable - REMOVE for USB,Base,External protected 5V enable; OPEN with USB connected
+F1,0.5-1A fuse (size to load),Required for external DC; not needed for USB only,"Required for external DC; radial 5.08mm pitch fuse/PTC; choose current rating after load test, provisional 0.5–1A"
+D2,1N5817 Schottky K pin 2,Required for external DC; not needed for USB only,"Required for external DC; 1N5817, DO-41, 7.62mm lead pitch; pin 1 anode, pin 2 cathode"
+J15,Case override dry contact,Optional,"Optional case dry-contact connector; 2.54mm pitch, pin 1 sense and pin 2 GND; secure harness"
+R6,10k override pullup,Optional,"Required with J15 override; 10k pull-up to MCU3V3, 5.08mm pitch"
+R7,1k override series,Optional,"Required with J15 override; 1k series resistor, 5.08mm pitch"
+C5,100uF 10V external bulk,Optional,"Optional external DC bulk capacitor 100uF >=10V, 5.08mm lead pitch; pin 1 positive, pin 2 GND"
+J9,Regulator IN GND OUT,Optional,2.54 mm pitch unless specified; verify component lead pitch
+JP3,3V3 source MCU SYS EXT,Base,2.54 mm pitch unless specified; verify component lead pitch
+JP4,Expander power enable,Optional,2.54 mm pitch unless specified; verify component lead pitch
+J10,Power breakout,Base,2.54 mm pitch unless specified; verify component lead pitch
+JP5,Power LED SYS LED GPIO,Base,2.54 mm pitch unless specified; verify component lead pitch
+R1,2.2k,Base,2.54 mm pitch unless specified; verify component lead pitch
+D1,Power LED,Base,"Mandatory power LED; pin 1 anode, pin 2 cathode, 2.54mm pitch"
+C1,100nF,Base,2.54 mm pitch unless specified; verify component lead pitch
+C2,100uF,Base,"100uF >=10V, 5.08mm pitch; pin 1 positive, pin 2 GND"
+C3,100nF,Optional,2.54 mm pitch unless specified; verify component lead pitch
+R2,10k,Base,2.54 mm pitch unless specified; verify component lead pitch
+R3,10k,Base,2.54 mm pitch unless specified; verify component lead pitch
+R4,10k,Optional,2.54 mm pitch unless specified; verify component lead pitch
+R5,10k,Optional,2.54 mm pitch unless specified; verify component lead pitch
+C4,10uF,Optional,2.54 mm pitch unless specified; verify component lead pitch
+J11,Expander interrupt B,Optional,2.54 mm pitch unless specified; verify component lead pitch
+J12,Isolated prototype grid,Optional,2.54 mm pitch unless specified; verify component lead pitch
+J13,Proto power,Optional,2.54 mm pitch unless specified; verify component lead pitch
+TP1,Power test points,Base,2.54 mm pitch unless specified; verify component lead pitch

@@ -1,0 +1,1 @@
+(sym_lib_table (version 7) (lib (name "LoRaFlex") (type "KiCad") (uri "${KIPRJMOD}/LoRaFlex.kicad_sym") (options "") (descr "Draft local symbols")))

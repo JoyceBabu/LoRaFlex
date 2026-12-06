@@ -1,0 +1,1 @@
+(fp_lib_table (version 7) (lib (name "LoRaFlex") (type "KiCad") (uri "${KIPRJMOD}/LoRaFlex.pretty") (options "") (descr "Draft local footprints")))

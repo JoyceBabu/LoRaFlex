@@ -1,0 +1,15 @@
+(version 1)
+(rule "Review minimum copper clearance"
+    (constraint clearance (min 0.20mm)))
+(rule "Review minimum track width"
+    (constraint track_width (min 0.25mm)))
+(rule "Review board edge clearance"
+    (constraint edge_clearance (min 0.50mm)))
+
+# These three PTH pads have explicit B.Cu ground tracks. Do not attach a redundant
+# isolated F.Cu pour to them. Retain the normal thermal policy on B.Cu and all
+# other pads. This is a copper-fill rule, not a DRC severity or exclusion.
+(rule "Back-routed ground pads - no front pour attachment"
+    (layer "F.Cu")
+    (condition "A.Type == 'Pad' && ((A.memberOfFootprint('U3') && A.Pad_Number == '10') || (A.memberOfFootprint('J2') && A.Pad_Number == '16') || (A.memberOfFootprint('J4') && A.Pad_Number == '2'))")
+    (constraint zone_connection none))

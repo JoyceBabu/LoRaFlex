@@ -1,0 +1,23 @@
+# Firmware requirements and reference implementation
+
+Use a shared configurable firmware core with application-specific policy. MicroPython is the current diagnostic environment; preserve the ability to integrate the existing application firmware. Do not claim a deployable implementation exists merely because reference tests pass.
+
+## Configuration and transport
+
+- Centralize board pins, shunt map, population flags and role configuration. Validate duplicate GPIO use, strapping/wake/ADC constraints, optional hardware and safe outputs before enabling peripherals. Default to safe OFF on invalid configuration.
+- Shared SPI must use mutually exclusive CS, correct mode/speed and reset handling. Probe SX1278 RegVersion (0x12), repeat reads and test reversible register readback. Optional MCP23S17 must be powered before SPI access; verify address, reset, direction, pull-ups and interrupts.
+- Bidirectional authenticated command/status protocol; use reviewed cryptographic primitives, unique device identities, secure provisioning and authenticated freshness. Define nonce/counter persistence and reboot behaviour to prevent replay; no home-grown encryption. Never commit secrets.
+- Explicit acknowledgements, bounded retries, deduplication, timeouts and state reconciliation. ACK of receipt is not evidence that an actuator physically changed state. STOP takes priority; stale START must never restart a pump. Document packet-loss and link-loss policy. Test rate/range within applicable radio regulations.
+- Keep application safety policy separate from transport and generic GPIO mapping. Configuration must not disable pump safety constraints.
+
+## Sleep
+
+Put radio into sleep before MCU deep sleep; set LEDs and peripherals inactive, verify retained GPIO states and prevent leakage/backfeed. Sleep with radio OFF cannot receive asynchronous packets. Use wake-capable native GPIO or a validated expander interrupt and/or timer. Preserve one or more suitable wake pins; verify actual C3 revision and MicroPython support. Do not sleep an active pump controller in a way that compromises STOP/interlock or timeout. Measure battery-side current, including converter, module LEDs and regulator; do not use chip-only sleep figures as board measurements. Battery life estimates must include active duty cycle and conversion efficiency.
+
+## Implementation entry points
+
+`firmware/board_config.py` defines the reference pump profile, SPI diagnostic settings, optional population flags and pin assignments. Verify shunts against CAD and the pin map; radio polling must be used if interrupt pins are reclaimed. Validate against the actual application driver. `board_selftest.py` is a bench diagnostic, not application firmware. `pump_model.py` and `test_pump_model.py` are a reference safety contract, not deployed logic or actual cryptography. `validate_pinmap.py` and `validate_source.py` establish internal consistency, not manufacturer pinout correctness.
+
+## Development and test rules
+
+Keep hardware access separate from pure state-machine logic. Use monotonic elapsed time with wrap-safe timing for deadlines. Test actual implementation as well as reference model, including boot, brownout, watchdog, malformed packets, retries, stale/replayed packets, conflicting commands, and optional peripherals absent. Hardware diagnostics must run with actuators disconnected. Use dummy loads and actual starter feedback in integration tests. Document upload instructions and test evidence; do not invent results.
