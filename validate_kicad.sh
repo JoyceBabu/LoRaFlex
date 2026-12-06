@@ -24,7 +24,7 @@ status=0
 help_text=$("$CLI" pcb drc --help 2>&1)
 refill=()
 if [[ "$help_text" == *--refill-zones* && "$help_text" == *--save-board* ]]; then
-  cp -n LoRaFlex.kicad_pcb kicad_checks/board-before-first-refill.kicad_pcb
+  [ -e kicad_checks/board-before-first-refill.kicad_pcb ] || cp LoRaFlex.kicad_pcb kicad_checks/board-before-first-refill.kicad_pcb
   refill=(--refill-zones --save-board)
 else
   if ! "$PYTHON" -c 'import sys;sys.path.insert(0,"firmware");from kicad_reader import load_sexpr,items;z=items(load_sexpr("LoRaFlex.kicad_pcb"),"zone");sys.exit(0 if len(z)==2 and all(items(q,"filled_polygon") for q in z) else 1)'; then
