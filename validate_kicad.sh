@@ -42,6 +42,7 @@ dirty=$(git status --porcelain --untracked-files=no 2>/dev/null | tr '\n' ';')
 dirty=${dirty:-none}
 kicad_version=$("$CLI" version 2>/dev/null | tail -1)
 snap_hash=pending
+script_hash=$(shasum -a 256 "$(basename "$0")" | cut -d" " -f1)
 work=
 
 finish() {
@@ -61,6 +62,7 @@ finish() {
     echo "Git HEAD:       $head"
     echo "Tracked changes vs HEAD: $dirty"
     echo "Snapshot SHA-256 (CAD, libraries, pin map, BOM, firmware): $snap_hash"
+    echo "Validation script SHA-256: $script_hash"
     echo "KiCad CLI:      $kicad_version"
     echo "Python:         $("$PYTHON" --version 2>&1)"
     echo
@@ -90,6 +92,15 @@ record() {  # record NAME EXIT_CODE
   if [ "$2" -eq 0 ]; then results+=("PASS  $1"); else results+=("FAIL  $1"); status=1; fi
 }
 
+check_report() {  # check_report NAME FILE REGEX... : report must exist and show every zero count
+  local name=$1 file=$2 re; shift 2
+  if [ ! -s "$file" ]; then results+=("FAIL  $name: report missing"); status=1; return; fi
+  for re in "$@"; do
+    if ! grep -Eq "$re" "$file"; then results+=("FAIL  $name: '$re' not found"); status=1; return; fi
+  done
+  results+=("PASS  $name")
+}
+
 # Host checks: file consistency and reference/unit tests, not manufacturer verification.
 for t in validate_pinmap.py validate_source.py test_pump_model.py test_zone_fill_check.py; do
   (cd "$snap/firmware" && "$PYTHON" "$t") >> "$run/host.log" 2>&1
@@ -99,11 +110,16 @@ done
 # Native checks on the snapshot exactly as it would be fabricated.
 "$CLI" sch erc --severity-all --exit-code-violations --output "$run/erc.rpt" "$snap/LoRaFlex.kicad_sch" >> "$run/native.log" 2>&1
 record 'native: ERC (all severities)' $?
-"$CLI" pcb drc --schematic-parity --severity-all --exit-code-violations --output "$run/drc.rpt" "$snap/LoRaFlex.kicad_pcb" >> "$run/native.log" 2>&1
+check_report 'native: ERC report shows zero messages' "$run/erc.rpt" 'ERC messages: 0 +Errors 0 +Warnings 0'
+"$CLI" pcb drc --schematic-parity --severity-all --exit-code-violations --output "$run/drc.rpt" "$snap/LoRaFlex.kicad_pcb" > "$run/drc.log" 2>&1
 record 'native: DRC with schematic parity (all severities)' $?
+check_report 'native: DRC report shows zero violations, unconnected pads and footprint errors' "$run/drc.rpt" \
+  'Found 0 DRC violations' 'Found 0 unconnected pads' 'Found 0 Footprint errors'
+check_report 'native: DRC output shows zero schematic parity issues' "$run/drc.log" 'Found 0 schematic parity issues'
 
 # Copper fill freshness: refill and save a second copy, then compare. Any
-# nonzero refill/save exit, or a board file that was not rewritten, fails.
+# nonzero refill/save exit, refilled-copy DRC violation, or a board file that was
+# not rewritten, fails.
 help_text=$("$CLI" pcb drc --help 2>&1)
 if [[ "$help_text" == *--refill-zones* && "$help_text" == *--save-board* ]]; then
   refill="$work/refill"
@@ -111,15 +127,18 @@ if [[ "$help_text" == *--refill-zones* && "$help_text" == *--save-board* ]]; the
   stamp="$work/before-refill"
   touch "$stamp"
   sleep 1  # make the rewritten board's modification time unambiguous
-  "$CLI" pcb drc --refill-zones --save-board --output "$run/drc-refill.rpt" "$refill/LoRaFlex.kicad_pcb" > "$run/zone_fill.log" 2>&1
+  "$CLI" pcb drc --refill-zones --save-board --severity-all --exit-code-violations --output "$run/drc-refill.rpt" "$refill/LoRaFlex.kicad_pcb" > "$run/zone_fill.log" 2>&1
   rc=$?
   if [ "$rc" -ne 0 ]; then
-    echo "Zone refill/save exited with status $rc." >> "$run/zone_fill.log"
+    # Either the refill/save failed or the refilled copy has DRC violations; both fail.
+    echo "Zone refill/save or refilled-copy DRC exited with status $rc." >> "$run/zone_fill.log"
     record 'native: zone refill and save of temporary copy' 1
   elif [ ! "$refill/LoRaFlex.kicad_pcb" -nt "$stamp" ]; then
     echo 'Zone refill reported success but did not rewrite the board file.' >> "$run/zone_fill.log"
     record 'native: zone refill and save of temporary copy' 1
   else
+    check_report 'native: refilled-copy DRC report shows zero violations and unconnected pads' "$run/drc-refill.rpt" \
+      'Found 0 DRC violations' 'Found 0 unconnected pads'
     (cd "$snap/firmware" && "$PYTHON" zone_fill_check.py "$snap/LoRaFlex.kicad_pcb" "$refill/LoRaFlex.kicad_pcb") >> "$run/zone_fill.log" 2>&1
     record 'native: copper fill matches a fresh refill' $?
   fi

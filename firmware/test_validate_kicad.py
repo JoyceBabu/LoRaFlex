@@ -30,6 +30,17 @@ NO_REFILL = '''#!/bin/bash
 if [ "$1 $2 $3" = "pcb drc --help" ]; then "{real}" pcb drc --help 2>&1 | grep -v -E 'refill-zones|save-board'; exit 0; fi
 exec "{real}" "$@"
 '''
+# Run the real ERC, then rewrite its report to show one error while exiting 0.
+ERC_REPORT_NONZERO = '''#!/bin/bash
+if [ "$1 $2" = "sch erc" ]; then
+  out=; prev=
+  for a in "$@"; do [ "$prev" = --output ] && out=$a; prev=$a; done
+  "{real}" "$@"
+  python3 -c "import sys; p=sys.argv[1]; t=open(p).read(); open(p,'w').write(t.replace('ERC messages: 0  Errors 0', 'ERC messages: 1  Errors 1'))" "$out"
+  exit 0
+fi
+exec "{real}" "$@"
+'''
 INTERRUPT = '''#!/bin/bash
 if [ "$1 $2" = "sch erc" ]; then kill -TERM $PPID; exit 1; fi
 exec "{real}" "$@"
@@ -94,6 +105,12 @@ class ValidatorFailures(unittest.TestCase):
         code, _, summary = self.run_validator(self.fake(NO_REFILL))
         self.assertEqual(code, 1)
         self.assertIn('UNVERIFIED', summary)
+
+    @unittest.skipUnless(REAL_CLI, 'KiCad CLI not available')
+    def test_nonzero_report_count_fails_despite_zero_exit(self):
+        code, _, summary = self.run_validator(self.fake(ERC_REPORT_NONZERO))
+        self.assertEqual(code, 1)
+        self.assertIn('FAIL  native: ERC report shows zero messages', summary)
 
     @unittest.skipUnless(REAL_CLI, 'KiCad CLI not available')
     def test_interrupted_run_is_incomplete(self):
