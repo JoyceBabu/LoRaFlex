@@ -19,6 +19,7 @@ Use `PIN_MAP.csv`, the schematic and `firmware/board_config.py` for the actual G
 - JP5 1–2 always-on LED, 2–3 programmable via the LED_CTL row; D1/R1 mandatory. C3's own LED may remain on. No dedicated peripheral power cutoff currently implemented.
 - Verify transient current capacity, rail voltage/ripple during TX, power sequencing, decoupling near each IC, fuse coordination, external cable protection and partial-power backfeed. Use external protected lithium charger/power path/converter; never apply raw cell to 3.3 V.
 - Relay coils, motor current and mains are external. Use compatible driver, flyback suppression and fail-OFF bias.
+- The warning sounder is an external module on an expander output with a default-OFF driver. Where warning feedback is fitted, a PC817 LED in series with the sounder pulls a free expander input low (internal pull-up) while current flows. Check the sounder voltage and current against the opto LED (about 1.2 V drop, 50 mA maximum; a 12 V sounder is preferred) and filter pulsed piezo current. Feedback cannot detect a shorted sounder or prove audibility.
 
 ## Footprints and RF release blockers
 

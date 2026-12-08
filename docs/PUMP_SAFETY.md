@@ -9,7 +9,8 @@ These are mandatory application requirements. The generic board is not a safety-
 | Boot, reset, brownout, power restoration | Remote output OFF; no automatic restart |
 | MCU reset, hang or flashing while a warning is active | The warning buzzer may stay on until firmware clears it at boot (accepted; see DECISIONS.md). START and PERMIT stay OFF; flashing only with the remote actuator path physically inhibited. |
 | Warning not verified | Expander fault, expander reset or loss of the commanded warning during the five seconds cancels the pending START; every START needs a verified OFF state and a fresh full warning. |
-| Fresh authenticated START in REMOTE | Five-second audible/visual warning before starting |
+| Warning silent (sounder, driver or wiring fault) | With warning current feedback fitted, feedback that does not follow every beep of the warning pattern cancels the pending START and reports a warning fault to the remote. Feedback proves current, not audibility. |
+| Fresh authenticated START in REMOTE | Five-second audible/visual warning before starting, sounded as a pulsed pattern |
 | STOP during warning or running | Cancel warning or stop immediately upon receipt; no intentional delay |
 | 30 minutes continuous remote operation | Automatic stop; duplicate START must not extend limit. 30 minutes is the maximum: application firmware stops at 29 minutes, timed conservatively from START assertion, and an independent external backstop must stop the pump at or before 30 minutes including its tolerance and contactor dropout. The reference model checks only the 30-minute maximum. |
 | Switch to LOCAL during warning/run | Independent hardware inhibit; cancel/stop remote run; report override |
@@ -29,4 +30,4 @@ Other pole operates an independent external remote-enable inhibit circuit. A tog
 
 ## Tests
 
-Test warning duration and immediate STOP, override during warning/run, disconnected sense wire, return to REMOTE, 30-minute timeout, duplicated START, stale/forged packets, reboot/brownout, failed radio/link and lost ACK. Test hardware interlock with MCU absent, hung or driver commanded ON. Start with dummy low-voltage load and verify actual feedback. Do not connect real pump until qualified review and installation-specific tests pass.
+Test warning duration and immediate STOP, MCU reset and hang mid-warning (warning clears at boot), disconnected sounder, open driver and feedback stuck high or low (START cancelled, fault reported), warning audibility at the installation, override during warning/run, disconnected sense wire, return to REMOTE, 30-minute timeout, duplicated START, stale/forged packets, reboot/brownout, failed radio/link and lost ACK. Test hardware interlock with MCU absent, hung or driver commanded ON. Start with dummy low-voltage load and verify actual feedback. Do not connect real pump until qualified review and installation-specific tests pass.
