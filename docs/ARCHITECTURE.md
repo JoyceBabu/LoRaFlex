@@ -10,7 +10,7 @@ Power: external regulated 5 V -> fuse -> Schottky -> manual source link -> MCU 5
 
 | Profile | Typical population | Notes |
 |---|---|---|
-| Basic radio | C3, radio adapter, mandatory power/protection/decoupling parts | C3 regulator only if adequate |
+| Basic radio | C3, Ra-02 breakout, mandatory power/protection/decoupling parts | C3 regulator only if adequate |
 | Pump remote | Basic + external buttons/LEDs, optional expander | Wake on button possible; status freshness policy needed |
 | Pump receiver | Basic + IN1 override sense, IN2 contactor feedback (JP6 on IN2, radio polled), expander for the warning buzzer, its current feedback and status, IO1 START / IO2 PERMIT to external default-OFF drivers and interlock | Continuous listen, fail-OFF |
 | Sensor node | Basic + sensor, optional battery and expander | Timed wake, measured current budget |

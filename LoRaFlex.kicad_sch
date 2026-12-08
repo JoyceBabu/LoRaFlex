@@ -38,7 +38,7 @@
 					)
 				)
 			)
-			(property "Footprint" "LoRaFlex:Part_C1"
+			(property "Footprint" "LoRaFlex:C_Disc_D3.0mm_W1.6mm_P2.50mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -153,7 +153,7 @@
 					)
 				)
 			)
-			(property "Footprint" "LoRaFlex:Part_C2"
+			(property "Footprint" "LoRaFlex:CP_Radial_D5.0mm_P2.50mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -384,7 +384,7 @@
 					)
 				)
 			)
-			(property "Footprint" "LoRaFlex:Part_C5"
+			(property "Footprint" "LoRaFlex:CP_Radial_D5.0mm_P2.50mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -614,7 +614,7 @@
 					)
 				)
 			)
-			(property "Footprint" "LoRaFlex:Part_D2"
+			(property "Footprint" "LoRaFlex:D_DO-41_SOD81_P7.62mm_Horizontal"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -729,7 +729,7 @@
 					)
 				)
 			)
-			(property "Footprint" "LoRaFlex:Part_F1"
+			(property "Footprint" "LoRaFlex:Fuse_Radial_P5.08mm_L7.5mm_W3.2mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -844,7 +844,7 @@
 					)
 				)
 			)
-			(property "Footprint" "LoRaFlex:Part_J10"
+			(property "Footprint" "LoRaFlex:PinHeader_1x03_P2.54mm_Vertical"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -977,7 +977,7 @@
 					)
 				)
 			)
-			(property "Footprint" "LoRaFlex:Part_J11"
+			(property "Footprint" "LoRaFlex:PinHeader_1x02_P2.54mm_Vertical"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1092,7 +1092,7 @@
 					)
 				)
 			)
-			(property "Footprint" "LoRaFlex:Part_J12"
+			(property "Footprint" "LoRaFlex:ProtoGrid_6x10_P2.54mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2251,7 +2251,7 @@
 					)
 				)
 			)
-			(property "Footprint" "LoRaFlex:Part_J13"
+			(property "Footprint" "LoRaFlex:PinHeader_1x03_P2.54mm_Vertical"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2384,7 +2384,7 @@
 					)
 				)
 			)
-			(property "Footprint" "LoRaFlex:Part_J14"
+			(property "Footprint" "LoRaFlex:PinHeader_1x08_P2.54mm_Vertical"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2598,7 +2598,7 @@
 					)
 				)
 			)
-			(property "Value" "RA02 adapter / cable 2x8"
+			(property "Value" "RA-02 breakout socket"
 				(at 0 13.97 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2608,7 +2608,7 @@
 					)
 				)
 			)
-			(property "Footprint" "LoRaFlex:Part_J2"
+			(property "Footprint" "LoRaFlex:Ra-02_Breakout_Socket_2x8_P2.54mm_Row25.4mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2975,7 +2975,7 @@
 					)
 				)
 			)
-			(property "Footprint" "LoRaFlex:Part_J3"
+			(property "Footprint" "LoRaFlex:PinHeader_1x08_P2.54mm_Vertical"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3716,7 +3716,7 @@
 					)
 				)
 			)
-			(property "Footprint" "LoRaFlex:Part_J6"
+			(property "Footprint" "LoRaFlex:PinHeader_1x05_P2.54mm_Vertical"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3885,7 +3885,7 @@
 					)
 				)
 			)
-			(property "Footprint" "LoRaFlex:Part_J8"
+			(property "Footprint" "LoRaFlex:JST_VH_B2P-VH_1x02_P3.96mm_Vertical"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4134,7 +4134,7 @@
 					)
 				)
 			)
-			(property "Footprint" "LoRaFlex:Part_JP2"
+			(property "Footprint" "LoRaFlex:PinHeader_1x02_P2.54mm_Vertical"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4249,7 +4249,7 @@
 					)
 				)
 			)
-			(property "Footprint" "LoRaFlex:Part_JP3"
+			(property "Footprint" "LoRaFlex:PinHeader_1x03_P2.54mm_Vertical"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4630,7 +4630,7 @@
 					)
 				)
 			)
-			(property "Footprint" "LoRaFlex:Part_R2"
+			(property "Footprint" "LoRaFlex:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4745,7 +4745,7 @@
 					)
 				)
 			)
-			(property "Footprint" "LoRaFlex:Part_R3"
+			(property "Footprint" "LoRaFlex:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4864,7 +4864,7 @@
 					)
 				)
 			)
-			(property "Footprint" "LoRaFlex:Part_TP1"
+			(property "Footprint" "LoRaFlex:PinHeader_1x06_P2.54mm_Vertical"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5051,7 +5051,7 @@
 					)
 				)
 			)
-			(property "Footprint" "LoRaFlex:Part_U1"
+			(property "Footprint" "LoRaFlex:ESP32-C3_SuperMini_Socket_2x8_P2.54mm_Row15.24mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -9210,7 +9210,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LoRaFlex:Part_TP1"
+		(property "Footprint" "LoRaFlex:PinHeader_1x06_P2.54mm_Vertical"
 			(at 270.51 368.3 0)
 			(hide yes)
 			(show_name no)
@@ -9299,7 +9299,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LoRaFlex:Part_J8"
+		(property "Footprint" "LoRaFlex:JST_VH_B2P-VH_1x02_P3.96mm_Vertical"
 			(at 160.02 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -9456,7 +9456,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LoRaFlex:Part_R2"
+		(property "Footprint" "LoRaFlex:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 			(at 270.51 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -9523,7 +9523,7 @@
 				)
 			)
 		)
-		(property "Value" "RA02 adapter / cable 2x8"
+		(property "Value" "RA-02 breakout socket"
 			(at 50.8 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9533,7 +9533,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LoRaFlex:Part_J2"
+		(property "Footprint" "LoRaFlex:Ra-02_Breakout_Socket_2x8_P2.54mm_Row25.4mm"
 			(at 50.8 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -9652,7 +9652,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LoRaFlex:Part_JP2"
+		(property "Footprint" "LoRaFlex:PinHeader_1x02_P2.54mm_Vertical"
 			(at 160.02 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -9729,7 +9729,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LoRaFlex:Part_J10"
+		(property "Footprint" "LoRaFlex:PinHeader_1x03_P2.54mm_Vertical"
 			(at 160.02 295.91 0)
 			(hide yes)
 			(show_name no)
@@ -9810,7 +9810,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LoRaFlex:Part_U1"
+		(property "Footprint" "LoRaFlex:ESP32-C3_SuperMini_Socket_2x8_P2.54mm_Row15.24mm"
 			(at 50.8 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -9929,7 +9929,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LoRaFlex:Part_C1"
+		(property "Footprint" "LoRaFlex:C_Disc_D3.0mm_W1.6mm_P2.50mm"
 			(at 270.51 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -10006,7 +10006,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LoRaFlex:Part_J11"
+		(property "Footprint" "LoRaFlex:PinHeader_1x02_P2.54mm_Vertical"
 			(at 270.51 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -10083,7 +10083,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LoRaFlex:Part_J13"
+		(property "Footprint" "LoRaFlex:PinHeader_1x03_P2.54mm_Vertical"
 			(at 270.51 341.63 0)
 			(hide yes)
 			(show_name no)
@@ -10163,7 +10163,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LoRaFlex:Part_JP3"
+		(property "Footprint" "LoRaFlex:PinHeader_1x03_P2.54mm_Vertical"
 			(at 160.02 247.65 0)
 			(hide yes)
 			(show_name no)
@@ -10243,7 +10243,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LoRaFlex:Part_D2"
+		(property "Footprint" "LoRaFlex:D_DO-41_SOD81_P7.62mm_Horizontal"
 			(at 160.02 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -10320,7 +10320,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LoRaFlex:Part_J12"
+		(property "Footprint" "LoRaFlex:ProtoGrid_6x10_P2.54mm"
 			(at 270.51 280.67 0)
 			(hide yes)
 			(show_name no)
@@ -10572,7 +10572,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LoRaFlex:Part_J14"
+		(property "Footprint" "LoRaFlex:PinHeader_1x08_P2.54mm_Vertical"
 			(at 50.8 257.81 0)
 			(hide yes)
 			(show_name no)
@@ -10667,7 +10667,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LoRaFlex:Part_J3"
+		(property "Footprint" "LoRaFlex:PinHeader_1x08_P2.54mm_Vertical"
 			(at 50.8 227.33 0)
 			(hide yes)
 			(show_name no)
@@ -10762,7 +10762,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LoRaFlex:Part_C5"
+		(property "Footprint" "LoRaFlex:CP_Radial_D5.0mm_P2.50mm"
 			(at 160.02 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -10839,7 +10839,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LoRaFlex:Part_J6"
+		(property "Footprint" "LoRaFlex:PinHeader_1x05_P2.54mm_Vertical"
 			(at 50.8 353.06 0)
 			(hide yes)
 			(show_name no)
@@ -11005,7 +11005,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LoRaFlex:Part_C2"
+		(property "Footprint" "LoRaFlex:CP_Radial_D5.0mm_P2.50mm"
 			(at 270.51 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -11260,7 +11260,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LoRaFlex:Part_R3"
+		(property "Footprint" "LoRaFlex:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 			(at 270.51 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -11337,7 +11337,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LoRaFlex:Part_F1"
+		(property "Footprint" "LoRaFlex:Fuse_Radial_P5.08mm_L7.5mm_W3.2mm"
 			(at 160.02 83.82 0)
 			(hide yes)
 			(show_name no)

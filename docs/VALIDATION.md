@@ -23,7 +23,7 @@ Inspect script and reports. `validate_kicad.sh` never modifies the project. It c
 
 ## Before fabrication
 
-- Resolve actual C3 footprint and radio adapter geometry/pin order, component lead fits, antenna keepout, power budget, electrical review and relevant manufacturing limits.
+- Confirm the C3 and radio breakout fit with a 1:1 print, component lead fits, antenna keepout, power budget, electrical review and relevant manufacturing limits.
 - Verify all required/optional population combinations and fail-safe defaults. Review conflicts made through jumper links, which ERC cannot see, and ignored checks independently.
 - Run full native/host suite on saved filled board, review all reports. Record commit, tool versions and actual results.
 - Generate fresh Gerbers/drill from validated CAD and visually inspect in GerbView; check outline, copper, masks, legend and PTH/NPTH. Do not reuse old archives. Release only after remaining pre-fabrication gates pass.

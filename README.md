@@ -42,7 +42,7 @@ The board is designed for low-cost, manual assembly and repair, with through-hol
 
 1. Install KiCad and open `LoRaFlex.kicad_pro` from the repository root. Keep the local libraries and library tables with the project.
 2. Review the schematic and board layout, and consult `BOM.csv`, `PIN_MAP.csv` and the [hardware guide](docs/HARDWARE.md).
-3. Verify the pinout, dimensions and orientation of the actual modules and components before ordering or assembly. The radio connector is an adapter/cable interface, not a verified direct-fit RA-02B socket.
+3. Verify the pinout, dimensions and orientation of the actual modules and components before ordering or assembly. The radio socket (J2) fits a 7SEMI-style Ra-02 breakout with rows 25.4 mm apart; check your carrier against it.
 4. Choose the population profile, jumper settings and power source appropriate for the application.
 
 ### Validate the design

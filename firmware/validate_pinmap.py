@@ -2,7 +2,7 @@
 This checks file data, not PCB continuity, physical jumper state or hardware safety.
 Module pinouts below are transcribed from manufacturer documents, independently of the CAD:
   U1  ESP32-C3 Super Mini vendor datasheet (component side, USB up): left GPIO5..21, right 5V..GPIO0.
-  J2  Ai-Thinker Ra-01/Ra-02 user manual, Ra-02 pin table (cable/adapter numbering).
+  J2  Ai-Thinker Ra-01/Ra-02 user manual, Ra-02 pin numbers, on the breakout socket (rows 25.4 mm apart).
   U3  Microchip MCP23S17 SPDIP-28 pinout (DS20001952).
 """
 import csv

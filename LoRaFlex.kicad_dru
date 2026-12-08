@@ -6,8 +6,8 @@
 (rule "Review board edge clearance"
     (constraint edge_clearance (min 0.50mm)))
 
-# These three PTH pads have explicit routed ground tracks (U3.10 and J2.16 on B.Cu,
-# J4.2 on F.Cu) and take pour on B.Cu. Do not attach a redundant isolated F.Cu
+# These three PTH pads have explicit routed ground tracks (U3.10 on B.Cu, J4.2 on
+# F.Cu, J2.16 on both layers) and take pour on B.Cu. Do not attach a redundant isolated F.Cu
 # pour to them; without this rule the F.Cu fill leaves J2.16 starved. Retain the
 # normal thermal policy on B.Cu and all other pads. This is a copper-fill rule,
 # not a DRC severity or exclusion.
