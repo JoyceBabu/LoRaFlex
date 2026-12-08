@@ -13,7 +13,26 @@ assert b[0] == 'kicad_pcb' and s[0] == 'kicad_sch'
 nets = {n[1]: n[2] for n in items(b, 'net') if len(n) == 3}
 footprints = {prop(fp,'Reference'):fp for fp in items(b,'footprint')}
 libs = {lib[1]:lib for lib in items(item(s,'lib_symbols'),'symbol')}
-instances = {prop(x,'Reference'):x for x in items(s,'symbol')}
+# Schematic-only power flags mark where supplies enter and have no PCB footprint.
+# Exempt only genuine ones; any other hidden (#) reference is an error.
+symbols = items(s,'symbol')
+flags = [x for x in symbols if prop(x,'Reference').startswith('#')]
+for x in flags:
+    ref = prop(x,'Reference')
+    assert value(x,'lib_id') == 'LoRaFlex:PWR_FLAG', (ref, 'unexpected hidden reference')
+    assert value(x,'on_board') == 'no' and value(x,'in_bom') == 'no', (ref, 'power flag marked physical')
+    assert not prop(x,'Footprint'), (ref, 'power flag has a footprint')
+instances = {prop(x,'Reference'):x for x in symbols if x not in flags}
+
+# Embedded symbol copies must match the project library: pin numbers, names and electrical types.
+def pin_table(sym):
+    return sorted((value(p,'number'), value(p,'name'), p[1])
+                  for unit in items(sym,'symbol') for p in items(unit,'pin'))
+local = {x[1]: x for x in items(load_sexpr(ROOT/'LoRaFlex.kicad_sym'), 'symbol')}
+for name, sym in libs.items():
+    lib, _, part = name.partition(':')
+    assert lib == 'LoRaFlex' and part in local, (name, 'not in project library')
+    assert pin_table(sym) == pin_table(local[part]), (name, 'embedded pins differ from library')
 
 def pt(x, y): return (round(float(x), 5), round(float(y), 5))
 def coords(node, name): return pt(*item(node,name)[1:3])

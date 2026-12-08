@@ -7,7 +7,7 @@ This records user decisions and reference implementation choices. Do not mistake
 | LoRaFlex project name, stable filenames | Accepted; Git versioning; hardware revision printed and in schematic field |
 | Identical boards for all roles | Accepted; reuse reduces recurring cost |
 | C3 Super Mini only | Accepted; no multiple MCU footprint or active crossbar |
-| RA-02B radio, socket/adapter | Radio selected; direct socket remains unresolved; current J2 cable/adapter |
+| RA-02B radio, socket/adapter | Radio selected; J2 to become a direct socket for the 7SEMI Ra-02 breakout (see 2026-12-06) |
 | Optional MCP23S17 | Reference choice over MCP23S08 for 16 IO on shared SPI; verify actual device and power |
 | Passive signal jumper bank | Accepted design direction; remap or isolate pins without cutting traces |
 | Optional external 3.3 V regulator, manual selector | Accepted; cheaper than automatic mux; never parallel outputs |
@@ -20,10 +20,29 @@ This records user decisions and reference implementation choices. Do not mistake
 | LionCircuits bare PCB, hand assembly | Accepted; no PCBA rails/CPL; standard HASL selected for price |
 | Local ground rule correction | Reference implementation; local zone exclusions rely on explicit B.Cu ground traces; independently review return paths and thermal connections |
 
+## 2026-12-06: independent design review outcomes
+
+Accepted by the user after independent review. Items marked "to implement" are not yet in the CAD; the current checkout still has the 11-row JP1, EXP_CS on GPIO1 and the J2 cable interface.
+
+| Decision | Status / rationale |
+|---|---|
+| Dedicated IO1 (GPIO3) and IO2 (GPIO1) | To implement. No jumper path to any peripheral output, so a misplaced shunt can never connect the radio or expander to an actuator driver. Mandatory 47 kΩ pull-down (MCU side) and 1 kΩ series resistor on each. Both share one keyed 4-pin JST-XH connector, `GND / IO1 / IO2 / MCU3V3`, so START and PERMIT harnesses cannot be swapped; 5 V stays on J8. Usable as inputs or outputs. External drivers are specified by guaranteed ON/OFF thresholds and loading through 1 kΩ, and must be default-OFF. |
+| EXP_CS on GPIO2 | To implement. Frees GPIO1. A separate MCU-side 10 kΩ pull-up to MCU3V3 keeps the GPIO2 strap high regardless of expander population; R4 (10 kΩ to SYS3V3) deselects U3 when the EXP_CS row is open. GPIO2 and both rails must be scoped through startup and brownout in both JP3 positions, because the strap is sampled before firmware runs. |
+| Expander power | To implement. JP4 removed: U3, C3 and its pull-ups connect directly to SYS3V3, removing the deliberate unpowered-expander configuration: U3 is either absent or fitted and powered. Separate rail ramps (for example with the external regulator selected) and a missing JP3 shunt can still create partial power, so JP3 must select a source whenever the MCU drives the peripheral bus and power-up behaviour is checked on the bench. Expander current is measured by comparing board current with U3 in and out of its socket. |
+| GPIO0 T-selector | To implement. One 2.54 mm header in a T: GPIO0 in the centre, RAD IRQ/BUSY, EXP INTA and IN2 around it, so only one can connect. DIO1 on a labelled header pin. JP1 reduced to eight rows (SCK, MOSI, MISO, RAD_CS, RAD_RST, EXP_CS, LED_CTL, IN1). Physical shunt fit to be checked. |
+| Pump starter interface | Accepted subject to qualified electrician review. IO1 = START pulse, IO2 = PERMIT; IN2 = contactor-position feedback (not proof of motor operation); pump end polls the radio. The starter must independently prevent restart after power interruption, including during a START pulse. Independent runtime backstop trips at or before 30 min including tolerance and dropout delay, resets only after confirmed dropout; firmware stops at 29 min; duplicate START never extends a run. Warning buzzer on an expander output with a default-OFF driver. START requires a fresh OFF-to-ON warning and the full five seconds; failure to initialise or read back the expander inhibits START. Readback cannot prove the buzzer sounded. A stuck-on warning during an MCU hang, reset or flashing is accepted (see Warning output on reset). |
+| Warning output on reset (review finding LF-03) | Accepted by the user. The expander has no MCU-controlled reset and no native GPIO is free, so a powered U3 may leave the warning buzzer on during an MCU hang, reset or flashing; this replaces the earlier requirement that reset and flashing force it off. Conditions: START and PERMIT stay hardware-default OFF and boot holds both inactive while firmware clears and checks the retained warning output; flashing requires the remote actuator path to be physically inhibited; every START needs a verified OFF state, a fresh warning command and the full five seconds, and an expander communication fault, expander reset or loss of the commanded warning cancels the pending START; register readback verifies only the commanded electrical state, so audible operation is verified in bench and installation tests; the independent starter and runtime backstop keep authority over the pump; stuck-warning behaviour and recovery are qualified on dummy loads before deployment. If the warning must ever go silent immediately on reset, this needs hardware instead. |
+| Field connectors and feedback | To implement. IO1/IO2: one 4-pin JST-XH; IN1 override sense: 2-pin JST-XH; IN2 contactor feedback: 3-pin JST-XH; J8 5 V input: 2-pin JST-VH, so no harness fits a wrong socket. Mating-view pinouts are published and the first harness continuity-checked. IN1 and IN2 use dry contacts to board ground with pull-up, series resistor and RC filter; values are frozen after checking low-level margin and the contacts' minimum switching load. IN2 uses an NC mirror contact: low confirms dropout if the circuit is intact; high means dropout unconfirmed (pickup, open wire or unplugged) and inhibits a new START. A short to ground is indistinguishable from dropout, so the external backstop qualifies dropout independently. |
+| Footprints | To implement. Standard KiCad footprints for the selected parts, copied into the project library, replace the per-reference custom footprints in the areas being rerouted; each is checked for pad numbering, drill, annular ring, body and mated envelope and library parity. U1, J2, the T-selector and the prototype grid stay custom; U1 and J2 remain provisional until measured. |
+| Basic remote LED profile | Accepted; see ARCHITECTURE.md. Power LED on LED_CTL remapped to GPIO0, pump status on GPIO20, override status on GPIO21; expander optional. |
+| Alternative radio (option D) | Accepted. SX1278 remains the primary radio; field test at legal power decides further work. An SX1262 could later use a J2-socket adapter (BUSY through the GPIO0 selector, interrupt polled over SPI), but this is a possibility, not an implemented or validated capability; no hardware, GPIO reservations or firmware for it. No radio output may connect to GPIO21. Indian 865–868 MHz limits depend on the device category under G.S.R. 853(E) and must be verified before use. |
+| ERC electrical types | Implemented. U1 and U3 use real pin types; PWR_FLAG marks GND, MCU5V and EXP3V3, which are supplied through connectors or links. Connectors, jumpers and passives stay passive. |
+| Courtyards and screw keepouts | To implement with the placement changes. Every footprint needs a courtyard from its selected part, and the missing-courtyard check is enabled once coverage is complete; a trial with provisional envelopes found overlaps that need placement changes. |
+
 ## Open before fabrication
 
-- Actual C3 and radio breakout geometry and pin labels; decide whether adapter is acceptable or direct socket needed.
-- Independent electrical review: real pinouts, symbol electrical types, supply capacity/voltage drop, partial-power SPI, startup/reset, protection, actual component ratings and optional-population dependencies.
+- Actual C3 and radio breakout geometry and pin labels; finalise U1 and the J2 direct socket from measurements.
+- Independent electrical review: real pinouts, supply capacity/voltage drop, partial-power SPI, startup/reset, protection, actual component ratings and optional-population dependencies.
 - Verify keepouts, ground/return geometry, mechanical clearance, ignored DRC rules, actual standard fabrication capability and drill count.
 - Run native checks on the current checkout and inspect fresh Gerbers. Do not label hardware release-ready solely from prior validation.
 
@@ -32,4 +51,4 @@ This records user decisions and reference implementation choices. Do not mistake
 - Actual application firmware integration, crypto/freshness persistence, link-loss and status freshness policies; tests against real implementation.
 - Exact battery module, measured sleep and TX current, wake sources.
 - External starter/interlock design, physical motor feedback, qualified pump safety verification.
-- Field range and regulatory compliance for 433 MHz configuration.
+- Field range and regulatory compliance for the 433 MHz configuration, at legally permitted power.

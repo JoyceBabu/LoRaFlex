@@ -6371,7 +6371,7 @@
 				)
 			)
 			(symbol "Part_U1_1_1"
-				(pin passive line
+				(pin bidirectional line
 					(at -20.32 8.89 0)
 					(length 4.445)
 					(name "GPIO5"
@@ -6389,7 +6389,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin bidirectional line
 					(at -20.32 6.35 0)
 					(length 4.445)
 					(name "GPIO6"
@@ -6407,7 +6407,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin bidirectional line
 					(at -20.32 3.81 0)
 					(length 4.445)
 					(name "GPIO7"
@@ -6425,7 +6425,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin bidirectional line
 					(at -20.32 1.27 0)
 					(length 4.445)
 					(name "GPIO8"
@@ -6443,7 +6443,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin bidirectional line
 					(at -20.32 -1.27 0)
 					(length 4.445)
 					(name "GPIO9"
@@ -6461,7 +6461,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin bidirectional line
 					(at -20.32 -3.81 0)
 					(length 4.445)
 					(name "GPIO10"
@@ -6479,7 +6479,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin bidirectional line
 					(at -20.32 -6.35 0)
 					(length 4.445)
 					(name "GPIO20"
@@ -6497,7 +6497,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin bidirectional line
 					(at -20.32 -8.89 0)
 					(length 4.445)
 					(name "GPIO21"
@@ -6515,7 +6515,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin power_in line
 					(at 20.32 8.89 180)
 					(length 4.445)
 					(name "MCU5V"
@@ -6533,7 +6533,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin power_in line
 					(at 20.32 6.35 180)
 					(length 4.445)
 					(name "GND"
@@ -6551,7 +6551,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin power_out line
 					(at 20.32 3.81 180)
 					(length 4.445)
 					(name "MCU3V3"
@@ -6569,7 +6569,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin bidirectional line
 					(at 20.32 1.27 180)
 					(length 4.445)
 					(name "GPIO4"
@@ -6587,7 +6587,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin bidirectional line
 					(at 20.32 -1.27 180)
 					(length 4.445)
 					(name "GPIO3"
@@ -6605,7 +6605,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin bidirectional line
 					(at 20.32 -3.81 180)
 					(length 4.445)
 					(name "GPIO2"
@@ -6623,7 +6623,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin bidirectional line
 					(at 20.32 -6.35 180)
 					(length 4.445)
 					(name "GPIO1"
@@ -6641,7 +6641,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin bidirectional line
 					(at 20.32 -8.89 180)
 					(length 4.445)
 					(name "GPIO0"
@@ -6738,7 +6738,7 @@
 				)
 			)
 			(symbol "Part_U3_1_1"
-				(pin passive line
+				(pin bidirectional line
 					(at -20.32 16.51 0)
 					(length 4.445)
 					(name "GPB0"
@@ -6756,7 +6756,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin bidirectional line
 					(at -20.32 13.97 0)
 					(length 4.445)
 					(name "GPB1"
@@ -6774,7 +6774,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin bidirectional line
 					(at -20.32 11.43 0)
 					(length 4.445)
 					(name "GPB2"
@@ -6792,7 +6792,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin bidirectional line
 					(at -20.32 8.89 0)
 					(length 4.445)
 					(name "GPB3"
@@ -6810,7 +6810,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin bidirectional line
 					(at -20.32 6.35 0)
 					(length 4.445)
 					(name "GPB4"
@@ -6828,7 +6828,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin bidirectional line
 					(at -20.32 3.81 0)
 					(length 4.445)
 					(name "GPB5"
@@ -6846,7 +6846,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin bidirectional line
 					(at -20.32 1.27 0)
 					(length 4.445)
 					(name "GPB6"
@@ -6864,7 +6864,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin bidirectional line
 					(at -20.32 -1.27 0)
 					(length 4.445)
 					(name "GPB7"
@@ -6882,7 +6882,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin power_in line
 					(at -20.32 -3.81 0)
 					(length 4.445)
 					(name "EXP3V3"
@@ -6900,7 +6900,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin power_in line
 					(at -20.32 -6.35 0)
 					(length 4.445)
 					(name "GND"
@@ -6918,7 +6918,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin input line
 					(at -20.32 -8.89 0)
 					(length 4.445)
 					(name "EXP_CS"
@@ -6936,7 +6936,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin input line
 					(at -20.32 -11.43 0)
 					(length 4.445)
 					(name "SPI_SCK"
@@ -6954,7 +6954,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin input line
 					(at -20.32 -13.97 0)
 					(length 4.445)
 					(name "SPI_MOSI"
@@ -6972,7 +6972,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin tri_state line
 					(at -20.32 -16.51 0)
 					(length 4.445)
 					(name "SPI_MISO"
@@ -6990,10 +6990,10 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin input line
 					(at 20.32 16.51 180)
 					(length 4.445)
-					(name "GND"
+					(name "A0"
 						(effects
 							(font
 								(size 1 1)
@@ -7008,10 +7008,10 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin input line
 					(at 20.32 13.97 180)
 					(length 4.445)
-					(name "GND"
+					(name "A1"
 						(effects
 							(font
 								(size 1 1)
@@ -7026,10 +7026,10 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin input line
 					(at 20.32 11.43 180)
 					(length 4.445)
-					(name "GND"
+					(name "A2"
 						(effects
 							(font
 								(size 1 1)
@@ -7044,7 +7044,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin input line
 					(at 20.32 8.89 180)
 					(length 4.445)
 					(name "EXP_RST"
@@ -7062,7 +7062,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin output line
 					(at 20.32 6.35 180)
 					(length 4.445)
 					(name "EXP_INTB"
@@ -7080,7 +7080,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin output line
 					(at 20.32 3.81 180)
 					(length 4.445)
 					(name "EXP_INTA"
@@ -7098,7 +7098,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin bidirectional line
 					(at 20.32 1.27 180)
 					(length 4.445)
 					(name "GPA0"
@@ -7116,7 +7116,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin bidirectional line
 					(at 20.32 -1.27 180)
 					(length 4.445)
 					(name "GPA1"
@@ -7134,7 +7134,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin bidirectional line
 					(at 20.32 -3.81 180)
 					(length 4.445)
 					(name "GPA2"
@@ -7152,7 +7152,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin bidirectional line
 					(at 20.32 -6.35 180)
 					(length 4.445)
 					(name "GPA3"
@@ -7170,7 +7170,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin bidirectional line
 					(at 20.32 -8.89 180)
 					(length 4.445)
 					(name "GPA4"
@@ -7188,7 +7188,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin bidirectional line
 					(at 20.32 -11.43 180)
 					(length 4.445)
 					(name "GPA5"
@@ -7206,7 +7206,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin bidirectional line
 					(at 20.32 -13.97 180)
 					(length 4.445)
 					(name "GPA6"
@@ -7224,7 +7224,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin bidirectional line
 					(at 20.32 -16.51 180)
 					(length 4.445)
 					(name "GPA7"
@@ -7245,6 +7245,7 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "LoRaFlex:PWR_FLAG" (power global) (pin_numbers (hide yes)) (pin_names (offset 0) (hide yes)) (exclude_from_sim no) (in_bom yes) (on_board yes) (property "Reference" "#FLG" (at 0 1.905 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Value" "PWR_FLAG" (at 0 3.81 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Marks a net supplied through a connector or link, for ERC" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (symbol "PWR_FLAG_0_0" (pin power_out line (at 0 0 90) (length 0) (name "" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))) (symbol "PWR_FLAG_0_1" (polyline (pts (xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)) (stroke (width 0) (type default)) (fill (type none)))))
 	)
 	(text "JP2 open whenever USB is attached; no automatic source isolation. JP3 select one 3.3 V source only."
 		(exclude_from_sim no)
@@ -14445,6 +14446,16 @@
 			)
 		)
 	)
+	(text "Power flags tell ERC where power enters through connectors or links. They do not prove that a populated configuration is valid; check jumper and population profiles separately." (exclude_from_sim no) (at 330.2 40.64 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "d6bd9bcf-fe73-4f72-99bc-4718e9b5dfc5"))
+	(text "GND: board return. Enters through J8 pin 2 (external 5 V) or the module USB ground." (exclude_from_sim no) (at 330.2 58.42 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "3d748063-1a3e-4707-bd43-f84a49c7d1a4"))
+	(text "MCU5V: supplied by the module USB connector, or by J8 -> F1 -> D2 -> JP2 when JP2 is fitted. Never both unless qualified." (exclude_from_sim no) (at 355.6 60.96 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "d5c4201e-3a59-45d1-8676-749283be8e3d"))
+	(text "EXP3V3: supplied only when JP3 selects a source for SYS3V3 and the expander power link is fitted." (exclude_from_sim no) (at 381.0 63.5 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "568db912-adbe-40b6-abec-0efba3e03c5e"))
+	(symbol (lib_id "LoRaFlex:PWR_FLAG") (at 330.2 50.8 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board no) (in_pos_files no) (dnp no) (uuid "69acefa2-1c32-466e-9d86-3bbc2a5beec9") (property "Reference" "#FLG01" (at 330.2 45.72 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Value" "PWR_FLAG" (at 330.2 46.989999999999995 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 330.2 50.8 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 330.2 50.8 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "" (at 330.2 50.8 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "b05b1470-9e76-4638-a04a-55a71d4bd2df")) (instances (project "LoRaFlex" (path "/37bb310f-49b4-444f-8719-683d2408ee08" (reference "#FLG01") (unit 1)))))
+	(label "GND" (at 330.2 50.8 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "18d7f6ce-b8eb-4313-905f-55e6a27b104f"))
+	(symbol (lib_id "LoRaFlex:PWR_FLAG") (at 355.59999999999997 50.8 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board no) (in_pos_files no) (dnp no) (uuid "562fb005-5c67-436c-8243-adafbeafbc02") (property "Reference" "#FLG02" (at 355.59999999999997 45.72 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Value" "PWR_FLAG" (at 355.59999999999997 46.989999999999995 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 355.59999999999997 50.8 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 355.59999999999997 50.8 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "" (at 355.59999999999997 50.8 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "cd11b40c-376c-4377-9ac4-976f39106f8c")) (instances (project "LoRaFlex" (path "/37bb310f-49b4-444f-8719-683d2408ee08" (reference "#FLG02") (unit 1)))))
+	(label "MCU5V" (at 355.59999999999997 50.8 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "952d59e5-44cf-4e0f-af2b-2e77fbeec86b"))
+	(symbol (lib_id "LoRaFlex:PWR_FLAG") (at 381.0 50.8 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board no) (in_pos_files no) (dnp no) (uuid "ab4003d2-7f5a-4f1a-88fb-dc6178667ead") (property "Reference" "#FLG03" (at 381.0 45.72 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Value" "PWR_FLAG" (at 381.0 46.989999999999995 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 381.0 50.8 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 381.0 50.8 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "" (at 381.0 50.8 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "a13ecf95-08dd-4bb4-9b31-480b85eacb97")) (instances (project "LoRaFlex" (path "/37bb310f-49b4-444f-8719-683d2408ee08" (reference "#FLG03") (unit 1)))))
+	(label "EXP3V3" (at 381.0 50.8 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "4a17f3ae-5395-4015-97fa-56f99bacc7e2"))
 	(sheet_instances
 		(path "/"
 			(page "1")

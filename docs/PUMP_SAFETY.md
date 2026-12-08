@@ -7,9 +7,11 @@ These are mandatory application requirements. The generic board is not a safety-
 | Event | Required outcome |
 |---|---|
 | Boot, reset, brownout, power restoration | Remote output OFF; no automatic restart |
+| MCU reset, hang or flashing while a warning is active | The warning buzzer may stay on until firmware clears it at boot (accepted; see DECISIONS.md). START and PERMIT stay OFF; flashing only with the remote actuator path physically inhibited. |
+| Warning not verified | Expander fault, expander reset or loss of the commanded warning during the five seconds cancels the pending START; every START needs a verified OFF state and a fresh full warning. |
 | Fresh authenticated START in REMOTE | Five-second audible/visual warning before starting |
 | STOP during warning or running | Cancel warning or stop immediately upon receipt; no intentional delay |
-| 30 minutes continuous remote operation | Automatic stop; duplicate START must not extend limit |
+| 30 minutes continuous remote operation | Automatic stop; duplicate START must not extend limit. 30 minutes is the maximum: application firmware stops at 29 minutes, timed conservatively from START assertion, and an independent external backstop must stop the pump at or before 30 minutes including its tolerance and contactor dropout. The reference model checks only the 30-minute maximum. |
 | Switch to LOCAL during warning/run | Independent hardware inhibit; cancel/stop remote run; report override |
 | LOCAL mode | Remote START rejected; local starter operates through existing controls |
 | Return to REMOTE | Remain OFF until a new valid START |

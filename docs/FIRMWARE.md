@@ -9,6 +9,8 @@ Use a shared configurable firmware core with application-specific policy. MicroP
 - Bidirectional authenticated command/status protocol; use reviewed cryptographic primitives, unique device identities, secure provisioning and authenticated freshness. Define nonce/counter persistence and reboot behaviour to prevent replay; no home-grown encryption. Never commit secrets.
 - Explicit acknowledgements, bounded retries, deduplication, timeouts and state reconciliation. ACK of receipt is not evidence that an actuator physically changed state. STOP takes priority; stale START must never restart a pump. Document packet-loss and link-loss policy. Test rate/range within applicable radio regulations.
 - Keep application safety policy separate from transport and generic GPIO mapping. Configuration must not disable pump safety constraints.
+- Pump run limit: application firmware stops at 29 minutes from START assertion, below the 30-minute maximum in PUMP_SAFETY.md, and enforces deadlines on the output path rather than only on a periodic tick.
+- Budget airtime per transmitter from the actual frame length, spreading factor, bandwidth, coding rate and preamble, counting ACKs and retries. The applicable Indian 433 MHz rule is understood to limit power to 10 mW ERP and duty cycle to 10%; verify the rule and its observation interval before field use and design retry timing within it.
 
 ## Sleep
 
