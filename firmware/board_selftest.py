@@ -14,9 +14,9 @@ def check(cond, msg):
 
 
 def pinmap_check():
-    enabled = [v for v in c.PINS.values() if v is not None]
+    enabled = [v for v in c.PINS.values() if v is not None] + ([0] if c.GPIO0_SOURCE else [])
     check(len(enabled) == len(set(enabled)), 'No duplicate configured SPI/control GPIO')
-    check(c.PUMP_RELAY_GPIO not in enabled, 'Relay GPIO not assigned to a jumper function')
+    check(c.IO1_GPIO not in enabled and c.IO2_GPIO not in enabled, 'IO1/IO2 not assigned to a jumper function')
 
 
 def radio_test(spi, cs, rst):
@@ -33,10 +33,12 @@ def radio_test(spi, cs, rst):
             spi.write(bytes([reg | 0x80, val]))
         finally:
             cs.value(1)
+    # Semtech reset: pull NRESET low for more than 100 us, then release it to high
+    # impedance (open drain; the board pull-up returns it high) and wait 5 ms or more.
     rst.value(0)
-    time.sleep_ms(10)
+    time.sleep_ms(1)
     rst.value(1)
-    time.sleep_ms(20)
+    time.sleep_ms(10)
     values = []
     # A longer test catches intermittent connections rather than a single good read.
     for _ in range(120):
@@ -91,8 +93,8 @@ def expander_test(spi, cs):
 
 
 def switch_test():
-    p = Pin(c.PINS['OVR_IN'], Pin.IN, Pin.PULL_UP)
-    print('Toggle REMOTE/LOCAL several times, then disconnect J15. Test lasts 30 sec.')
+    p = Pin(c.PINS['IN1'], Pin.IN, Pin.PULL_UP)
+    print('Toggle REMOTE/LOCAL several times, then unplug J15. Test lasts 30 sec.')
     print('LOW = REMOTE permitted; HIGH = LOCAL/inhibit (including disconnected).')
     start = time.ticks_ms()
     seen = set()
@@ -113,7 +115,8 @@ def main():
     # Set every installed device CS inactive before SPI starts.
     rcs = Pin(p['RAD_CS'], Pin.OUT, value=1)
     ecs = Pin(p['EXP_CS'], Pin.OUT, value=1) if c.EXPANDER_PRESENT else None
-    rst = Pin(p['RAD_RST'], Pin.OUT, value=1)
+    # Open drain: value(1) releases NRESET instead of driving it high.
+    rst = Pin(p['RAD_RST'], Pin.OPEN_DRAIN, value=1)
     spi = SPI(c.SPI_ID, baudrate=c.SPI_HZ, polarity=0, phase=0,
               sck=Pin(p['SPI_SCK']), mosi=Pin(p['SPI_MOSI']), miso=Pin(p['SPI_MISO']))
     try:
@@ -122,7 +125,7 @@ def main():
             expander_test(spi, ecs)
         else:
             print('SKIP: optional expander disabled in config')
-        if c.OVERRIDE_PRESENT:
+        if c.IN1_PRESENT:
             switch_test()
         else:
             print('SKIP: optional override disabled in config')

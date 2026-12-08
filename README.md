@@ -9,7 +9,8 @@ The initial application is a wireless water pump controller, targeting approxima
 - ESP32-C3 Super Mini with removable header/socket connections.
 - RA-02B 433 MHz LoRa radio interface using a shared SPI bus.
 - Optional MCP23S17 16-bit GPIO expander.
-- Passive jumper bank for signal isolation and GPIO remapping.
+- Passive jumper bank for signal isolation and GPIO remapping, plus a one-shunt GPIO0 source selector.
+- Two dedicated native IO pins and two conditioned dry-contact inputs on keyed connectors.
 - Native GPIO breakout, test points and prototyping area.
 - Regulated 5 V or USB power, with external-input fuse and reverse-polarity protection.
 - Selectable onboard or external 3.3 V regulation and configurable power LED.

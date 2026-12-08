@@ -239,121 +239,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "LoRaFlex:Part_C3"
-			(pin_names
-				(offset 0.5)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 0 7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "100nF"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "LoRaFlex:Part_C3"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Part_C3_0_1"
-				(rectangle
-					(start -15.875 2.54)
-					(end 15.875 -2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(symbol "Part_C3_1_1"
-				(pin passive line
-					(at -20.32 0 0)
-					(length 4.445)
-					(name "1"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 0.8 0.8)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 20.32 0 180)
-					(length 4.445)
-					(name "2"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 0.8 0.8)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
+		(symbol "LoRaFlex:Part_C3" (pin_names (offset 0.5)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) (property "Reference" "C" (at 0 7.62 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "100nF" (at 0 5.08 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "LoRaFlex:C_Disc_D3.0mm_W1.6mm_P2.50mm" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (symbol "Part_C3_0_1" (rectangle (start -15.875 2.54) (end 15.875 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "Part_C3_1_1" (pin passive line (at -20.32 0 0) (length 4.445) (name "1" (effects (font (size 1 1)))) (number "1" (effects (font (size 0.8 0.8))))) (pin passive line (at 20.32 0 180) (length 4.445) (name "2" (effects (font (size 1 1)))) (number "2" (effects (font (size 0.8 0.8)))))) (embedded_fonts no))
 		(symbol "LoRaFlex:Part_C4"
 			(pin_names
 				(offset 0.5)
@@ -383,7 +269,7 @@
 					)
 				)
 			)
-			(property "Footprint" "LoRaFlex:Part_C4"
+			(property "Footprint" "LoRaFlex:CP_Radial_D5.0mm_P2.50mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -613,7 +499,7 @@
 					)
 				)
 			)
-			(property "Footprint" "LoRaFlex:Part_D1"
+			(property "Footprint" "LoRaFlex:LED_D3.0mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2692,121 +2578,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "LoRaFlex:Part_J15"
-			(pin_names
-				(offset 0.5)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Case override dry contact"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "LoRaFlex:Part_J15"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Part_J15_0_1"
-				(rectangle
-					(start -15.875 2.54)
-					(end 15.875 -2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(symbol "Part_J15_1_1"
-				(pin passive line
-					(at -20.32 0 0)
-					(length 4.445)
-					(name "OVR_CONTACT"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 0.8 0.8)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 20.32 0 180)
-					(length 4.445)
-					(name "GND"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 0.8 0.8)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
+		(symbol "LoRaFlex:Part_J15" (pin_names (offset 0.5)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) (property "Reference" "J" (at 0 7.62 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "IN1 override contact" (at 0 5.08 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "LoRaFlex:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (symbol "Part_J15_0_1" (rectangle (start -15.875 2.54) (end 15.875 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "Part_J15_1_1" (pin passive line (at -20.32 0 0) (length 4.445) (name "IN1_CONTACT" (effects (font (size 1 1)))) (number "1" (effects (font (size 0.8 0.8))))) (pin passive line (at 20.32 0 180) (length 4.445) (name "GND" (effects (font (size 1 1)))) (number "2" (effects (font (size 0.8 0.8)))))) (embedded_fonts no))
 		(symbol "LoRaFlex:Part_J2"
 			(pin_names
 				(offset 0.5)
@@ -3426,7 +3198,7 @@
 					)
 				)
 			)
-			(property "Footprint" "LoRaFlex:Part_J4"
+			(property "Footprint" "LoRaFlex:PinHeader_1x10_P2.54mm_Vertical"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3476,7 +3248,7 @@
 				(pin passive line
 					(at -20.32 5.08 0)
 					(length 4.445)
-					(name "EXP3V3"
+					(name "SYS3V3"
 						(effects
 							(font
 								(size 1 1)
@@ -3685,7 +3457,7 @@
 					)
 				)
 			)
-			(property "Footprint" "LoRaFlex:Part_J5"
+			(property "Footprint" "LoRaFlex:PinHeader_1x10_P2.54mm_Vertical"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3735,7 +3507,7 @@
 				(pin passive line
 					(at -20.32 5.08 0)
 					(length 4.445)
-					(name "EXP3V3"
+					(name "SYS3V3"
 						(effects
 							(font
 								(size 1 1)
@@ -4228,7 +4000,7 @@
 					)
 				)
 			)
-			(property "Footprint" "LoRaFlex:Part_J9"
+			(property "Footprint" "LoRaFlex:PinHeader_1x03_P2.54mm_Vertical"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4332,481 +4104,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "LoRaFlex:Part_JP1"
-			(pin_names
-				(offset 0.5)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "JP"
-				(at 0 20.32 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Signal mapping 2x11"
-				(at 0 17.78 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "LoRaFlex:Part_JP1"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Part_JP1_0_1"
-				(rectangle
-					(start -15.875 15.24)
-					(end 15.875 -15.24)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(symbol "Part_JP1_1_1"
-				(pin passive line
-					(at -20.32 12.7 0)
-					(length 4.445)
-					(name "GPIO10"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 0.8 0.8)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -20.32 10.16 0)
-					(length 4.445)
-					(name "GPIO6"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 0.8 0.8)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -20.32 7.62 0)
-					(length 4.445)
-					(name "GPIO7"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 0.8 0.8)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -20.32 5.08 0)
-					(length 4.445)
-					(name "GPIO5"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 0.8 0.8)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -20.32 2.54 0)
-					(length 4.445)
-					(name "GPIO4"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 0.8 0.8)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -20.32 0 0)
-					(length 4.445)
-					(name "GPIO3"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 0.8 0.8)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -20.32 -2.54 0)
-					(length 4.445)
-					(name "GPIO0"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 0.8 0.8)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -20.32 -5.08 0)
-					(length 4.445)
-					(name "GPIO1"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 0.8 0.8)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -20.32 -7.62 0)
-					(length 4.445)
-					(name "GPIO0"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 0.8 0.8)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -20.32 -10.16 0)
-					(length 4.445)
-					(name "GPIO21"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "10"
-						(effects
-							(font
-								(size 0.8 0.8)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -20.32 -12.7 0)
-					(length 4.445)
-					(name "GPIO20"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "11"
-						(effects
-							(font
-								(size 0.8 0.8)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 20.32 12.7 180)
-					(length 4.445)
-					(name "SPI_SCK"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "12"
-						(effects
-							(font
-								(size 0.8 0.8)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 20.32 10.16 180)
-					(length 4.445)
-					(name "SPI_MOSI"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "13"
-						(effects
-							(font
-								(size 0.8 0.8)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 20.32 7.62 180)
-					(length 4.445)
-					(name "SPI_MISO"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "14"
-						(effects
-							(font
-								(size 0.8 0.8)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 20.32 5.08 180)
-					(length 4.445)
-					(name "RAD_CS"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "15"
-						(effects
-							(font
-								(size 0.8 0.8)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 20.32 2.54 180)
-					(length 4.445)
-					(name "RAD_RST"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "16"
-						(effects
-							(font
-								(size 0.8 0.8)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 20.32 0 180)
-					(length 4.445)
-					(name "RAD_DIO0"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "17"
-						(effects
-							(font
-								(size 0.8 0.8)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 20.32 -2.54 180)
-					(length 4.445)
-					(name "RAD_DIO1"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "18"
-						(effects
-							(font
-								(size 0.8 0.8)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 20.32 -5.08 180)
-					(length 4.445)
-					(name "EXP_CS"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "19"
-						(effects
-							(font
-								(size 0.8 0.8)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 20.32 -7.62 180)
-					(length 4.445)
-					(name "EXP_INTA"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "20"
-						(effects
-							(font
-								(size 0.8 0.8)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 20.32 -10.16 180)
-					(length 4.445)
-					(name "LED_CTL"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "21"
-						(effects
-							(font
-								(size 0.8 0.8)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 20.32 -12.7 180)
-					(length 4.445)
-					(name "OVR_IN"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "22"
-						(effects
-							(font
-								(size 0.8 0.8)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
+		(symbol "LoRaFlex:Part_JP1" (pin_names (offset 0.5)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) (property "Reference" "JP" (at 0 20.32 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "Signal mapping 2x8" (at 0 17.78 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "LoRaFlex:PinHeader_2x08_P2.54mm_Vertical" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (symbol "Part_JP1_0_1" (rectangle (start -15.875 15.24) (end 15.875 -7.62) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "Part_JP1_1_1" (pin passive line (at -20.32 12.7 0) (length 4.445) (name "GPIO10" (effects (font (size 1 1)))) (number "1" (effects (font (size 0.8 0.8))))) (pin passive line (at 20.32 12.7 180) (length 4.445) (name "SPI_SCK" (effects (font (size 1 1)))) (number "2" (effects (font (size 0.8 0.8))))) (pin passive line (at -20.32 10.16 0) (length 4.445) (name "GPIO6" (effects (font (size 1 1)))) (number "3" (effects (font (size 0.8 0.8))))) (pin passive line (at 20.32 10.16 180) (length 4.445) (name "SPI_MOSI" (effects (font (size 1 1)))) (number "4" (effects (font (size 0.8 0.8))))) (pin passive line (at -20.32 7.62 0) (length 4.445) (name "GPIO7" (effects (font (size 1 1)))) (number "5" (effects (font (size 0.8 0.8))))) (pin passive line (at 20.32 7.62 180) (length 4.445) (name "SPI_MISO" (effects (font (size 1 1)))) (number "6" (effects (font (size 0.8 0.8))))) (pin passive line (at -20.32 5.08 0) (length 4.445) (name "GPIO5" (effects (font (size 1 1)))) (number "7" (effects (font (size 0.8 0.8))))) (pin passive line (at 20.32 5.08 180) (length 4.445) (name "RAD_CS" (effects (font (size 1 1)))) (number "8" (effects (font (size 0.8 0.8))))) (pin passive line (at -20.32 2.54 0) (length 4.445) (name "GPIO4" (effects (font (size 1 1)))) (number "9" (effects (font (size 0.8 0.8))))) (pin passive line (at 20.32 2.54 180) (length 4.445) (name "RAD_RST" (effects (font (size 1 1)))) (number "10" (effects (font (size 0.8 0.8))))) (pin passive line (at -20.32 0 0) (length 4.445) (name "GPIO2" (effects (font (size 1 1)))) (number "11" (effects (font (size 0.8 0.8))))) (pin passive line (at 20.32 0 180) (length 4.445) (name "EXP_CS" (effects (font (size 1 1)))) (number "12" (effects (font (size 0.8 0.8))))) (pin passive line (at -20.32 -2.54 0) (length 4.445) (name "GPIO21" (effects (font (size 1 1)))) (number "13" (effects (font (size 0.8 0.8))))) (pin passive line (at 20.32 -2.54 180) (length 4.445) (name "LED_CTL" (effects (font (size 1 1)))) (number "14" (effects (font (size 0.8 0.8))))) (pin passive line (at -20.32 -5.08 0) (length 4.445) (name "GPIO20" (effects (font (size 1 1)))) (number "15" (effects (font (size 0.8 0.8))))) (pin passive line (at 20.32 -5.08 180) (length 4.445) (name "IN1" (effects (font (size 1 1)))) (number "16" (effects (font (size 0.8 0.8)))))) (embedded_fonts no))
 		(symbol "LoRaFlex:Part_JP2"
 			(pin_names
 				(offset 0.5)
@@ -5055,121 +4353,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "LoRaFlex:Part_JP4"
-			(pin_names
-				(offset 0.5)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "JP"
-				(at 0 7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Expander power enable"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "LoRaFlex:Part_JP4"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Part_JP4_0_1"
-				(rectangle
-					(start -15.875 2.54)
-					(end 15.875 -2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(symbol "Part_JP4_1_1"
-				(pin passive line
-					(at -20.32 0 0)
-					(length 4.445)
-					(name "SYS3V3"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 0.8 0.8)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 20.32 0 180)
-					(length 4.445)
-					(name "EXP3V3"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 0.8 0.8)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "LoRaFlex:Part_JP5"
 			(pin_names
 				(offset 0.5)
@@ -5199,7 +4382,7 @@
 					)
 				)
 			)
-			(property "Footprint" "LoRaFlex:Part_JP5"
+			(property "Footprint" "LoRaFlex:PinHeader_1x03_P2.54mm_Vertical"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5332,7 +4515,7 @@
 					)
 				)
 			)
-			(property "Footprint" "LoRaFlex:Part_R1"
+			(property "Footprint" "LoRaFlex:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5648,466 +4831,10 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "LoRaFlex:Part_R4"
-			(pin_names
-				(offset 0.5)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at 0 7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "10k"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "LoRaFlex:Part_R4"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Part_R4_0_1"
-				(rectangle
-					(start -15.875 2.54)
-					(end 15.875 -2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(symbol "Part_R4_1_1"
-				(pin passive line
-					(at -20.32 0 0)
-					(length 4.445)
-					(name "1"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 0.8 0.8)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 20.32 0 180)
-					(length 4.445)
-					(name "2"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 0.8 0.8)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "LoRaFlex:Part_R5"
-			(pin_names
-				(offset 0.5)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at 0 7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "10k"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "LoRaFlex:Part_R5"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Part_R5_0_1"
-				(rectangle
-					(start -15.875 2.54)
-					(end 15.875 -2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(symbol "Part_R5_1_1"
-				(pin passive line
-					(at -20.32 0 0)
-					(length 4.445)
-					(name "1"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 0.8 0.8)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 20.32 0 180)
-					(length 4.445)
-					(name "2"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 0.8 0.8)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "LoRaFlex:Part_R6"
-			(pin_names
-				(offset 0.5)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at 0 7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "10k override pullup"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "LoRaFlex:Part_R6"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Part_R6_0_1"
-				(rectangle
-					(start -15.875 2.54)
-					(end 15.875 -2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(symbol "Part_R6_1_1"
-				(pin passive line
-					(at -20.32 0 0)
-					(length 4.445)
-					(name "1"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 0.8 0.8)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 20.32 0 180)
-					(length 4.445)
-					(name "2"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 0.8 0.8)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "LoRaFlex:Part_R7"
-			(pin_names
-				(offset 0.5)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at 0 7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "1k override series"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "LoRaFlex:Part_R7"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Part_R7_0_1"
-				(rectangle
-					(start -15.875 2.54)
-					(end 15.875 -2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(symbol "Part_R7_1_1"
-				(pin passive line
-					(at -20.32 0 0)
-					(length 4.445)
-					(name "1"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 0.8 0.8)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 20.32 0 180)
-					(length 4.445)
-					(name "2"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 0.8 0.8)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
+		(symbol "LoRaFlex:Part_R4" (pin_names (offset 0.5)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) (property "Reference" "R" (at 0 7.62 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "10k" (at 0 5.08 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "LoRaFlex:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (symbol "Part_R4_0_1" (rectangle (start -15.875 2.54) (end 15.875 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "Part_R4_1_1" (pin passive line (at -20.32 0 0) (length 4.445) (name "1" (effects (font (size 1 1)))) (number "1" (effects (font (size 0.8 0.8))))) (pin passive line (at 20.32 0 180) (length 4.445) (name "2" (effects (font (size 1 1)))) (number "2" (effects (font (size 0.8 0.8)))))) (embedded_fonts no))
+		(symbol "LoRaFlex:Part_R5" (pin_names (offset 0.5)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) (property "Reference" "R" (at 0 7.62 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "10k" (at 0 5.08 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "LoRaFlex:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (symbol "Part_R5_0_1" (rectangle (start -15.875 2.54) (end 15.875 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "Part_R5_1_1" (pin passive line (at -20.32 0 0) (length 4.445) (name "1" (effects (font (size 1 1)))) (number "1" (effects (font (size 0.8 0.8))))) (pin passive line (at 20.32 0 180) (length 4.445) (name "2" (effects (font (size 1 1)))) (number "2" (effects (font (size 0.8 0.8)))))) (embedded_fonts no))
+		(symbol "LoRaFlex:Part_R6" (pin_names (offset 0.5)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) (property "Reference" "R" (at 0 7.62 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "4.7k" (at 0 5.08 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "LoRaFlex:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (symbol "Part_R6_0_1" (rectangle (start -15.875 2.54) (end 15.875 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "Part_R6_1_1" (pin passive line (at -20.32 0 0) (length 4.445) (name "1" (effects (font (size 1 1)))) (number "1" (effects (font (size 0.8 0.8))))) (pin passive line (at 20.32 0 180) (length 4.445) (name "2" (effects (font (size 1 1)))) (number "2" (effects (font (size 0.8 0.8)))))) (embedded_fonts no))
+		(symbol "LoRaFlex:Part_R7" (pin_names (offset 0.5)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) (property "Reference" "R" (at 0 7.62 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "1k" (at 0 5.08 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "LoRaFlex:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (symbol "Part_R7_0_1" (rectangle (start -15.875 2.54) (end 15.875 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "Part_R7_1_1" (pin passive line (at -20.32 0 0) (length 4.445) (name "1" (effects (font (size 1 1)))) (number "1" (effects (font (size 0.8 0.8))))) (pin passive line (at 20.32 0 180) (length 4.445) (name "2" (effects (font (size 1 1)))) (number "2" (effects (font (size 0.8 0.8)))))) (embedded_fonts no))
 		(symbol "LoRaFlex:Part_TP1"
 			(pin_names
 				(offset 0.5)
@@ -6277,7 +5004,7 @@
 				(pin passive line
 					(at 20.32 -2.54 180)
 					(length 4.445)
-					(name "EXP3V3"
+					(name "GND"
 						(effects
 							(font
 								(size 1 1)
@@ -6691,7 +5418,7 @@
 					)
 				)
 			)
-			(property "Footprint" "LoRaFlex:Part_U3"
+			(property "Footprint" "LoRaFlex:DIP-28_W7.62mm_Socket"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -6885,7 +5612,7 @@
 				(pin power_in line
 					(at -20.32 -3.81 0)
 					(length 4.445)
-					(name "EXP3V3"
+					(name "SYS3V3"
 						(effects
 							(font
 								(size 1 1)
@@ -7246,6 +5973,19 @@
 			(embedded_fonts no)
 		)
 		(symbol "LoRaFlex:PWR_FLAG" (power global) (pin_numbers (hide yes)) (pin_names (offset 0) (hide yes)) (exclude_from_sim no) (in_bom yes) (on_board yes) (property "Reference" "#FLG" (at 0 1.905 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Value" "PWR_FLAG" (at 0 3.81 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Marks a net supplied through a connector or link, for ERC" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (symbol "PWR_FLAG_0_0" (pin power_out line (at 0 0 90) (length 0) (name "" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))) (symbol "PWR_FLAG_0_1" (polyline (pts (xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)) (stroke (width 0) (type default)) (fill (type none)))))
+		(symbol "LoRaFlex:Part_JP6" (pin_names (offset 0.5)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) (property "Reference" "JP" (at 0 7.62 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "GPIO0 selector" (at 0 5.08 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "LoRaFlex:GPIO0_TSelector" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (symbol "Part_JP6_0_1" (rectangle (start -15.875 2.54) (end 15.875 -10.16) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "Part_JP6_1_1" (pin passive line (at -20.32 0 0) (length 4.445) (name "GPIO0" (effects (font (size 1 1)))) (number "1" (effects (font (size 0.8 0.8))))) (pin passive line (at -20.32 -2.54 0) (length 4.445) (name "RAD_DIO0" (effects (font (size 1 1)))) (number "2" (effects (font (size 0.8 0.8))))) (pin passive line (at -20.32 -5.08 0) (length 4.445) (name "EXP_INTA" (effects (font (size 1 1)))) (number "3" (effects (font (size 0.8 0.8))))) (pin passive line (at -20.32 -7.62 0) (length 4.445) (name "IN2" (effects (font (size 1 1)))) (number "4" (effects (font (size 0.8 0.8)))))) (embedded_fonts no))
+		(symbol "LoRaFlex:Part_J18" (pin_names (offset 0.5)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) (property "Reference" "J" (at 0 7.62 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "RAD DIO1" (at 0 5.08 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "LoRaFlex:PinHeader_1x02_P2.54mm_Vertical" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (symbol "Part_J18_0_1" (rectangle (start -15.875 2.54) (end 15.875 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "Part_J18_1_1" (pin passive line (at -20.32 0 0) (length 4.445) (name "RAD_DIO1" (effects (font (size 1 1)))) (number "1" (effects (font (size 0.8 0.8))))) (pin passive line (at 20.32 0 180) (length 4.445) (name "GND" (effects (font (size 1 1)))) (number "2" (effects (font (size 0.8 0.8)))))) (embedded_fonts no))
+		(symbol "LoRaFlex:Part_R12" (pin_names (offset 0.5)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) (property "Reference" "R" (at 0 7.62 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "10k" (at 0 5.08 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "LoRaFlex:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (symbol "Part_R12_0_1" (rectangle (start -15.875 2.54) (end 15.875 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "Part_R12_1_1" (pin passive line (at -20.32 0 0) (length 4.445) (name "1" (effects (font (size 1 1)))) (number "1" (effects (font (size 0.8 0.8))))) (pin passive line (at 20.32 0 180) (length 4.445) (name "2" (effects (font (size 1 1)))) (number "2" (effects (font (size 0.8 0.8)))))) (embedded_fonts no))
+		(symbol "LoRaFlex:Part_J16" (pin_names (offset 0.5)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) (property "Reference" "J" (at 0 7.62 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "IO1 IO2" (at 0 5.08 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "LoRaFlex:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (symbol "Part_J16_0_1" (rectangle (start -15.875 2.54) (end 15.875 -10.16) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "Part_J16_1_1" (pin passive line (at -20.32 0 0) (length 4.445) (name "GND" (effects (font (size 1 1)))) (number "1" (effects (font (size 0.8 0.8))))) (pin passive line (at -20.32 -2.54 0) (length 4.445) (name "IO1" (effects (font (size 1 1)))) (number "2" (effects (font (size 0.8 0.8))))) (pin passive line (at -20.32 -5.08 0) (length 4.445) (name "IO2" (effects (font (size 1 1)))) (number "3" (effects (font (size 0.8 0.8))))) (pin passive line (at -20.32 -7.62 0) (length 4.445) (name "MCU3V3" (effects (font (size 1 1)))) (number "4" (effects (font (size 0.8 0.8)))))) (embedded_fonts no))
+		(symbol "LoRaFlex:Part_J17" (pin_names (offset 0.5)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) (property "Reference" "J" (at 0 7.62 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "IN2 feedback contact" (at 0 5.08 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "LoRaFlex:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (symbol "Part_J17_0_1" (rectangle (start -15.875 2.54) (end 15.875 -7.62) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "Part_J17_1_1" (pin passive line (at -20.32 0 0) (length 4.445) (name "IN2_CONTACT" (effects (font (size 1 1)))) (number "1" (effects (font (size 0.8 0.8))))) (pin passive line (at -20.32 -2.54 0) (length 4.445) (name "GND" (effects (font (size 1 1)))) (number "2" (effects (font (size 0.8 0.8))))) (pin passive line (at -20.32 -5.08 0) (length 4.445) (name "GND" (effects (font (size 1 1)))) (number "3" (effects (font (size 0.8 0.8)))))) (embedded_fonts no))
+		(symbol "LoRaFlex:Part_R8" (pin_names (offset 0.5)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) (property "Reference" "R" (at 0 7.62 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "1k" (at 0 5.08 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "LoRaFlex:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (symbol "Part_R8_0_1" (rectangle (start -15.875 2.54) (end 15.875 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "Part_R8_1_1" (pin passive line (at -20.32 0 0) (length 4.445) (name "1" (effects (font (size 1 1)))) (number "1" (effects (font (size 0.8 0.8))))) (pin passive line (at 20.32 0 180) (length 4.445) (name "2" (effects (font (size 1 1)))) (number "2" (effects (font (size 0.8 0.8)))))) (embedded_fonts no))
+		(symbol "LoRaFlex:Part_R10" (pin_names (offset 0.5)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) (property "Reference" "R" (at 0 7.62 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "47k" (at 0 5.08 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "LoRaFlex:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (symbol "Part_R10_0_1" (rectangle (start -15.875 2.54) (end 15.875 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "Part_R10_1_1" (pin passive line (at -20.32 0 0) (length 4.445) (name "1" (effects (font (size 1 1)))) (number "1" (effects (font (size 0.8 0.8))))) (pin passive line (at 20.32 0 180) (length 4.445) (name "2" (effects (font (size 1 1)))) (number "2" (effects (font (size 0.8 0.8)))))) (embedded_fonts no))
+		(symbol "LoRaFlex:Part_R9" (pin_names (offset 0.5)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) (property "Reference" "R" (at 0 7.62 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "1k" (at 0 5.08 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "LoRaFlex:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (symbol "Part_R9_0_1" (rectangle (start -15.875 2.54) (end 15.875 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "Part_R9_1_1" (pin passive line (at -20.32 0 0) (length 4.445) (name "1" (effects (font (size 1 1)))) (number "1" (effects (font (size 0.8 0.8))))) (pin passive line (at 20.32 0 180) (length 4.445) (name "2" (effects (font (size 1 1)))) (number "2" (effects (font (size 0.8 0.8)))))) (embedded_fonts no))
+		(symbol "LoRaFlex:Part_R11" (pin_names (offset 0.5)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) (property "Reference" "R" (at 0 7.62 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "47k" (at 0 5.08 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "LoRaFlex:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (symbol "Part_R11_0_1" (rectangle (start -15.875 2.54) (end 15.875 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "Part_R11_1_1" (pin passive line (at -20.32 0 0) (length 4.445) (name "1" (effects (font (size 1 1)))) (number "1" (effects (font (size 0.8 0.8))))) (pin passive line (at 20.32 0 180) (length 4.445) (name "2" (effects (font (size 1 1)))) (number "2" (effects (font (size 0.8 0.8)))))) (embedded_fonts no))
+		(symbol "LoRaFlex:Part_C6" (pin_names (offset 0.5)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) (property "Reference" "C" (at 0 7.62 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "100nF" (at 0 5.08 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "LoRaFlex:C_Disc_D3.0mm_W1.6mm_P2.50mm" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (symbol "Part_C6_0_1" (rectangle (start -15.875 2.54) (end 15.875 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "Part_C6_1_1" (pin passive line (at -20.32 0 0) (length 4.445) (name "1" (effects (font (size 1 1)))) (number "1" (effects (font (size 0.8 0.8))))) (pin passive line (at 20.32 0 180) (length 4.445) (name "2" (effects (font (size 1 1)))) (number "2" (effects (font (size 0.8 0.8)))))) (embedded_fonts no))
+		(symbol "LoRaFlex:Part_R13" (pin_names (offset 0.5)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) (property "Reference" "R" (at 0 7.62 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "4.7k" (at 0 5.08 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "LoRaFlex:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (symbol "Part_R13_0_1" (rectangle (start -15.875 2.54) (end 15.875 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "Part_R13_1_1" (pin passive line (at -20.32 0 0) (length 4.445) (name "1" (effects (font (size 1 1)))) (number "1" (effects (font (size 0.8 0.8))))) (pin passive line (at 20.32 0 180) (length 4.445) (name "2" (effects (font (size 1 1)))) (number "2" (effects (font (size 0.8 0.8)))))) (embedded_fonts no))
+		(symbol "LoRaFlex:Part_R14" (pin_names (offset 0.5)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) (property "Reference" "R" (at 0 7.62 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "1k" (at 0 5.08 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "LoRaFlex:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (symbol "Part_R14_0_1" (rectangle (start -15.875 2.54) (end 15.875 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "Part_R14_1_1" (pin passive line (at -20.32 0 0) (length 4.445) (name "1" (effects (font (size 1 1)))) (number "1" (effects (font (size 0.8 0.8))))) (pin passive line (at 20.32 0 180) (length 4.445) (name "2" (effects (font (size 1 1)))) (number "2" (effects (font (size 0.8 0.8)))))) (embedded_fonts no))
+		(symbol "LoRaFlex:Part_C7" (pin_names (offset 0.5)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) (property "Reference" "C" (at 0 7.62 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "100nF" (at 0 5.08 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "LoRaFlex:C_Disc_D3.0mm_W1.6mm_P2.50mm" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (symbol "Part_C7_0_1" (rectangle (start -15.875 2.54) (end 15.875 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "Part_C7_1_1" (pin passive line (at -20.32 0 0) (length 4.445) (name "1" (effects (font (size 1 1)))) (number "1" (effects (font (size 0.8 0.8))))) (pin passive line (at 20.32 0 180) (length 4.445) (name "2" (effects (font (size 1 1)))) (number "2" (effects (font (size 0.8 0.8)))))) (embedded_fonts no))
 	)
 	(text "JP2 open whenever USB is attached; no automatic source isolation. JP3 select one 3.3 V source only."
 		(exclude_from_sim no)
@@ -7280,7 +6020,7 @@
 		)
 		(uuid "a6889eb9-c55b-42d4-82aa-df887af7175c")
 	)
-	(text "JP1 rows 7 and 9 share GPIO0; fit at most one. JP4 must be fitted with U3 installed and bus powered."
+	(text "JP6 connects GPIO0 to exactly one source: radio IRQ/BUSY, expander INTA or IN2. U3 is powered from SYS3V3 whenever fitted; JP3 must select a source."
 		(exclude_from_sim no)
 		(at 25 30 0)
 		(effects
@@ -7570,16 +6310,6 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 121.92) (xy 76.2 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0234ef0f-33a2-45c3-b2f1-535bb56d6df1")
-	)
-	(wire
-		(pts
 			(xy 290.83 370.84) (xy 295.91 370.84)
 		)
 		(stroke
@@ -7587,16 +6317,6 @@
 			(type default)
 		)
 		(uuid "025761c8-8813-45b8-bd15-ef0082886d10")
-	)
-	(wire
-		(pts
-			(xy 71.12 124.46) (xy 76.2 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "02b10f02-9527-49b9-b962-d95167ee1dc6")
 	)
 	(wire
 		(pts
@@ -7700,16 +6420,6 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 121.92) (xy 25.4 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1212e115-72b5-4dab-be4e-9a8630635a2e")
-	)
-	(wire
-		(pts
 			(xy 290.83 198.12) (xy 295.91 198.12)
 		)
 		(stroke
@@ -7737,16 +6447,6 @@
 			(type default)
 		)
 		(uuid "165db09b-4923-4ab7-8908-a0cc67a9e124")
-	)
-	(wire
-		(pts
-			(xy 71.12 132.08) (xy 76.2 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "17b95df0-f8af-4019-8ff5-ba85890e083d")
 	)
 	(wire
 		(pts
@@ -7830,16 +6530,6 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 271.78) (xy 134.62 271.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1fa0d911-56ef-44a6-9b97-7efe9d56aa8e")
-	)
-	(wire
-		(pts
 			(xy 30.48 55.88) (xy 25.4 55.88)
 		)
 		(stroke
@@ -7877,16 +6567,6 @@
 			(type default)
 		)
 		(uuid "2c8fc4d7-251f-4a0c-a9e5-9eabda7ea066")
-	)
-	(wire
-		(pts
-			(xy 30.48 124.46) (xy 25.4 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2e5829cd-bb72-4073-8fe7-62f8975f11d3")
 	)
 	(wire
 		(pts
@@ -7930,16 +6610,6 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 137.16) (xy 76.2 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "39852b6e-8894-4591-a28c-37fb3297b760")
-	)
-	(wire
-		(pts
 			(xy 139.7 345.44) (xy 134.62 345.44)
 		)
 		(stroke
@@ -7957,16 +6627,6 @@
 			(type default)
 		)
 		(uuid "3ac514a8-99ba-4578-bddd-cd69bd4b5de0")
-	)
-	(wire
-		(pts
-			(xy 250.19 175.26) (xy 245.11 175.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3aedaa3b-cb45-447e-86b2-785a9ffeee89")
 	)
 	(wire
 		(pts
@@ -8120,36 +6780,6 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 144.78) (xy 25.4 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "542de7da-c134-4f7d-b524-6c524456c069")
-	)
-	(wire
-		(pts
-			(xy 71.12 142.24) (xy 76.2 142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5491b450-4d82-4836-b635-3be6bba1f841")
-	)
-	(wire
-		(pts
-			(xy 180.34 152.4) (xy 185.42 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5bced213-4d51-4831-bc52-aaa114f0fb44")
-	)
-	(wire
-		(pts
 			(xy 71.12 198.12) (xy 76.2 198.12)
 		)
 		(stroke
@@ -8167,16 +6797,6 @@
 			(type default)
 		)
 		(uuid "5f25e490-be92-4441-ab56-d317c2dce954")
-	)
-	(wire
-		(pts
-			(xy 290.83 175.26) (xy 295.91 175.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "601b4974-bf3f-4dc1-9e3b-90188406cf9a")
 	)
 	(wire
 		(pts
@@ -8217,16 +6837,6 @@
 			(type default)
 		)
 		(uuid "65192dd7-1d8f-4c92-be2d-13fc26060124")
-	)
-	(wire
-		(pts
-			(xy 139.7 152.4) (xy 134.62 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "681da9c4-3063-4ff3-a376-961bba1d0269")
 	)
 	(wire
 		(pts
@@ -8277,26 +6887,6 @@
 			(type default)
 		)
 		(uuid "779f38ef-42c5-4cef-8202-c4c4e1c2e2eb")
-	)
-	(wire
-		(pts
-			(xy 139.7 175.26) (xy 134.62 175.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "781e562a-a9af-4b26-a67f-ea132f6eee77")
-	)
-	(wire
-		(pts
-			(xy 30.48 137.16) (xy 25.4 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7873d344-33a4-4fbc-8fd9-e5ac0687269a")
 	)
 	(wire
 		(pts
@@ -8357,16 +6947,6 @@
 			(type default)
 		)
 		(uuid "87c68890-3b7f-44aa-a14c-2a9999c92f59")
-	)
-	(wire
-		(pts
-			(xy 30.48 142.24) (xy 25.4 142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "87ec3c0b-20b8-40f3-b609-d249053ff08d")
 	)
 	(wire
 		(pts
@@ -8440,16 +7020,6 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 119.38) (xy 76.2 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "91c590c4-b20e-466e-bf5e-fe0faf5e7c31")
-	)
-	(wire
-		(pts
 			(xy 71.12 167.64) (xy 76.2 167.64)
 		)
 		(stroke
@@ -8457,26 +7027,6 @@
 			(type default)
 		)
 		(uuid "93028b8b-5fd9-4f35-aed1-1dba1969d50d")
-	)
-	(wire
-		(pts
-			(xy 71.12 139.7) (xy 76.2 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "94da6cb7-f5e6-4217-b618-d440e134fb44")
-	)
-	(wire
-		(pts
-			(xy 30.48 119.38) (xy 25.4 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9639014c-5755-4c1c-af51-25813b6e3a84")
 	)
 	(wire
 		(pts
@@ -8530,16 +7080,6 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 175.26) (xy 185.42 175.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "99c7a1fe-fe68-46c4-989d-dab8bbc43510")
-	)
-	(wire
-		(pts
 			(xy 71.12 88.9) (xy 76.2 88.9)
 		)
 		(stroke
@@ -8547,16 +7087,6 @@
 			(type default)
 		)
 		(uuid "9a272e40-0beb-4026-bf59-86aadaa072eb")
-	)
-	(wire
-		(pts
-			(xy 30.48 127) (xy 25.4 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9a5fb4ef-d9d8-4aca-945f-235b00e49a1b")
 	)
 	(wire
 		(pts
@@ -8620,16 +7150,6 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 127) (xy 76.2 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a52fd534-502d-4e3f-8a1e-b5921d88f90b")
-	)
-	(wire
-		(pts
 			(xy 71.12 172.72) (xy 76.2 172.72)
 		)
 		(stroke
@@ -8647,16 +7167,6 @@
 			(type default)
 		)
 		(uuid "a7860a2c-c2fe-45d6-9df1-49722444ce56")
-	)
-	(wire
-		(pts
-			(xy 71.12 129.54) (xy 76.2 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a8201ad9-4b15-497b-bb4a-4dd5a1fc4ffe")
 	)
 	(wire
 		(pts
@@ -8680,16 +7190,6 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 139.7) (xy 25.4 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "abc9ed8e-8245-4f26-81f7-6eac4ccca027")
-	)
-	(wire
-		(pts
 			(xy 139.7 83.82) (xy 134.62 83.82)
 		)
 		(stroke
@@ -8697,16 +7197,6 @@
 			(type default)
 		)
 		(uuid "ac2c4dae-080f-4b01-87b1-c57de0c7a219")
-	)
-	(wire
-		(pts
-			(xy 290.83 152.4) (xy 295.91 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "acbc5785-906a-482f-a902-3c2ffd27f283")
 	)
 	(wire
 		(pts
@@ -8880,16 +7370,6 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 152.4) (xy 245.11 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c73f514f-7f5a-4fb0-aa88-e7d42b2198bb")
-	)
-	(wire
-		(pts
 			(xy 71.12 223.52) (xy 76.2 223.52)
 		)
 		(stroke
@@ -8897,16 +7377,6 @@
 			(type default)
 		)
 		(uuid "d086c7bc-85be-473f-9b6f-2f831aca4723")
-	)
-	(wire
-		(pts
-			(xy 180.34 129.54) (xy 185.42 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d1cb0382-90f1-44f6-838e-900765a98a2d")
 	)
 	(wire
 		(pts
@@ -8970,16 +7440,6 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 144.78) (xy 76.2 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d86de425-95a2-495e-8aa0-7da259812626")
-	)
-	(wire
-		(pts
 			(xy 71.12 40.64) (xy 76.2 40.64)
 		)
 		(stroke
@@ -8997,16 +7457,6 @@
 			(type default)
 		)
 		(uuid "dbd03eb5-fb26-4557-bdc3-a15950cdd4ca")
-	)
-	(wire
-		(pts
-			(xy 250.19 83.82) (xy 245.11 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dd0429d2-008f-4b2f-aaeb-e9030b9fbdd4")
 	)
 	(wire
 		(pts
@@ -9090,16 +7540,6 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 134.62) (xy 25.4 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e6fa36e6-5c6c-4e01-92e7-f679bc5bfe90")
-	)
-	(wire
-		(pts
 			(xy 30.48 78.74) (xy 25.4 78.74)
 		)
 		(stroke
@@ -9117,16 +7557,6 @@
 			(type default)
 		)
 		(uuid "e9595dd1-4841-4ce7-a06f-c79481b60214")
-	)
-	(wire
-		(pts
-			(xy 290.83 83.82) (xy 295.91 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ea3aaec4-11f3-45bb-9508-336e9e3412e6")
 	)
 	(wire
 		(pts
@@ -9180,16 +7610,6 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 129.54) (xy 134.62 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f48b958c-fc51-46c7-a23a-cc06ff28e51b")
-	)
-	(wire
-		(pts
 			(xy 71.12 259.08) (xy 76.2 259.08)
 		)
 		(stroke
@@ -9200,16 +7620,6 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 271.78) (xy 185.42 271.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f5bcbb17-03f5-4af5-9720-1a5de309d246")
-	)
-	(wire
-		(pts
 			(xy 250.19 340.36) (xy 245.11 340.36)
 		)
 		(stroke
@@ -9217,16 +7627,6 @@
 			(type default)
 		)
 		(uuid "f5ed2d28-9a78-4ac0-9036-959ba7f24e87")
-	)
-	(wire
-		(pts
-			(xy 71.12 134.62) (xy 76.2 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f639e89d-2f0c-4ec3-943b-596e69a1b1b1")
 	)
 	(wire
 		(pts
@@ -9300,16 +7700,6 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 129.54) (xy 25.4 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fc58578b-0c68-42d8-a42e-8bee4203e196")
-	)
-	(wire
-		(pts
 			(xy 139.7 220.98) (xy 134.62 220.98)
 		)
 		(stroke
@@ -9330,16 +7720,6 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 132.08) (xy 25.4 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fda6044f-b3d4-44ab-ae11-b09df7bea540")
-	)
-	(wire
-		(pts
 			(xy 180.34 83.82) (xy 185.42 83.82)
 		)
 		(stroke
@@ -9357,16 +7737,6 @@
 			(type default)
 		)
 		(uuid "ffee82d5-16a9-4730-9631-1fe6b5666206")
-	)
-	(label "SYS3V3"
-		(at 134.62 271.78 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "021e2e38-f656-4d91-8c64-80f1579a48e4")
 	)
 	(label "GPA2"
 		(at 76.2 187.96 0)
@@ -9458,16 +7828,6 @@
 		)
 		(uuid "0a945b07-3ad1-4f3f-827e-5ef9ca97d94d")
 	)
-	(label "OVR_IN"
-		(at 185.42 152.4 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "0bf54ea7-77ed-40d4-9d51-a6c18fc430b0")
-	)
 	(label "EXT3V3"
 		(at 185.42 220.98 0)
 		(effects
@@ -9518,7 +7878,7 @@
 		)
 		(uuid "163c6bda-62d5-45d4-8655-4757bc890cee")
 	)
-	(label "EXP3V3"
+	(label "SYS3V3"
 		(at 25.4 187.96 0)
 		(effects
 			(font
@@ -9567,16 +7927,6 @@
 			(justify left bottom)
 		)
 		(uuid "1ee3d08d-9e50-4359-a0b3-80c4465bd7ae")
-	)
-	(label "EXP3V3"
-		(at 245.11 83.82 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "1f5045c7-1b5c-4545-bd3b-0106f8556ff3")
 	)
 	(label "PROT5V"
 		(at 185.42 106.68 0)
@@ -9629,36 +7979,6 @@
 		(uuid "25444289-cb4e-479c-8b98-27ca57a83f20")
 	)
 	(label "GND"
-		(at 185.42 129.54 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "25f29cb9-ec20-455a-aef9-a5e7b76c14ba")
-	)
-	(label "EXP_CS"
-		(at 76.2 137.16 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "2afc9a84-26da-4f1c-86f0-a8617aed6b96")
-	)
-	(label "GND"
-		(at 295.91 83.82 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "2cd17133-dd83-499f-8554-402ee8e49df9")
-	)
-	(label "GND"
 		(at 76.2 167.64 0)
 		(effects
 			(font
@@ -9678,7 +7998,7 @@
 		)
 		(uuid "3116c97d-1769-407e-9b5b-2310089e06ac")
 	)
-	(label "EXP3V3"
+	(label "SYS3V3"
 		(at 25.4 284.48 0)
 		(effects
 			(font
@@ -9707,16 +8027,6 @@
 			(justify left bottom)
 		)
 		(uuid "388576ff-a025-4647-9606-dcce3b9182cf")
-	)
-	(label "GPIO5"
-		(at 25.4 127 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "38ffd115-6ba5-4968-bcfc-4655e48d89e0")
 	)
 	(label "GND"
 		(at 25.4 78.74 0)
@@ -9748,36 +8058,6 @@
 		)
 		(uuid "3b0f0a61-3443-4789-a71b-816dc4e6333f")
 	)
-	(label "LED_CTL"
-		(at 76.2 142.24 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "3c00f5dc-0caf-4557-91d2-c0fcac20965b")
-	)
-	(label "GPIO0"
-		(at 25.4 134.62 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "3c0b782a-199d-4516-9bf6-0b6c96225e85")
-	)
-	(label "SPI_SCK"
-		(at 76.2 119.38 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "3e97df07-fc49-45f6-b18d-8628c4e94185")
-	)
 	(label "RAD_DIO1"
 		(at 25.4 91.44 0)
 		(effects
@@ -9797,16 +8077,6 @@
 			(justify left bottom)
 		)
 		(uuid "3fde376d-63fd-42cd-9bd2-bb0d41aedf56")
-	)
-	(label "RAD_DIO1"
-		(at 76.2 134.62 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "400b9c5c-273b-4525-b85a-b0c1017bc870")
 	)
 	(label "GND"
 		(at 245.11 365.76 0)
@@ -9838,7 +8108,7 @@
 		)
 		(uuid "473944c9-c004-4adf-88a3-d25998fa41d4")
 	)
-	(label "EXP3V3"
+	(label "GND"
 		(at 295.91 370.84 0)
 		(effects
 			(font
@@ -9878,16 +8148,6 @@
 		)
 		(uuid "4c0696f8-91f1-4de6-be2f-2b30f62b974e")
 	)
-	(label "OVR_IN"
-		(at 185.42 175.26 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "4d5caeae-e548-42d9-b06b-e6c045b06633")
-	)
 	(label "GPIO4"
 		(at 25.4 261.62 0)
 		(effects
@@ -9897,36 +8157,6 @@
 			(justify left bottom)
 		)
 		(uuid "4d5efc27-09e0-4763-bddf-c83c63b6b5a0")
-	)
-	(label "OVR_CONTACT"
-		(at 134.62 175.26 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "4d744580-0d3c-41c3-b8ac-fef1a64e5e92")
-	)
-	(label "OVR_IN"
-		(at 76.2 144.78 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "4e8a8101-551a-4dfc-be1d-b3cfad17091a")
-	)
-	(label "GPIO0"
-		(at 25.4 139.7 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "4f436c9b-72b4-4c73-9989-a78deb4a0f9a")
 	)
 	(label "SYS3V3"
 		(at 245.11 106.68 0)
@@ -9967,16 +8197,6 @@
 			(justify left bottom)
 		)
 		(uuid "53844e54-9989-4c2c-9d23-e3a88df0b5e1")
-	)
-	(label "OVR_CONTACT"
-		(at 134.62 129.54 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "5418932d-f872-4633-bbff-65a8ef5d631f")
 	)
 	(label "GPIO1"
 		(at 76.2 53.34 0)
@@ -10078,16 +8298,6 @@
 		)
 		(uuid "5e4323e3-653e-4bc1-bf5b-45329146fae1")
 	)
-	(label "GPIO7"
-		(at 25.4 124.46 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "60b36090-af28-486d-8549-5b0affc45aa1")
-	)
 	(label "LED_CTL"
 		(at 185.42 320.04 0)
 		(effects
@@ -10107,16 +8317,6 @@
 			(justify left bottom)
 		)
 		(uuid "62f28cbb-ff9c-4d7b-8ab3-3a42dbb82a7d")
-	)
-	(label "MCU3V3"
-		(at 134.62 152.4 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "6302b113-043c-47e7-b416-87fc5dc413d2")
 	)
 	(label "GPIO21"
 		(at 25.4 55.88 0)
@@ -10208,16 +8408,6 @@
 		)
 		(uuid "70667d43-6e0c-4803-9db5-8d904e94b458")
 	)
-	(label "GPIO3"
-		(at 25.4 132.08 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "70d1fb3f-7f0a-45f4-ad17-7609a2097308")
-	)
 	(label "GPIO21"
 		(at 76.2 231.14 0)
 		(effects
@@ -10258,16 +8448,6 @@
 		)
 		(uuid "77526be9-629a-44dd-a93b-74b9429b4945")
 	)
-	(label "EXP3V3"
-		(at 185.42 271.78 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "782d221e-a5be-4209-96a4-ec3ffe1a2d24")
-	)
 	(label "GPB2"
 		(at 25.4 172.72 0)
 		(effects
@@ -10278,16 +8458,6 @@
 		)
 		(uuid "78b99de0-a71a-40aa-9c91-c91f65f905a6")
 	)
-	(label "GPIO21"
-		(at 25.4 142.24 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "78f69f4d-6a3f-461e-85db-b3adf25321df")
-	)
 	(label "SYS3V3"
 		(at 245.11 60.96 0)
 		(effects
@@ -10297,16 +8467,6 @@
 			(justify left bottom)
 		)
 		(uuid "7aa21da0-265b-46e2-89f2-aca8e94a08cc")
-	)
-	(label "SPI_MISO"
-		(at 76.2 124.46 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "7d07cac9-e2b2-4975-963d-bd60e15ef9c1")
 	)
 	(label "SPI_SCK"
 		(at 25.4 355.6 0)
@@ -10388,16 +8548,6 @@
 		)
 		(uuid "8c8c1b7e-f2e4-4283-96d9-9c3fac8c5d99")
 	)
-	(label "RAD_CS"
-		(at 76.2 127 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "8d4edea8-aed9-4e78-b2f5-2a212b641c30")
-	)
 	(label "EXT3V3"
 		(at 185.42 246.38 0)
 		(effects
@@ -10417,16 +8567,6 @@
 			(justify left bottom)
 		)
 		(uuid "91db91b9-055e-4e6a-a826-1785b8a64f3f")
-	)
-	(label "EXP_INTA"
-		(at 76.2 139.7 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "941b68c7-70b8-4ef4-880f-866d9ec26826")
 	)
 	(label "GPA3"
 		(at 76.2 317.5 0)
@@ -10458,16 +8598,6 @@
 		)
 		(uuid "999b3222-9f0f-4993-903a-e528aa84b747")
 	)
-	(label "GPIO20"
-		(at 25.4 144.78 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "9a441b4b-9207-4158-a8cd-7e393995627e")
-	)
 	(label "GND"
 		(at 76.2 170.18 0)
 		(effects
@@ -10477,16 +8607,6 @@
 			(justify left bottom)
 		)
 		(uuid "9b556270-5077-4010-a97e-0d51b6e34c55")
-	)
-	(label "SPI_MOSI"
-		(at 76.2 121.92 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "9b90b22e-64f5-4c3d-a22b-0ffedcdb04b3")
 	)
 	(label "GPIO6"
 		(at 25.4 226.06 0)
@@ -10588,16 +8708,6 @@
 		)
 		(uuid "ac30e476-771e-466b-ac21-2850d6d85aa3")
 	)
-	(label "EXP_RST"
-		(at 295.91 175.26 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "ace58041-d41c-45a8-bee2-74ecbdce6c17")
-	)
 	(label "GPA7"
 		(at 76.2 327.66 0)
 		(effects
@@ -10618,16 +8728,6 @@
 		)
 		(uuid "ad8c3845-ca49-4024-a4a0-d8a4111784b8")
 	)
-	(label "EXP3V3"
-		(at 245.11 175.26 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "af0f4b43-c804-4fc4-a041-03c81c092a46")
-	)
 	(label "GND"
 		(at 76.2 40.64 0)
 		(effects
@@ -10638,26 +8738,6 @@
 		)
 		(uuid "b0daa406-d896-4b13-a591-08f09e4ec72b")
 	)
-	(label "EXP3V3"
-		(at 245.11 152.4 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "b4bc3d7a-f2e5-4786-aa86-5ef2f5732250")
-	)
-	(label "RAD_DIO0"
-		(at 76.2 132.08 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "b5e74a57-65fb-4a4b-94d3-d7b50be5dee0")
-	)
 	(label "GND"
 		(at 295.91 60.96 0)
 		(effects
@@ -10667,16 +8747,6 @@
 			(justify left bottom)
 		)
 		(uuid "b6bf33e7-11ea-482b-857c-9891dee58d71")
-	)
-	(label "GPIO1"
-		(at 25.4 137.16 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "bb63be6c-d48c-4b29-8e12-f6d622c11fad")
 	)
 	(label "MCU5V"
 		(at 25.4 254 0)
@@ -10747,16 +8817,6 @@
 			(justify left bottom)
 		)
 		(uuid "be6c9362-1a6f-4046-b810-be38a6952a69")
-	)
-	(label "GPIO6"
-		(at 25.4 121.92 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "c4691919-122f-48cc-a878-274907f06ae6")
 	)
 	(label "SYS3V3"
 		(at 245.11 38.1 0)
@@ -10928,16 +8988,6 @@
 		)
 		(uuid "e773992b-64a9-4ebb-bed6-70ac1ad17632")
 	)
-	(label "GPIO4"
-		(at 25.4 129.54 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "e793b9fc-9745-4f5e-89fb-d88ec895a63c")
-	)
 	(label "GPB7"
 		(at 76.2 294.64 0)
 		(effects
@@ -10947,16 +8997,6 @@
 			(justify left bottom)
 		)
 		(uuid "e875d563-1df9-498b-9ad6-e1d838f7272f")
-	)
-	(label "RAD_RST"
-		(at 76.2 129.54 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "ebfefd4a-5a42-4715-ab90-74534821e3da")
 	)
 	(label "GPIO10"
 		(at 25.4 50.8 0)
@@ -11008,16 +9048,6 @@
 		)
 		(uuid "f1e6bcf2-23bd-4752-85aa-053516359fce")
 	)
-	(label "GPIO10"
-		(at 25.4 119.38 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "f288da22-22ab-4e95-9629-34096434d156")
-	)
 	(label "GPIO0"
 		(at 76.2 55.88 0)
 		(effects
@@ -11027,16 +9057,6 @@
 			(justify left bottom)
 		)
 		(uuid "f340088f-b6b4-45e2-b4c6-47af8d143055")
-	)
-	(label "EXP_CS"
-		(at 295.91 152.4 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "f386ce79-d0dc-4948-bc12-e83f33c8fef9")
 	)
 	(label "GPIO2"
 		(at 76.2 50.8 0)
@@ -11048,7 +9068,7 @@
 		)
 		(uuid "f550650f-c602-4116-a673-2bb7354b5af0")
 	)
-	(label "EXP3V3"
+	(label "SYS3V3"
 		(at 25.4 317.5 0)
 		(effects
 			(font
@@ -11158,143 +9178,7 @@
 		)
 		(uuid "fff6ae5f-d868-4915-84de-03502196153c")
 	)
-	(symbol
-		(lib_id "LoRaFlex:Part_JP1")
-		(at 50.8 132.08 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "068c9ec9-75a1-4a5a-9ba5-dd212d9d576c")
-		(property "Reference" "JP1"
-			(at 50.8 111.76 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Signal mapping 2x11"
-			(at 50.8 114.3 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LoRaFlex:Part_JP1"
-			(at 50.8 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 50.8 132.08 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 50.8 132.08 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9afce47e-fbe2-4b10-b0c8-cc59943fc3f6")
-		)
-		(pin "2"
-			(uuid "d89dd255-90e8-4add-9370-0b10b5a3bb00")
-		)
-		(pin "3"
-			(uuid "44e6d57c-5687-4123-8e4b-6d799828bcee")
-		)
-		(pin "4"
-			(uuid "a3ed89c4-96cf-4af2-8e55-0170b9d7919c")
-		)
-		(pin "5"
-			(uuid "9facd994-6b95-49ed-96b6-aa6f912b8531")
-		)
-		(pin "6"
-			(uuid "f91ba8a5-d69a-44a8-9645-a8d1dacaac6d")
-		)
-		(pin "7"
-			(uuid "cc174d5f-b12b-4bfa-b968-75e337cde578")
-		)
-		(pin "8"
-			(uuid "d685489f-a235-4a46-8b2f-2f5de9d034ec")
-		)
-		(pin "9"
-			(uuid "826d94e2-5edc-4d22-bf94-4a0157ad9c45")
-		)
-		(pin "10"
-			(uuid "ffd7cc0b-5007-49f9-b62a-9d8d3dc7136b")
-		)
-		(pin "11"
-			(uuid "ac62cdd3-c273-48e3-a984-a2284c1dc843")
-		)
-		(pin "12"
-			(uuid "d2607e3c-3c05-4006-9063-e7f508cd93f7")
-		)
-		(pin "13"
-			(uuid "6863a3ce-3b60-498e-b353-eafd0529fc5b")
-		)
-		(pin "14"
-			(uuid "6df8552b-cf74-48e8-ac09-8b07070a7588")
-		)
-		(pin "15"
-			(uuid "dab3ef53-b716-4563-8101-a6cac843755f")
-		)
-		(pin "16"
-			(uuid "000debc1-adc1-4e70-83a3-ff21e1c18953")
-		)
-		(pin "17"
-			(uuid "4dbd2490-f0db-4e5f-8f41-feb6c29312b4")
-		)
-		(pin "18"
-			(uuid "94485e98-d2fa-4dae-9ee4-75677b683c29")
-		)
-		(pin "19"
-			(uuid "76b821a5-23c4-404d-8d08-940902e8651f")
-		)
-		(pin "20"
-			(uuid "08f1b3d4-6c64-43e7-87d9-31d4be82ba9f")
-		)
-		(pin "21"
-			(uuid "460416b9-6dc8-4886-9c81-740d05186374")
-		)
-		(pin "22"
-			(uuid "9444a626-897f-4993-9daf-7c4989317f93")
-		)
-		(instances
-			(project "LoRaFlex"
-				(path "/37bb310f-49b4-444f-8719-683d2408ee08"
-					(reference "JP1")
-					(unit 1)
-				)
-			)
-		)
-	)
+	(symbol (lib_id "LoRaFlex:Part_JP1") (at 50.8 132.08 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "068c9ec9-75a1-4a5a-9ba5-dd212d9d576c") (property "Reference" "JP1" (at 50.8 111.76 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "Signal mapping 2x8" (at 50.8 114.3 0) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Footprint" "LoRaFlex:PinHeader_2x08_P2.54mm_Vertical" (at 50.8 132.08 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Datasheet" "" (at 50.8 132.08 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 50.8 132.08 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "714edf53-a2c1-4e5a-8540-9e82c96c961f")) (pin "2" (uuid "5dd6d718-c646-496b-98f2-87f8bc518a5d")) (pin "3" (uuid "7a4558bb-13b3-45d8-942a-94e9662a0c2d")) (pin "4" (uuid "e7985708-1478-4732-8abd-4379be9e571d")) (pin "5" (uuid "714fc48e-632f-4deb-8075-5f87f69e2182")) (pin "6" (uuid "a2d04f16-c515-441f-8190-a23858398890")) (pin "7" (uuid "5260e56c-f7e8-4b34-8047-fd36e7060034")) (pin "8" (uuid "a0df25f6-8935-495c-b3dd-58aca9195b98")) (pin "9" (uuid "c6c393b5-c124-4d1f-bf51-e4f4155fd262")) (pin "10" (uuid "39f46131-571e-45ec-8e35-b7bfde77f927")) (pin "11" (uuid "ba403e3b-aed1-4cd1-8f77-9266a40b3682")) (pin "12" (uuid "4898f16c-7fc6-4373-b9e8-a30f9c75f4c5")) (pin "13" (uuid "b2318520-a23a-4f66-a99c-6e2c5e56a27a")) (pin "14" (uuid "262aa205-6ba1-4d08-ba05-9a5d3101f01c")) (pin "15" (uuid "53c13def-1e51-4614-bb91-11548e621003")) (pin "16" (uuid "33bc11bd-f230-405c-aba0-0cfee49cac30")) (instances (project "LoRaFlex" (path "/37bb310f-49b4-444f-8719-683d2408ee08" (reference "JP1") (unit 1)))))
 	(symbol
 		(lib_id "LoRaFlex:Part_TP1")
 		(at 270.51 368.3 0)
@@ -11492,7 +9376,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LoRaFlex:Part_D1"
+		(property "Footprint" "LoRaFlex:LED_D3.0mm"
 			(at 160.02 368.3 0)
 			(hide yes)
 			(show_name no)
@@ -11538,237 +9422,9 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "LoRaFlex:Part_J15")
-		(at 160.02 129.54 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "21a1ec9b-5cbc-4e6d-8470-3837fde3d970")
-		(property "Reference" "J15"
-			(at 160.02 121.92 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Case override dry contact"
-			(at 160.02 124.46 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LoRaFlex:Part_J15"
-			(at 160.02 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 160.02 129.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 160.02 129.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ada3d78f-3acc-457c-913d-18c1082c2004")
-		)
-		(pin "2"
-			(uuid "59f714dd-2942-4f34-a0b9-3fb5d9ba0522")
-		)
-		(instances
-			(project "LoRaFlex"
-				(path "/37bb310f-49b4-444f-8719-683d2408ee08"
-					(reference "J15")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "LoRaFlex:Part_R6")
-		(at 160.02 152.4 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "277433e3-2a3a-48e1-9325-f64586d89d68")
-		(property "Reference" "R6"
-			(at 160.02 144.78 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10k override pullup"
-			(at 160.02 147.32 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LoRaFlex:Part_R6"
-			(at 160.02 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 160.02 152.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 160.02 152.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2d7ddf7f-b121-49ef-8cc0-ccd32a62262c")
-		)
-		(pin "2"
-			(uuid "08da5997-9027-42d4-b395-3c93db0aaf0f")
-		)
-		(instances
-			(project "LoRaFlex"
-				(path "/37bb310f-49b4-444f-8719-683d2408ee08"
-					(reference "R6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "LoRaFlex:Part_C3")
-		(at 270.51 83.82 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "32243530-8890-4c5d-8c10-514205405e96")
-		(property "Reference" "C3"
-			(at 270.51 76.2 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100nF"
-			(at 270.51 78.74 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LoRaFlex:Part_C3"
-			(at 270.51 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 270.51 83.82 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 270.51 83.82 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1646a0f8-80e5-4bf8-843e-1e6fe2f3d140")
-		)
-		(pin "2"
-			(uuid "e23ee205-7188-4cc5-b888-761602164480")
-		)
-		(instances
-			(project "LoRaFlex"
-				(path "/37bb310f-49b4-444f-8719-683d2408ee08"
-					(reference "C3")
-					(unit 1)
-				)
-			)
-		)
-	)
+	(symbol (lib_id "LoRaFlex:Part_J15") (at 160.02 129.54 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp yes) (uuid "21a1ec9b-5cbc-4e6d-8470-3837fde3d970") (property "Reference" "J15" (at 160.02 121.92 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "IN1 override contact" (at 160.02 124.46 0) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Footprint" "LoRaFlex:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical" (at 160.02 129.54 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Datasheet" "" (at 160.02 129.54 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 160.02 129.54 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "08179203-567d-4de3-b9d3-42afae81ddf5")) (pin "2" (uuid "56ba909e-bb0d-422a-960c-7118db88ed0b")) (instances (project "LoRaFlex" (path "/37bb310f-49b4-444f-8719-683d2408ee08" (reference "J15") (unit 1)))))
+	(symbol (lib_id "LoRaFlex:Part_R6") (at 160.02 152.4 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp yes) (uuid "277433e3-2a3a-48e1-9325-f64586d89d68") (property "Reference" "R6" (at 160.02 144.78 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "4.7k" (at 160.02 147.32 0) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Footprint" "LoRaFlex:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal" (at 160.02 152.4 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Datasheet" "" (at 160.02 152.4 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 160.02 152.4 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "dfbede94-8095-4c97-88ab-b5a0d834fd34")) (pin "2" (uuid "184fc65d-ddb0-4835-bae9-4e06fee535be")) (instances (project "LoRaFlex" (path "/37bb310f-49b4-444f-8719-683d2408ee08" (reference "R6") (unit 1)))))
+	(symbol (lib_id "LoRaFlex:Part_C3") (at 270.51 83.82 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp yes) (uuid "32243530-8890-4c5d-8c10-514205405e96") (property "Reference" "C3" (at 270.51 76.2 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "100nF" (at 270.51 78.74 0) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Footprint" "LoRaFlex:C_Disc_D3.0mm_W1.6mm_P2.50mm" (at 270.51 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Datasheet" "" (at 270.51 83.82 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 270.51 83.82 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "c9e645a1-c5dd-4ab5-b216-38b223da644e")) (pin "2" (uuid "b0d05dbc-1887-444b-955b-4c2feea3c1bc")) (instances (project "LoRaFlex" (path "/37bb310f-49b4-444f-8719-683d2408ee08" (reference "C3") (unit 1)))))
 	(symbol
 		(lib_id "LoRaFlex:Part_R2")
 		(at 270.51 106.68 0)
@@ -12122,83 +9778,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "LoRaFlex:Part_R5")
-		(at 270.51 175.26 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "5afd530d-4298-4278-b2f4-c9a393efc483")
-		(property "Reference" "R5"
-			(at 270.51 167.64 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10k"
-			(at 270.51 170.18 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LoRaFlex:Part_R5"
-			(at 270.51 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 270.51 175.26 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 270.51 175.26 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8df19a8c-1a0d-48c8-8709-50a16a040112")
-		)
-		(pin "2"
-			(uuid "5bddf2f0-6b5d-470d-bd99-edf385dc6f36")
-		)
-		(instances
-			(project "LoRaFlex"
-				(path "/37bb310f-49b4-444f-8719-683d2408ee08"
-					(reference "R5")
-					(unit 1)
-				)
-			)
-		)
-	)
+	(symbol (lib_id "LoRaFlex:Part_R5") (at 270.51 175.26 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp yes) (uuid "5afd530d-4298-4278-b2f4-c9a393efc483") (property "Reference" "R5" (at 270.51 167.64 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "10k" (at 270.51 170.18 0) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Footprint" "LoRaFlex:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal" (at 270.51 175.26 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Datasheet" "" (at 270.51 175.26 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 270.51 175.26 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "1a0580f5-dbfb-43ae-b3d5-8d7a6426ab11")) (pin "2" (uuid "a07f159d-c427-4805-8a5b-64675c82daf3")) (instances (project "LoRaFlex" (path "/37bb310f-49b4-444f-8719-683d2408ee08" (reference "R5") (unit 1)))))
 	(symbol
 		(lib_id "LoRaFlex:Part_U1")
 		(at 50.8 46.99 0)
@@ -12960,83 +10540,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "LoRaFlex:Part_R4")
-		(at 270.51 152.4 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "975cfbd9-17c5-404f-a9b7-d11e22063d7c")
-		(property "Reference" "R4"
-			(at 270.51 144.78 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10k"
-			(at 270.51 147.32 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LoRaFlex:Part_R4"
-			(at 270.51 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 270.51 152.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 270.51 152.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7e8e8105-f3ab-4c38-bde1-ad4c20cfde0c")
-		)
-		(pin "2"
-			(uuid "49e8a991-e457-4e4a-ab83-275366888bab")
-		)
-		(instances
-			(project "LoRaFlex"
-				(path "/37bb310f-49b4-444f-8719-683d2408ee08"
-					(reference "R4")
-					(unit 1)
-				)
-			)
-		)
-	)
+	(symbol (lib_id "LoRaFlex:Part_R4") (at 270.51 152.4 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp yes) (uuid "975cfbd9-17c5-404f-a9b7-d11e22063d7c") (property "Reference" "R4" (at 270.51 144.78 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "10k" (at 270.51 147.32 0) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Footprint" "LoRaFlex:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal" (at 270.51 152.4 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Datasheet" "" (at 270.51 152.4 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 270.51 152.4 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "8c65cad2-1e18-4a2b-93ab-4f4aad2d6066")) (pin "2" (uuid "cf60897a-90a7-47a3-b70d-a8d39200df97")) (instances (project "LoRaFlex" (path "/37bb310f-49b4-444f-8719-683d2408ee08" (reference "R4") (unit 1)))))
 	(symbol
 		(lib_id "LoRaFlex:Part_J14")
 		(at 50.8 257.81 0)
@@ -13127,83 +10631,6 @@
 			(project "LoRaFlex"
 				(path "/37bb310f-49b4-444f-8719-683d2408ee08"
 					(reference "J14")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "LoRaFlex:Part_JP4")
-		(at 160.02 271.78 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "9fa15a0f-177d-4132-ba2b-986afd54f6ad")
-		(property "Reference" "JP4"
-			(at 160.02 264.16 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Expander power enable"
-			(at 160.02 266.7 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LoRaFlex:Part_JP4"
-			(at 160.02 271.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 160.02 271.78 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 160.02 271.78 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "15a9eb07-da0e-4020-9401-564ca58d0ad9")
-		)
-		(pin "2"
-			(uuid "13948aef-8e41-41c7-8316-c365e6faf64b")
-		)
-		(instances
-			(project "LoRaFlex"
-				(path "/37bb310f-49b4-444f-8719-683d2408ee08"
-					(reference "JP4")
 					(unit 1)
 				)
 			)
@@ -13498,7 +10925,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LoRaFlex:Part_J9"
+		(property "Footprint" "LoRaFlex:PinHeader_1x03_P2.54mm_Vertical"
 			(at 160.02 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -13655,7 +11082,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LoRaFlex:Part_J4"
+		(property "Footprint" "LoRaFlex:PinHeader_1x10_P2.54mm_Vertical"
 			(at 50.8 289.56 0)
 			(hide yes)
 			(show_name no)
@@ -13756,7 +11183,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LoRaFlex:Part_R1"
+		(property "Footprint" "LoRaFlex:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 			(at 160.02 345.44 0)
 			(hide yes)
 			(show_name no)
@@ -13987,7 +11414,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LoRaFlex:Part_J5"
+		(property "Footprint" "LoRaFlex:PinHeader_1x10_P2.54mm_Vertical"
 			(at 50.8 322.58 0)
 			(hide yes)
 			(show_name no)
@@ -14057,83 +11484,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "LoRaFlex:Part_R7")
-		(at 160.02 175.26 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "e4f05cbb-b03f-4e13-9c60-059da074673a")
-		(property "Reference" "R7"
-			(at 160.02 167.64 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1k override series"
-			(at 160.02 170.18 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "LoRaFlex:Part_R7"
-			(at 160.02 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 160.02 175.26 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 160.02 175.26 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "cbc2fd15-8838-49ec-86fd-4e09379ad5c7")
-		)
-		(pin "2"
-			(uuid "7fb96436-e1f8-4e6e-8b5b-72f60d8612a5")
-		)
-		(instances
-			(project "LoRaFlex"
-				(path "/37bb310f-49b4-444f-8719-683d2408ee08"
-					(reference "R7")
-					(unit 1)
-				)
-			)
-		)
-	)
+	(symbol (lib_id "LoRaFlex:Part_R7") (at 160.02 175.26 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp yes) (uuid "e4f05cbb-b03f-4e13-9c60-059da074673a") (property "Reference" "R7" (at 160.02 167.64 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "1k" (at 160.02 170.18 0) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Footprint" "LoRaFlex:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal" (at 160.02 175.26 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Datasheet" "" (at 160.02 175.26 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 160.02 175.26 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "06d5bc24-a495-4307-a52e-a6dfa2b0b0a6")) (pin "2" (uuid "744e3a9d-74e6-4528-be4d-314ac88561b6")) (instances (project "LoRaFlex" (path "/37bb310f-49b4-444f-8719-683d2408ee08" (reference "R7") (unit 1)))))
 	(symbol
 		(lib_id "LoRaFlex:Part_U3")
 		(at 50.8 184.15 0)
@@ -14165,7 +11516,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LoRaFlex:Part_U3"
+		(property "Footprint" "LoRaFlex:DIP-28_W7.62mm_Socket"
 			(at 50.8 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -14320,7 +11671,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LoRaFlex:Part_JP5"
+		(property "Footprint" "LoRaFlex:PinHeader_1x03_P2.54mm_Vertical"
 			(at 160.02 321.31 0)
 			(hide yes)
 			(show_name no)
@@ -14400,7 +11751,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LoRaFlex:Part_C4"
+		(property "Footprint" "LoRaFlex:CP_Radial_D5.0mm_P2.50mm"
 			(at 270.51 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -14449,13 +11800,85 @@
 	(text "Power flags tell ERC where power enters through connectors or links. They do not prove that a populated configuration is valid; check jumper and population profiles separately." (exclude_from_sim no) (at 330.2 40.64 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "d6bd9bcf-fe73-4f72-99bc-4718e9b5dfc5"))
 	(text "GND: board return. Enters through J8 pin 2 (external 5 V) or the module USB ground." (exclude_from_sim no) (at 330.2 58.42 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "3d748063-1a3e-4707-bd43-f84a49c7d1a4"))
 	(text "MCU5V: supplied by the module USB connector, or by J8 -> F1 -> D2 -> JP2 when JP2 is fitted. Never both unless qualified." (exclude_from_sim no) (at 355.6 60.96 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "d5c4201e-3a59-45d1-8676-749283be8e3d"))
-	(text "EXP3V3: supplied only when JP3 selects a source for SYS3V3 and the expander power link is fitted." (exclude_from_sim no) (at 381.0 63.5 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "568db912-adbe-40b6-abec-0efba3e03c5e"))
+	(text "SYS3V3: supplied only when JP3 selects MCU3V3 or the J9 regulator output." (exclude_from_sim no) (at 381.0 63.5 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "568db912-adbe-40b6-abec-0efba3e03c5e"))
 	(symbol (lib_id "LoRaFlex:PWR_FLAG") (at 330.2 50.8 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board no) (in_pos_files no) (dnp no) (uuid "69acefa2-1c32-466e-9d86-3bbc2a5beec9") (property "Reference" "#FLG01" (at 330.2 45.72 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Value" "PWR_FLAG" (at 330.2 46.989999999999995 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 330.2 50.8 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 330.2 50.8 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "" (at 330.2 50.8 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "b05b1470-9e76-4638-a04a-55a71d4bd2df")) (instances (project "LoRaFlex" (path "/37bb310f-49b4-444f-8719-683d2408ee08" (reference "#FLG01") (unit 1)))))
 	(label "GND" (at 330.2 50.8 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "18d7f6ce-b8eb-4313-905f-55e6a27b104f"))
 	(symbol (lib_id "LoRaFlex:PWR_FLAG") (at 355.59999999999997 50.8 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board no) (in_pos_files no) (dnp no) (uuid "562fb005-5c67-436c-8243-adafbeafbc02") (property "Reference" "#FLG02" (at 355.59999999999997 45.72 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Value" "PWR_FLAG" (at 355.59999999999997 46.989999999999995 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 355.59999999999997 50.8 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 355.59999999999997 50.8 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "" (at 355.59999999999997 50.8 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "cd11b40c-376c-4377-9ac4-976f39106f8c")) (instances (project "LoRaFlex" (path "/37bb310f-49b4-444f-8719-683d2408ee08" (reference "#FLG02") (unit 1)))))
 	(label "MCU5V" (at 355.59999999999997 50.8 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "952d59e5-44cf-4e0f-af2b-2e77fbeec86b"))
 	(symbol (lib_id "LoRaFlex:PWR_FLAG") (at 381.0 50.8 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board no) (in_pos_files no) (dnp no) (uuid "ab4003d2-7f5a-4f1a-88fb-dc6178667ead") (property "Reference" "#FLG03" (at 381.0 45.72 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Value" "PWR_FLAG" (at 381.0 46.989999999999995 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 381.0 50.8 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 381.0 50.8 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "" (at 381.0 50.8 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "a13ecf95-08dd-4bb4-9b31-480b85eacb97")) (instances (project "LoRaFlex" (path "/37bb310f-49b4-444f-8719-683d2408ee08" (reference "#FLG03") (unit 1)))))
-	(label "EXP3V3" (at 381.0 50.8 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "4a17f3ae-5395-4015-97fa-56f99bacc7e2"))
+	(label "SYS3V3" (at 381.0 50.8 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "4a17f3ae-5395-4015-97fa-56f99bacc7e2"))
+	(symbol (lib_id "LoRaFlex:Part_JP6") (at 355.6 96.52 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "cbf564b3-ae05-4126-88fa-969a61b41a4d") (property "Reference" "JP6" (at 355.6 88.9 0) (effects (font (size 1.27 1.27)))) (property "Value" "GPIO0 selector" (at 355.6 91.44 0) (effects (font (size 1 1)))) (property "Footprint" "LoRaFlex:GPIO0_TSelector" (at 355.6 96.52 0) (hide yes) (effects (font (size 1 1)))) (property "Datasheet" "" (at 355.6 96.52 0) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 355.6 96.52 0) (hide yes) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "9505d302-0bdb-486c-8fbd-b7a0d5ba8b63")) (pin "2" (uuid "610430a7-a879-46cf-b61a-cb8a7c0013d7")) (pin "3" (uuid "52d81c92-4a41-442f-9d4a-2e136ca66f92")) (pin "4" (uuid "60ee44e0-13ca-48c9-ba75-26202f26e0f9")) (instances (project "LoRaFlex" (path "/37bb310f-49b4-444f-8719-683d2408ee08" (reference "JP6") (unit 1)))))
+	(symbol (lib_id "LoRaFlex:Part_J18") (at 355.6 119.38 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp yes) (uuid "d9115d35-9c2b-440a-84b9-cb065bc0a537") (property "Reference" "J18" (at 355.6 111.76 0) (effects (font (size 1.27 1.27)))) (property "Value" "RAD DIO1" (at 355.6 114.3 0) (effects (font (size 1 1)))) (property "Footprint" "LoRaFlex:PinHeader_1x02_P2.54mm_Vertical" (at 355.6 119.38 0) (hide yes) (effects (font (size 1 1)))) (property "Datasheet" "" (at 355.6 119.38 0) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 355.6 119.38 0) (hide yes) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "cfb143ea-da71-4064-a33c-19e885d15650")) (pin "2" (uuid "6e367ec5-36e4-44e5-8b0d-e591ccfdd88b")) (instances (project "LoRaFlex" (path "/37bb310f-49b4-444f-8719-683d2408ee08" (reference "J18") (unit 1)))))
+	(symbol (lib_id "LoRaFlex:Part_R12") (at 355.6 134.62 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "6b5f1bc3-c82b-43b1-b151-c5be802d3ba7") (property "Reference" "R12" (at 355.6 127 0) (effects (font (size 1.27 1.27)))) (property "Value" "10k" (at 355.6 129.54 0) (effects (font (size 1 1)))) (property "Footprint" "LoRaFlex:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal" (at 355.6 134.62 0) (hide yes) (effects (font (size 1 1)))) (property "Datasheet" "" (at 355.6 134.62 0) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 355.6 134.62 0) (hide yes) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "4c0f6a42-281e-49b3-b065-ca871bd5623f")) (pin "2" (uuid "13bd9eee-c5f2-484c-a10c-ff2767c82598")) (instances (project "LoRaFlex" (path "/37bb310f-49b4-444f-8719-683d2408ee08" (reference "R12") (unit 1)))))
+	(symbol (lib_id "LoRaFlex:Part_J16") (at 355.6 149.86 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp yes) (uuid "d06d5182-2fec-48c9-a9cc-6442cc9e6cb8") (property "Reference" "J16" (at 355.6 142.24 0) (effects (font (size 1.27 1.27)))) (property "Value" "IO1 IO2" (at 355.6 144.78 0) (effects (font (size 1 1)))) (property "Footprint" "LoRaFlex:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical" (at 355.6 149.86 0) (hide yes) (effects (font (size 1 1)))) (property "Datasheet" "" (at 355.6 149.86 0) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 355.6 149.86 0) (hide yes) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "b5659a3d-7337-4bfc-a87a-0a2b76debf63")) (pin "2" (uuid "ab0d6eb3-9976-484c-8d55-05c1936ed94f")) (pin "3" (uuid "b6d57099-a98f-4445-b74a-472b33f1ba0a")) (pin "4" (uuid "a6ebe392-da7e-49c0-a853-6fad6605e90a")) (instances (project "LoRaFlex" (path "/37bb310f-49b4-444f-8719-683d2408ee08" (reference "J16") (unit 1)))))
+	(symbol (lib_id "LoRaFlex:Part_J17") (at 355.6 172.72 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp yes) (uuid "3e7869d2-51da-41e2-8ef0-6b147a46885d") (property "Reference" "J17" (at 355.6 165.1 0) (effects (font (size 1.27 1.27)))) (property "Value" "IN2 feedback contact" (at 355.6 167.64 0) (effects (font (size 1 1)))) (property "Footprint" "LoRaFlex:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical" (at 355.6 172.72 0) (hide yes) (effects (font (size 1 1)))) (property "Datasheet" "" (at 355.6 172.72 0) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 355.6 172.72 0) (hide yes) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "0a5fe5bb-9cc1-492a-84a9-234b2fb29edb")) (pin "2" (uuid "a652743d-a6f0-4a76-a332-c2563e3188bb")) (pin "3" (uuid "04d91b46-39eb-415c-9691-9e98bdaeec79")) (instances (project "LoRaFlex" (path "/37bb310f-49b4-444f-8719-683d2408ee08" (reference "J17") (unit 1)))))
+	(symbol (lib_id "LoRaFlex:Part_R8") (at 355.6 193.04 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "08d71038-7391-4d35-92a3-6c0a6b85034c") (property "Reference" "R8" (at 355.6 185.42 0) (effects (font (size 1.27 1.27)))) (property "Value" "1k" (at 355.6 187.96 0) (effects (font (size 1 1)))) (property "Footprint" "LoRaFlex:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal" (at 355.6 193.04 0) (hide yes) (effects (font (size 1 1)))) (property "Datasheet" "" (at 355.6 193.04 0) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 355.6 193.04 0) (hide yes) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "b0784fbc-09a7-4e60-bb07-0b918da90908")) (pin "2" (uuid "0067cf29-5dc4-44a8-a8eb-6cdb34ee2ba5")) (instances (project "LoRaFlex" (path "/37bb310f-49b4-444f-8719-683d2408ee08" (reference "R8") (unit 1)))))
+	(symbol (lib_id "LoRaFlex:Part_R10") (at 355.6 208.28 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "f032bc18-f2f1-40c0-aeb4-6eea9144d17c") (property "Reference" "R10" (at 355.6 200.66 0) (effects (font (size 1.27 1.27)))) (property "Value" "47k" (at 355.6 203.2 0) (effects (font (size 1 1)))) (property "Footprint" "LoRaFlex:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal" (at 355.6 208.28 0) (hide yes) (effects (font (size 1 1)))) (property "Datasheet" "" (at 355.6 208.28 0) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 355.6 208.28 0) (hide yes) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "25e1d910-d49e-49ea-9ce1-013b288a4dfe")) (pin "2" (uuid "3b3b93b4-ae61-4ac2-9fe2-0c61bb5ad616")) (instances (project "LoRaFlex" (path "/37bb310f-49b4-444f-8719-683d2408ee08" (reference "R10") (unit 1)))))
+	(symbol (lib_id "LoRaFlex:Part_R9") (at 355.6 223.52 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "78788a26-ff2d-4d18-8624-91661d9b85d7") (property "Reference" "R9" (at 355.6 215.9 0) (effects (font (size 1.27 1.27)))) (property "Value" "1k" (at 355.6 218.44 0) (effects (font (size 1 1)))) (property "Footprint" "LoRaFlex:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal" (at 355.6 223.52 0) (hide yes) (effects (font (size 1 1)))) (property "Datasheet" "" (at 355.6 223.52 0) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 355.6 223.52 0) (hide yes) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "3c2df644-0db4-4893-a17c-2a20aba6c59e")) (pin "2" (uuid "541bb378-5ed4-4e1e-b308-56ac3f33459b")) (instances (project "LoRaFlex" (path "/37bb310f-49b4-444f-8719-683d2408ee08" (reference "R9") (unit 1)))))
+	(symbol (lib_id "LoRaFlex:Part_R11") (at 355.6 238.76 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "d2ea05f4-7dde-4418-8535-89544286b03f") (property "Reference" "R11" (at 355.6 231.14 0) (effects (font (size 1.27 1.27)))) (property "Value" "47k" (at 355.6 233.68 0) (effects (font (size 1 1)))) (property "Footprint" "LoRaFlex:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal" (at 355.6 238.76 0) (hide yes) (effects (font (size 1 1)))) (property "Datasheet" "" (at 355.6 238.76 0) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 355.6 238.76 0) (hide yes) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "0b3de52e-b1f1-4120-b976-6085ce4d546d")) (pin "2" (uuid "445a9cb9-5e50-4bef-a974-07ecc9ed0ef8")) (instances (project "LoRaFlex" (path "/37bb310f-49b4-444f-8719-683d2408ee08" (reference "R11") (unit 1)))))
+	(symbol (lib_id "LoRaFlex:Part_C6") (at 355.6 254 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp yes) (uuid "6497e440-bd5b-4264-8fac-6e470dbbadb7") (property "Reference" "C6" (at 355.6 246.38 0) (effects (font (size 1.27 1.27)))) (property "Value" "100nF" (at 355.6 248.92 0) (effects (font (size 1 1)))) (property "Footprint" "LoRaFlex:C_Disc_D3.0mm_W1.6mm_P2.50mm" (at 355.6 254 0) (hide yes) (effects (font (size 1 1)))) (property "Datasheet" "" (at 355.6 254 0) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 355.6 254 0) (hide yes) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "354b6e45-c649-4f3c-8751-ad3ad0d50a89")) (pin "2" (uuid "55b90af9-e634-4c4d-8323-2e6cb18d58b5")) (instances (project "LoRaFlex" (path "/37bb310f-49b4-444f-8719-683d2408ee08" (reference "C6") (unit 1)))))
+	(symbol (lib_id "LoRaFlex:Part_R13") (at 355.6 269.24 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp yes) (uuid "c3ea2e90-b259-439b-a043-8fe70204906e") (property "Reference" "R13" (at 355.6 261.62 0) (effects (font (size 1.27 1.27)))) (property "Value" "4.7k" (at 355.6 264.16 0) (effects (font (size 1 1)))) (property "Footprint" "LoRaFlex:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal" (at 355.6 269.24 0) (hide yes) (effects (font (size 1 1)))) (property "Datasheet" "" (at 355.6 269.24 0) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 355.6 269.24 0) (hide yes) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "7f5dd9c7-5cf9-434c-b92c-b9e5940671b1")) (pin "2" (uuid "c1a31fb7-ab7b-4bf8-94b1-cc27e44e2f61")) (instances (project "LoRaFlex" (path "/37bb310f-49b4-444f-8719-683d2408ee08" (reference "R13") (unit 1)))))
+	(symbol (lib_id "LoRaFlex:Part_R14") (at 355.6 284.48 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp yes) (uuid "70b1424d-42b8-4828-befd-e5b2a34869dd") (property "Reference" "R14" (at 355.6 276.86 0) (effects (font (size 1.27 1.27)))) (property "Value" "1k" (at 355.6 279.4 0) (effects (font (size 1 1)))) (property "Footprint" "LoRaFlex:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal" (at 355.6 284.48 0) (hide yes) (effects (font (size 1 1)))) (property "Datasheet" "" (at 355.6 284.48 0) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 355.6 284.48 0) (hide yes) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "d099d047-c2a0-4f97-b93a-4316481f20f1")) (pin "2" (uuid "37fa1fa6-b64d-4a0a-a5af-b6decf24a6dd")) (instances (project "LoRaFlex" (path "/37bb310f-49b4-444f-8719-683d2408ee08" (reference "R14") (unit 1)))))
+	(symbol (lib_id "LoRaFlex:Part_C7") (at 355.6 299.72 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp yes) (uuid "2b06155d-7c1b-49c8-acdd-f47b69e7ef85") (property "Reference" "C7" (at 355.6 292.1 0) (effects (font (size 1.27 1.27)))) (property "Value" "100nF" (at 355.6 294.64 0) (effects (font (size 1 1)))) (property "Footprint" "LoRaFlex:C_Disc_D3.0mm_W1.6mm_P2.50mm" (at 355.6 299.72 0) (hide yes) (effects (font (size 1 1)))) (property "Datasheet" "" (at 355.6 299.72 0) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 355.6 299.72 0) (hide yes) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "f97d1cc6-c688-4917-827a-2369def35558")) (pin "2" (uuid "b829a5ac-993d-4052-877d-50c3e77abe93")) (instances (project "LoRaFlex" (path "/37bb310f-49b4-444f-8719-683d2408ee08" (reference "C7") (unit 1)))))
+	(label "GPIO10" (at 30.48 119.38 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "54e05a82-e162-4934-8708-565f5f12d359"))
+	(label "SPI_SCK" (at 71.12 119.38 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "01402652-7301-4c3b-abba-b8bbada77817"))
+	(label "GPIO6" (at 30.48 121.92 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "392536e4-1d1a-492d-b871-15677223932c"))
+	(label "SPI_MOSI" (at 71.12 121.92 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "3def5003-44a0-4787-9b56-d0d5dee37047"))
+	(label "GPIO7" (at 30.48 124.46 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "35241853-46b5-4676-a0fe-0cab66e5f30a"))
+	(label "SPI_MISO" (at 71.12 124.46 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "2069dcbf-0935-420b-bd92-7b5dba61c830"))
+	(label "GPIO5" (at 30.48 127 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "9e90eb72-266c-476d-9a71-3ad57b7611d5"))
+	(label "RAD_CS" (at 71.12 127 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "dbd789e5-026d-4c31-b332-a51de7652cd6"))
+	(label "GPIO4" (at 30.48 129.54 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "4751849d-98bd-46df-9302-b4156012febb"))
+	(label "RAD_RST" (at 71.12 129.54 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "80741aaf-2dd6-4dfc-beb0-0b5764680cd7"))
+	(label "GPIO2" (at 30.48 132.08 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "cf8d2ac1-fe87-4e7a-bf44-644392909c6b"))
+	(label "EXP_CS" (at 71.12 132.08 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "a245023f-97cb-4f57-8622-ebf93629168b"))
+	(label "GPIO21" (at 30.48 134.62 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "72b6db7a-4793-4e03-8f2b-42a280c3f3dd"))
+	(label "LED_CTL" (at 71.12 134.62 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "ce90712b-e6a8-489b-98a8-901f0267539f"))
+	(label "GPIO20" (at 30.48 137.16 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "993394b4-0eaa-4cba-88c3-e61fe5e31958"))
+	(label "IN1" (at 71.12 137.16 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "f763a93b-a97e-468c-b247-a89a4de99ba8"))
+	(label "GPIO0" (at 335.28 96.52 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "a5185a25-8cf9-4af9-80b9-c0784ca6828c"))
+	(label "RAD_DIO0" (at 335.28 99.06 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "57a5c6eb-0091-416f-9b2f-2b1742835b5b"))
+	(label "EXP_INTA" (at 335.28 101.6 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "3a7e6029-4cce-46aa-b0c6-f6f2539998ef"))
+	(label "IN2" (at 335.28 104.14 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "07477d75-dc0b-4c50-a211-d3cd65fddc81"))
+	(label "RAD_DIO1" (at 335.28 119.38 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "fdffa21c-db4b-40b3-83ff-33c8d2814cb9"))
+	(label "GND" (at 375.92 119.38 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "6bd42738-02f6-4f16-8e18-d60acf381dba"))
+	(label "GPIO2" (at 335.28 134.62 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "6c18c03a-a06a-4c0e-aaf1-925b703ffb59"))
+	(label "MCU3V3" (at 375.92 134.62 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "5fc62dca-6e1b-41eb-b0df-7d6d43d3b8d1"))
+	(label "GND" (at 335.28 149.86 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "dca4b66f-bf2f-48ae-b70b-ff96b7ae1323"))
+	(label "IO1" (at 335.28 152.4 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "651b1bc9-219a-4374-8ddd-ae01428cd960"))
+	(label "IO2" (at 335.28 154.94 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "596499de-e177-465b-b8e7-aa1c93bef53e"))
+	(label "MCU3V3" (at 335.28 157.48 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "56717d6d-fd29-4a52-a781-ad521845e3b7"))
+	(label "IN1_CONTACT" (at 139.7 129.54 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "fd990c4a-ab83-428d-9be6-b6b4c8c10c19"))
+	(label "GND" (at 180.34 129.54 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "192dee67-e071-4879-b17f-12ca9c92fabd"))
+	(label "IN2_CONTACT" (at 335.28 172.72 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "eb2e491d-e6e8-454b-9142-e14c7f2d1279"))
+	(label "GND" (at 335.28 175.26 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "ec9cbd79-ca41-4384-ba37-6b21dc6670a1"))
+	(label "GND" (at 335.28 177.8 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "196b906f-a2e2-4d6b-9cd4-99001da8c401"))
+	(label "GPIO3" (at 335.28 193.04 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "57ce2f88-87db-4b7f-9c93-75b4b195ea79"))
+	(label "IO1" (at 375.92 193.04 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "4d0aec14-0a0b-4a97-99d5-20ba30555214"))
+	(label "GPIO3" (at 335.28 208.28 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "a2123c27-24b6-48bf-b814-4d2948015536"))
+	(label "GND" (at 375.92 208.28 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "6189665d-f9b6-485c-8fa0-30e94c6f3733"))
+	(label "GPIO1" (at 335.28 223.52 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "fe39fe68-4b53-43fe-98a0-aa9ab010d3fc"))
+	(label "IO2" (at 375.92 223.52 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "0c0c742a-ab83-4b33-9068-69a84691ca95"))
+	(label "GPIO1" (at 335.28 238.76 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "f4684235-6fec-4bc0-966c-99cdaccac0b7"))
+	(label "GND" (at 375.92 238.76 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "543d1b4a-eec3-45d5-bcce-21fb534a5419"))
+	(label "MCU3V3" (at 139.7 152.4 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "d3a59b65-7f4d-4ac9-a1b6-c08189ba1217"))
+	(label "IN1" (at 180.34 152.4 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "17303d28-c1ce-478b-9d45-b5067eb131d6"))
+	(label "IN1" (at 139.7 175.26 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "bacae97d-f2f2-412f-927d-2bb64cb1c12c"))
+	(label "IN1_CONTACT" (at 180.34 175.26 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "5754c88a-2bf4-49a0-9dc3-758df59399aa"))
+	(label "IN1" (at 335.28 254 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "8edf68f8-c4f4-4132-b2e8-3430a842be8f"))
+	(label "GND" (at 375.92 254 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "a46a63e8-d416-4b8f-b424-3a4caa6d64ae"))
+	(label "MCU3V3" (at 335.28 269.24 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "1c0ae540-a8db-4ba8-bdff-d86b768204c9"))
+	(label "IN2" (at 375.92 269.24 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "364758aa-e8e9-4cc3-828f-f77c30f5009a"))
+	(label "IN2" (at 335.28 284.48 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "4173ad0f-d586-44f8-a886-686317ea2c93"))
+	(label "IN2_CONTACT" (at 375.92 284.48 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "bed3ca7e-f323-413e-a9e3-60986981339a"))
+	(label "IN2" (at 335.28 299.72 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "8ad3edcf-ad88-4656-8f4f-f087b89be7f4"))
+	(label "GND" (at 375.92 299.72 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "a58ade4b-346e-46f7-b702-5806cd5145c8"))
+	(label "SYS3V3" (at 250.19 152.4 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "b24cc682-f699-4fe2-be1d-e35d851c31d9"))
+	(label "EXP_CS" (at 290.83 152.4 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "a1bad64b-15ad-4e4a-8036-6eb57c8d219b"))
+	(label "SYS3V3" (at 250.19 175.26 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "87d276c9-4a5b-476a-8be6-fad33502d7f8"))
+	(label "EXP_RST" (at 290.83 175.26 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "a0d5ebf4-2ad5-4f9d-a9f1-b25ccf91a41f"))
+	(label "SYS3V3" (at 250.19 83.82 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "5b5e28a7-6de9-4eec-a0b6-f0f7de863c1c"))
+	(label "GND" (at 290.83 83.82 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "a9b5a408-b48f-44cd-9a60-91e47accf28c"))
 	(sheet_instances
 		(path "/"
 			(page "1")

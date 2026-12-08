@@ -4,7 +4,8 @@ Run against this project's PCB as supplied; graph checks use its 0.635mm routing
 from collections import defaultdict
 from pathlib import Path
 import math
-from kicad_reader import load_sexpr, items, item, value, prop, net_name
+from kicad_reader import load_sexpr, items, item, value, prop, net_name, pad_geometry, pad_distance, point_segment_distance
+EXPECTED_PADS = 267  # through-hole pads with a schematic pin
 
 ROOT = Path(__file__).resolve().parents[1]
 b = load_sexpr(ROOT/'LoRaFlex.kicad_pcb')
@@ -73,50 +74,60 @@ for ref,inst in instances.items():
                 assert len(names)==1,(ref,pn,names)
                 expected[(ref,pn)]=names.pop()
 actual={}
+geometry={(g['ref'],g['num']):g for g in pad_geometry(b)}
 for ref,fp in footprints.items():
     if ref not in instances:
         assert 'board_only' in item(fp,'attr',[]),ref
         continue
-    x,y=coords(fp,'at')
-    a=item(fp,'at'); assert len(a)==3 or float(a[3])==0,ref
     for p in items(fp,'pad'):
         if p[2]!='thru_hole':continue
-        px,py=coords(p,'at'); key=(ref,p[1]); n=net_name(p,nets)
-        actual[key]=n; pad_locations[key]=pt(x+px,y+py)
+        actual[(ref,p[1])]=net_name(p,nets)
 assert actual==expected, [(k,actual.get(k),expected.get(k)) for k in actual.keys()|expected.keys() if actual.get(k)!=expected.get(k)]
-assert len(actual)==244 and len(nc)==64
+assert len(actual)==EXPECTED_PADS and len(nc)==64, (len(actual), len(nc))
 assert {k for k,n in actual.items() if n.startswith('unconnected-(')} == {('J12',str(i)) for i in range(1,61)} | {('J2',str(i)) for i in (7,8,10,11)}
-print('PASS: 244 schematic pins and PCB pads agree by source inspection; 64 intentional no-connects have distinct nets; 16 DNP attributes and symbol associations agree.')
+dnp=sum(value(x,'dnp')=='yes' for x in instances.values())
+print(f'PASS: {len(actual)} schematic pins and PCB pads agree by source inspection; 64 intentional no-connects have distinct nets; {dnp} DNP attributes and symbol associations agree.')
 
-# Check each routed net by subdividing tracks on the original routing lattice.
-# Through-hole pads and vias connect the two layers. No unfilled zone is counted.
-G=defaultdict(lambda:defaultdict(set)); layer_names=('F.Cu','B.Cu'); attached=set()
-
-def gridxy(x,y):
-    u,v=round(x/.635),round(y/.635)
-    assert math.isclose(u*.635,x,abs_tol=.00002) and math.isclose(v*.635,y,abs_tol=.00002),(x,y,'off original routing grid')
-    return u,v
-
-for k,n in actual.items():
-    x,y=gridxy(*pad_locations[k]);add_edge(G[n],(0,x,y),(1,x,y))
-for v in items(b,'via'):
-    n=net_name(v,nets);x,y=gridxy(*coords(v,'at'));add_edge(G[n],(0,x,y),(1,x,y))
-for t in items(b,'segment'):
-    n=net_name(t,nets);l=layer_names.index(value(t,'layer'))
-    x,y=gridxy(*coords(t,'start'));X,Y=gridxy(*coords(t,'end'))
-    assert x==X or y==Y or abs(X-x)==abs(Y-y),'non-lattice segment'
-    attached.update(((n,l,x,y),(n,l,X,Y)))
-    dx=(X>x)-(X<x);dy=(Y>y)-(Y<y)
-    while (x,y)!=(X,Y):
-        add_edge(G[n],(l,x,y),(l,x+dx,y+dy));x+=dx;y+=dy
-for n in sorted(set(actual.values())):
-    locs=[gridxy(*pad_locations[k]) for k,v in actual.items() if v==n]
-    start=(0,*locs[0]);seen=reach(G[n],start)
-    assert all((0,*p) in seen for p in locs),(n,'unconnected pads')
-    assert set(G[n]) <= seen,(n,'disconnected route fragment')
+# Check that every net is one connected piece of tracks, vias and pads, using exact
+# geometry (rotated pad shapes, track end points). Copper zones are not counted.
+TOL=0.001
+segs=[(net_name(t,nets),value(t,'layer'),*coords(t,'start'),*coords(t,'end'),float(value(t,'width'))) for t in items(b,'segment')]
+vias=[(net_name(v,nets),*coords(v,'at'),float(item(v,'size')[1])) for v in items(b,'via')]
+def connected(net):
+    nodes=[('pad',g) for k,g in geometry.items() if k in actual and actual[k]==net]
+    nodes+=[('seg',x) for x in segs if x[0]==net]+[('via',x) for x in vias if x[0]==net]
+    parent=list(range(len(nodes)))
+    def find(i):
+        while parent[i]!=i: parent[i]=parent[parent[i]]; i=parent[i]
+        return i
+    def ends(s): return ((s[2],s[3]),(s[4],s[5]))
+    def touch(a,b2):
+        (ka,x),(kb,y)=a,b2
+        if ka==kb and ka in ('pad','via'): return False
+        if ka!='seg' and kb=='seg': (ka,x),(kb,y)=(kb,y),(ka,x)
+        if ka=='seg' and kb=='seg':
+            return x[1]==y[1] and (any(point_segment_distance(*p,*y[2:6])<=y[6]/2+TOL for p in ends(x)) or
+                                    any(point_segment_distance(*p,*x[2:6])<=x[6]/2+TOL for p in ends(y)))
+        # A track joins a pad or via if a track end lies on it, or its centre (anchor) lies on the track.
+        if ka=='seg' and kb=='pad':
+            return any(pad_distance(y,*p)<=TOL for p in ends(x)) or point_segment_distance(y['x'],y['y'],*x[2:6])<=x[6]/2+TOL
+        if ka=='seg' and kb=='via':
+            return any(math.dist(p,y[1:3])<=y[3]/2+TOL for p in ends(x)) or point_segment_distance(*y[1:3],*x[2:6])<=x[6]/2+TOL
+        v,pd=(x,y) if ka=='via' else (y,x)
+        return pad_distance(pd,*v[1:3])<=TOL
+    for i in range(len(nodes)):
+        for j in range(i+1,len(nodes)):
+            if find(i)!=find(j) and touch(nodes[i],nodes[j]): parent[find(i)]=find(j)
+    return len({find(i) for i in range(len(nodes))})
+functional=sorted(n for n in set(actual.values()) if not n.startswith('unconnected-('))
+for n in functional:
+    assert connected(n)==1,(n,'not one connected piece of tracks, vias and pads')
 for k in [('U3','10'),('J2','16'),('J4','2')]:
-    x,y=gridxy(*pad_locations[k]);assert actual[k]=='/GND' and ('/GND',1,x,y) in attached
-print('PASS: all 54 functional nets are routed by tracks/vias; all three targeted pads have an explicit B.Cu ground trace. No copper-zone fill assumed.')
+    g=geometry[k]; assert actual[k]=='/GND'
+    # These pads take no F.Cu pour (LoRaFlex.kicad_dru), so an explicit routed ground track must reach them.
+    assert any(s[0]=='/GND' and (min(pad_distance(g,*p) for p in ((s[2],s[3]),(s[4],s[5])))<=TOL or
+               point_segment_distance(g['x'],g['y'],*s[2:6])<=s[6]/2+TOL) for s in segs),(k,'no explicit ground track')
+print(f'PASS: all {len(functional)} functional nets are single connected pieces of tracks/vias/pads; the three pads excluded from F.Cu pour have explicit ground tracks. No copper-zone fill assumed.')
 
 # Check four mechanical footprints against their local library and preserve geometry.
 mount=load_sexpr(ROOT/'LoRaFlex.pretty/MountingHole_3.2mm_M3_Local.kicad_mod')

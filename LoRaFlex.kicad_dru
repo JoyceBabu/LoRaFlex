@@ -6,9 +6,11 @@
 (rule "Review board edge clearance"
     (constraint edge_clearance (min 0.50mm)))
 
-# These three PTH pads have explicit B.Cu ground tracks. Do not attach a redundant
-# isolated F.Cu pour to them. Retain the normal thermal policy on B.Cu and all
-# other pads. This is a copper-fill rule, not a DRC severity or exclusion.
+# These three PTH pads have explicit routed ground tracks (U3.10 and J2.16 on B.Cu,
+# J4.2 on F.Cu) and take pour on B.Cu. Do not attach a redundant isolated F.Cu
+# pour to them; without this rule the F.Cu fill leaves J2.16 starved. Retain the
+# normal thermal policy on B.Cu and all other pads. This is a copper-fill rule,
+# not a DRC severity or exclusion.
 (rule "Back-routed ground pads - no front pour attachment"
     (layer "F.Cu")
     (condition "A.Type == 'Pad' && ((A.memberOfFootprint('U3') && A.Pad_Number == '10') || (A.memberOfFootprint('J2') && A.Pad_Number == '16') || (A.memberOfFootprint('J4') && A.Pad_Number == '2'))")

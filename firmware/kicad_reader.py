@@ -1,5 +1,6 @@
 """Minimal S-expression reader for our KiCad project. Not a KiCad parser/DRC."""
 import json
+import math
 import re
 from pathlib import Path
 
@@ -63,6 +64,50 @@ def net_name(board_item, nets):
 def logical_net(n):
     # Our independent, unused pads have KiCad-generated unique net names.
     return '' if n.startswith('unconnected-(') else n.lstrip('/')
+
+
+def rotate(dx, dy, deg):
+    """KiCad rotation of a local offset (degrees, counter-clockwise on screen, y down)."""
+    a = math.radians(deg)
+    return dx * math.cos(a) + dy * math.sin(a), -dx * math.sin(a) + dy * math.cos(a)
+
+
+def pad_geometry(board):
+    """Absolute through-hole pad geometry: dicts with ref, num, x, y, w, h, angle, shape, net."""
+    nets = {n[1]: n[2] for n in items(board, 'net') if len(n) == 3}
+    out = []
+    for fp in items(board, 'footprint'):
+        at = item(fp, 'at'); fx, fy = float(at[1]), float(at[2])
+        rot = float(at[3]) if len(at) > 3 else 0.0
+        for p in items(fp, 'pad'):
+            if p[2] not in ('thru_hole', 'np_thru_hole'):
+                continue
+            pa = item(p, 'at'); dx, dy = rotate(float(pa[1]), float(pa[2]), rot)
+            w, h = float(item(p, 'size')[1]), float(item(p, 'size')[2])
+            if p[2] == 'np_thru_hole':
+                w = h = float(item(p, 'drill')[1])
+            out.append(dict(ref=prop(fp, 'Reference'), num=str(p[1]), x=fx + dx, y=fy + dy, w=w, h=h,
+                            angle=float(pa[3]) if len(pa) > 3 else 0.0, shape=p[3],
+                            net=net_name(p, nets), kind=p[2]))
+    return out
+
+
+def pad_distance(pad, x, y):
+    """Distance from a point to the pad copper outline (0 inside)."""
+    lx, ly = rotate(x - pad['x'], y - pad['y'], -pad['angle'])
+    hx, hy = pad['w'] / 2, pad['h'] / 2
+    if pad['shape'] == 'circle':
+        return max(0.0, math.hypot(lx, ly) - hx)
+    if pad['shape'] == 'oval':
+        r = min(hx, hy)
+        return max(0.0, math.hypot(max(abs(lx) - (hx - r), 0), max(abs(ly) - (hy - r), 0)) - r)
+    return math.hypot(max(abs(lx) - hx, 0), max(abs(ly) - hy, 0))
+
+
+def point_segment_distance(px, py, ax, ay, bx, by):
+    dx, dy = bx - ax, by - ay; length2 = dx * dx + dy * dy
+    t = 0 if length2 == 0 else max(0.0, min(1.0, ((px - ax) * dx + (py - ay) * dy) / length2))
+    return math.hypot(ax + t * dx - px, ay + t * dy - py)
 
 
 def pcb_pads(board):

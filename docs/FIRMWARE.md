@@ -18,7 +18,7 @@ Put radio into sleep before MCU deep sleep; set LEDs and peripherals inactive, v
 
 ## Implementation entry points
 
-`firmware/board_config.py` defines the reference pump profile, SPI diagnostic settings, optional population flags and pin assignments. Verify shunts against CAD and the pin map; radio polling must be used if interrupt pins are reclaimed. Validate against the actual application driver. `board_selftest.py` is a bench diagnostic, not application firmware. `pump_model.py` and `test_pump_model.py` are a reference safety contract, not deployed logic or actual cryptography. `validate_pinmap.py` and `validate_source.py` establish internal consistency, not manufacturer pinout correctness.
+`firmware/board_config.py` defines the JP1 row assignments, the JP6 GPIO0 source, the IO1/IO2 GPIOs, SPI diagnostic settings and optional population flags. Verify shunts against CAD and the pin map; poll the radio whenever JP6 does not select its interrupt. The diagnostics never drive IO1/IO2. In the pump profile, enable the MCU internal pull-ups on GPIO20 (IN1) and GPIO0 (IN2) so a missing JP1 or JP6 shunt reads HIGH, the inhibiting state. Validate against the actual application driver. `board_selftest.py` is a bench diagnostic, not application firmware. `pump_model.py` and `test_pump_model.py` are a reference safety contract, not deployed logic or actual cryptography. `validate_source.py` establishes internal consistency; `validate_pinmap.py` also compares the module pinouts with values transcribed from the manufacturer documents. Neither replaces physical verification of the purchased modules.
 
 ## Development and test rules
 
