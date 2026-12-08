@@ -1,3 +1,15 @@
+# Generated validation reports and backups
+/kicad_checks/
+
+# KiCad local settings and temporary files
+*.kicad_prl
+*.lck
+*-backups/
+fp-info-cache
+
+# Python cache
+__pycache__/
+*.pyc
 firmware.old/
 imgs/
 hardware/
