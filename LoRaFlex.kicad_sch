@@ -6,7 +6,7 @@
 	(paper "A2")
 	(title_block
 		(title "LoRaFlex")
-		(rev "0.3")
+		(rev "0.4")
 	)
 	(lib_symbols
 		(symbol "LoRaFlex:Part_C1"
@@ -549,7 +549,7 @@
 				(pin passive line
 					(at -20.32 0 0)
 					(length 4.445)
-					(name "1"
+					(name "K"
 						(effects
 							(font
 								(size 1 1)
@@ -567,7 +567,7 @@
 				(pin passive line
 					(at 20.32 0 180)
 					(length 4.445)
-					(name "2"
+					(name "A"
 						(effects
 							(font
 								(size 1 1)
@@ -604,7 +604,7 @@
 					)
 				)
 			)
-			(property "Value" "1N5817 Schottky K pin 2"
+			(property "Value" "1N5817 Schottky"
 				(at 0 5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -664,7 +664,7 @@
 				(pin passive line
 					(at -20.32 0 0)
 					(length 4.445)
-					(name "1"
+					(name "K"
 						(effects
 							(font
 								(size 1 1)
@@ -682,7 +682,7 @@
 				(pin passive line
 					(at 20.32 0 180)
 					(length 4.445)
-					(name "2"
+					(name "A"
 						(effects
 							(font
 								(size 1 1)
@@ -7928,7 +7928,7 @@
 		)
 		(uuid "1ee3d08d-9e50-4359-a0b3-80c4465bd7ae")
 	)
-	(label "PROT5V"
+	(label "FUSED5V"
 		(at 185.42 106.68 0)
 		(effects
 			(font
@@ -8188,7 +8188,7 @@
 		)
 		(uuid "52bf31bf-04a1-4a6b-a97a-72ac77856146")
 	)
-	(label "GND"
+	(label "LED_A"
 		(at 185.42 368.3 0)
 		(effects
 			(font
@@ -8638,7 +8638,7 @@
 		)
 		(uuid "9c2e0e88-119f-4098-925d-def7b3776a19")
 	)
-	(label "FUSED5V"
+	(label "PROT5V"
 		(at 134.62 106.68 0)
 		(effects
 			(font
@@ -8838,7 +8838,7 @@
 		)
 		(uuid "c4e19f29-349f-4e24-8f09-79ccd0ba934e")
 	)
-	(label "LED_A"
+	(label "GND"
 		(at 134.62 368.3 0)
 		(effects
 			(font
@@ -10233,7 +10233,7 @@
 				)
 			)
 		)
-		(property "Value" "1N5817 Schottky K pin 2"
+		(property "Value" "1N5817 Schottky"
 			(at 160.02 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)

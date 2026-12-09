@@ -22,7 +22,7 @@ J14,Native right,Base,1x8 2.54 mm header mirroring U1 right row
 J8,5V external input,Base,"JST-VH 2-pin vertical (B2P-VH): pin 1 EXT5V, pin 2 GND; left board edge"
 JP2,External 5V enable - REMOVE for USB,Base,2-pin header + shunt; OPEN whenever USB is connected (the module provides no USB/external isolation)
 F1,0.5-1A fuse (size to load),Required for external DC; not needed for USB only,"Radial fuse or PTC, 5.08 mm pitch, body up to 7.5 x 3.2 mm; choose after measured load, low resistance preferred"
-D2,1N5817 Schottky K pin 2,Required for external DC; not needed for USB only,"DO-41, 7.62 mm lead pitch; pin 1 anode, pin 2 cathode (band)"
+D2,1N5817 Schottky,Required for external DC; not needed for USB only,"DO-41, 7.62 mm lead pitch; pin 1 cathode (band, square pad, K on silk) at the right end, pin 2 anode at the left end beside F1"
 C5,100uF 10V external bulk,Optional,"Radial electrolytic, >=10 V, 5 mm diameter, 2.5 mm pitch; pin 1 positive"
 J15,IN1 override contact,Optional,"JST-XH 2-pin vertical (B2B-XH-A): pin 1 IN1_CONTACT, pin 2 GND; dry contact closed = REMOTE permitted"
 R6,4.7k IN1 pull-up,Optional,"Required with J15; to MCU3V3; 1/4 W, 7.62 mm pitch"
@@ -38,7 +38,7 @@ JP3,3V3 source MCU SYS EXT,Base,"1x3 header + 1 shunt: 1-2 module regulator, 2-3
 J10,Power breakout,Base,"1x3 2.54 mm header: MCU5V, SYS3V3, GND"
 JP5,Power LED SYS LED GPIO,Base,"1x3 header + 1 shunt: 1-2 always on, 2-3 LED_CTL (firmware controlled)"
 R1,2.2k power LED,Base,"1/4 W, 7.62 mm pitch"
-D1,Power LED,Base,"3 mm LED, 2.54 mm pitch; pin 1 anode (square pad)"
+D1,Power LED,Base,"3 mm LED, 2.54 mm pitch; pin 1 cathode (flat side, short lead), pin 2 anode (long lead) toward R1"
 C1,100nF radio bypass,Base,"Ceramic, 2.5 mm pitch, beside the J2 3V3/GND pins"
 C2,100uF radio bulk,Base,"Radial electrolytic, >=10 V, 5 mm diameter, 2.5 mm pitch, beside J2; pin 1 positive"
 R2,10k RAD_CS pull-up,Base,"1/4 W, 7.62 mm pitch, below J2"

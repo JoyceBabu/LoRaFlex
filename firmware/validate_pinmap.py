@@ -58,9 +58,11 @@ assert_nets('R7', {1: 'IN1', 2: 'IN1_CONTACT'}); assert_nets('C6', {1: 'IN1', 2:
 assert_nets('J17', {1: 'IN2_CONTACT', 2: 'GND', 3: 'GND'}); assert_nets('R13', {1: 'MCU3V3', 2: 'IN2'})
 assert_nets('R14', {1: 'IN2', 2: 'IN2_CONTACT'}); assert_nets('C7', {1: 'IN2', 2: 'GND'})
 # Power input chain and source selection.
-for ref, nets in {'J8': ['EXT5V', 'GND'], 'F1': ['EXT5V', 'FUSED5V'], 'D2': ['FUSED5V', 'PROT5V'],
+for ref, nets in {'J8': ['EXT5V', 'GND'], 'F1': ['EXT5V', 'FUSED5V'], 'D2': ['PROT5V', 'FUSED5V'],
                   'JP2': ['PROT5V', 'MCU5V'], 'JP3': ['MCU3V3', 'SYS3V3', 'EXT3V3'], 'C5': ['PROT5V', 'GND']}.items():
     seq(ref, nets)
+# KiCad diode and LED footprints: pad 1 is the cathode (band / flat / square pad), pad 2 the anode.
+assert_nets('D1', {1: 'GND', 2: 'LED_A'}); assert_nets('R1', {1: 'LED_FEED', 2: 'LED_A'})
 assert not any(n in ('EXP3V3', 'OVR_IN') for n in actual.values()), 'obsolete net present'
 
 active = [x for x in c.PINS.values() if x is not None] + ([0] if c.GPIO0_SOURCE else [])

@@ -14,7 +14,8 @@ Initial development; no manufacturing release recorded.
 - New conditioned dry-contact inputs IN1 (J15, now JST-XH 2-pin, 4.7 kOhm pull-up) and IN2 (J17, JST-XH 3-pin).
 - GPIO2 strap pull-up R12 added. JP4 removed: the expander is powered from SYS3V3 whenever fitted. TP1 pin 6 is now GND.
 - Standard KiCad footprints for the reworked parts (7.62 mm resistor pitch, DIP-28 socket, 3 mm LED); expander bypass C3 moved to U3.
-- Stale stroked silkscreen removed pending the editable silkscreen pass.
+- New editable silkscreen for hardware revision 0.4: designators, pin and jumper labels, connector legend and the low-voltage/external-interlock warning. The old stroked silkscreen was removed.
+- D1 and D2 orientation corrected: pad 1 (band, flat side, square pad) is the cathode. Fit them by the silkscreen marks.
 - J2 is now a direct socket for a 7SEMI-style Ra-02 breakout (two 1x8 female headers 25.4 mm apart), at the top centre; the 2x8 cable interface is gone. C1/C2, J6, R2 and R3 moved beside and below it.
 - J8 is now a JST-VH 2-pin input at the left edge; the U1 socket footprint uses measured module dimensions.
 - Antenna keepout under the U1 antenna end and 3.5 mm screw keepouts added; every footprint has a courtyard and the missing-courtyard check is enabled.
