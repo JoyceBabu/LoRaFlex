@@ -9,7 +9,8 @@ Initial development; no manufacturing release recorded.
 ### Firmware
 
 - Adaptive transmit-power policy with a reference controller: start at 2 dBm, reach the legal e.r.p. cap within 30 s while the peer does not answer, step back down when margin allows, STOP always at the cap.
-- New radio frame format (protocol 1.0) with a reference codec: major and minor version in every frame, units of different major versions refuse to interoperate, and the ACK carries the RSSI and SNR of the acknowledged packet. Not compatible with the earlier bench firmware.
+- Radio code for MicroPython: polled SX1278 driver with per-frame power, protocol 1.0 link (encrypted, authenticated, versioned; units of different major versions refuse to interoperate; requests and replies carry RSSI, SNR and unanswered counts), and a one-hour 10 % duty-cycle budget. Not compatible with the earlier bench firmware; existing pairings are reused.
+- Breadboard pump/switch bench firmware ported to the radio code with adaptive transmit power; firmware run limit 29 minutes.
 
 ### Hardware (pin map and connectors changed; earlier jumper settings and harnesses do not apply)
 

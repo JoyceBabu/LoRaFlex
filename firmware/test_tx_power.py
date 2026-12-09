@@ -131,9 +131,12 @@ class Adaptation(unittest.TestCase):
 
     def test_snr_from_ack_frame(self):
         import protocol
+        from aes_ref import aes
+        key = bytes(range(32))
+        pump, switch = protocol.Link(key, 1, True, aes), protocol.Link(key, 1, False, aes)
         t = self.rise(10)
-        pl = protocol.ack_payload(1, protocol.OK, -90, 4 * 5)   # peer heard us at +5 dB SNR
-        self.assertEqual(self.p.acked(t + tp.SETTLE_S, protocol.parse_ack(pl)[3]), 9)
+        _, report = pump.frame(protocol.REPORT, rssi=-90, snr_q=4 * 5)   # pump heard us at +5 dB
+        self.assertEqual(self.p.acked(t + tp.SETTLE_S, switch.open(report).snr), 9)
 
     def test_reset(self):
         self.rise(6)

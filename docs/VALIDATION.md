@@ -18,6 +18,8 @@ python3 firmware/validate_source.py
 python3 firmware/test_pump_model.py
 python3 firmware/test_tx_power.py
 python3 firmware/test_protocol.py
+python3 firmware/test_radio_tx.py
+python3 firmware/bench/test_bench.py
 ./validate_kicad.sh
 ```
 

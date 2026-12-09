@@ -85,7 +85,7 @@ mkdir -p "$snap"
 cp -R LoRaFlex.kicad_pcb LoRaFlex.kicad_sch LoRaFlex.kicad_pro LoRaFlex.kicad_dru \
   LoRaFlex.kicad_sym LoRaFlex.pretty fp-lib-table sym-lib-table PIN_MAP.csv BOM.csv \
   firmware "$snap"/ || { echo 'Snapshot copy failed. Validation NOT run.' >&2; exit 2; }
-rm -rf "$snap/firmware/__pycache__"
+rm -rf "$snap/firmware/__pycache__" "$snap/firmware/bench/__pycache__"
 snap_hash=$(cd "$snap" && find . -type f | LC_ALL=C sort | xargs shasum -a 256 | shasum -a 256 | cut -d' ' -f1)
 
 record() {  # record NAME EXIT_CODE
@@ -102,7 +102,7 @@ check_report() {  # check_report NAME FILE REGEX... : report must exist and show
 }
 
 # Host checks: file consistency and reference/unit tests, not manufacturer verification.
-for t in validate_pinmap.py validate_source.py test_pump_model.py test_tx_power.py test_protocol.py test_zone_fill_check.py; do
+for t in validate_pinmap.py validate_source.py test_pump_model.py test_tx_power.py test_protocol.py test_radio_tx.py bench/test_bench.py test_zone_fill_check.py; do
   (cd "$snap/firmware" && "$PYTHON" "$t") >> "$run/host.log" 2>&1
   record "host: $t" $?
 done
