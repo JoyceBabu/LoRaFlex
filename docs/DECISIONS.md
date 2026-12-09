@@ -39,7 +39,7 @@ Accepted by the user after independent review. Items marked "to implement" are n
 | Footprints | Implemented: standard KiCad footprints for all common parts; custom footprints, built from measurements or part envelopes, for U1, J2, JP6, F1, the prototype grid and the mounting holes. Standard KiCad footprints for the selected parts, copied into the project library, replace the per-reference custom footprints in the areas being rerouted; each is checked for pad numbering, drill, annular ring, body and mated envelope and library parity. U1, J2, the T-selector and the prototype grid stay custom; U1 and J2 remain provisional until measured. |
 | Basic remote LED profile | Accepted; see ARCHITECTURE.md. Power LED on LED_CTL remapped to GPIO0, pump status on GPIO20, override status on GPIO21; expander optional. |
 | Alternative radio (option D) | Accepted. SX1278 remains the primary radio; field test at legal power decides further work. An SX1262 could later use a J2-socket adapter (BUSY through the GPIO0 selector, interrupt polled over SPI), but this is a possibility, not an implemented or validated capability; no hardware, GPIO reservations or firmware for it. No radio output may connect to GPIO21. Indian 865–868 MHz limits depend on the device category under G.S.R. 853(E) and must be verified before use. |
-| ERC electrical types | Implemented. U1 and U3 use real pin types; PWR_FLAG marks GND, MCU5V and EXP3V3, which are supplied through connectors or links. Connectors, jumpers and passives stay passive. |
+| ERC electrical types | Implemented. U1 and U3 use real pin types; PWR_FLAG marks GND, MCU5V and SYS3V3, which are supplied through connectors or links. Connectors, jumpers and passives stay passive. |
 | Diode orientation (slice 4) | Corrected. KiCad diode and LED footprints number the cathode pad 1 (band, flat or square pad); the slice 3 placement had wired pad 1 of D1 and D2 as the anode, which would have reversed both parts on the board. D2 pin 1 is now PROT5V and pin 2 FUSED5V; D1 pin 1 is GND and pin 2 LED_A. The symbols name the pins K and A, and validate_pinmap.py checks both. |
 | Courtyards and screw keepouts | Implemented: every footprint has a courtyard, the missing-courtyard DRC check is an error, mounting holes have washer courtyards and 3.5 mm rule-area keepouts. Every footprint needs a courtyard from its selected part, and the missing-courtyard check is enabled once coverage is complete; a trial with provisional envelopes found overlaps that need placement changes. |
 
@@ -75,12 +75,28 @@ Requested by the user, with the STOP rule, default level, ramp time, ACK change 
 
 Open items: record the gain of the antenna actually fitted and the resulting cap; field-test the ramp, step sizes and hold times; implement replay windows, counter persistence and key provisioning in the transport; equipment type approval under rule 5 of G.S.R. 347(E).
 
+## 2026-12-09: independent electrical review
+
+Two independent reviews of Rev 0.4 (`2be4a85`) were reconciled. Verdict: fabricate after fixes; no confirmed copper defect. Datasheet and document review only; no bench tests.
+
+| Decision | Status / rationale |
+|---|---|
+| Pinouts and polarity | Verified against vendor documents: J2 against the 7SEMI carrier photo (its 13-entry table is a signal list, not pad positions), U1 against the Super Mini component-side drawing (rows 15.24 mm), D1/D2 cathode pad 1, C2/C4/C5 pad 1 positive. U3 checked against Microchip DS20001952D by the second review only. |
+| First-build configuration | Proposed, awaiting user approval. JP3 fixed at 1–2 as a captive shunt, Wi-Fi/BLE disabled. Split-rail operation (JP3 2–3) is unsupported until power-up, power-down and brownout are tested in both orders, because the SPI lines and R12/R4 can feed an unpowered device. |
+| 5 V input protection | Proposed, awaiting user decision. Option 1: a dedicated, labelled, regulated-5 V harness on J8, accepting the remaining risk. Option 2: an overvoltage cutoff designed before ordering. A TVS such as P6KE6.8A was rejected: it starts conducting at 6.45 V, above the module's 6 V input limit, and cannot clear a sustained current-limited fault. |
+| START/PERMIT bias | The C3 reset table shows no weak pull-up on GPIO1/GPIO3. Firmware must not enable pull-ups or pin hold on them. Optionally, R10/R11 can be 4.7–10 kΩ, chosen against the external driver's guaranteed OFF threshold and leakage. Never flash `firmware/bench/` onto a pump receiver: it uses different pin assignments. LF-03 stands. |
+| Assembly rules | JP1 shunts horizontal only; a vertical shunt shorts adjacent GPIOs or bus lines. Implemented as the `SHUNTS <->` silkscreen note above JP1 (approved by the user). |
+| Pump-side enclosure | Recommended; the user plans a 3D-printed enclosure for a damp location. Sealed box with a gasketed screw-down lid, breather vent and desiccant, PETG/ASA/ABS rather than PLA, no external USB opening. Flashing happens with the lid open, after removing JP2 and inhibiting the actuator path. Consequence: U1's USB connector sitting about 5.7 mm inside the board edge needs no layout change. Details in MANUFACTURING.md. |
+
+Open items: Ra-02 module rating of −20 to +70 °C, so measure the enclosure temperature; exact F1, D1, capacitor and J9 regulator specifications; contact wetting current about 0.58 mA; nominal calculation (typical 45 kΩ internal pull-up, ideal resistor values) tolerates about 420 Ω of contact and wire resistance with the internal pull-up enabled. Acceptance depends on resistor tolerance, ground offset and the selected contact's minimum switching load.
+
 ## Open before fabrication
 
-- 1:1 print fit check (printed at 100 %; the outline must measure 101.6 x 76.2 mm) of the C3, radio breakout, JST connectors, JP6 shunt in all three positions and M3 hardware.
-- Bench: J2 3V3 voltage during a transmit burst at the configured power; weak-signal packet-loss test in the enclosure.
+- 1:1 print fit check (printed at 100 %; the outline must measure 101.6 x 76.2 mm) of the C3, radio breakout, JST connectors, JP6 shunt in all three positions and M3 hardware, a USB plug fully seated in U1 with the lid open (the USB connector sits about 5.7 mm inside the board edge; no external USB opening is planned), the enclosure standoffs and module heights, and the exact F1 body.
+- Bench: before ordering, breadboard rail capture with the actual U1, radio carrier, F1 and D2. MCU3V3 feeds the peripherals directly (emulating JP3 1–2), Wi-Fi/BLE off, minimum input voltage, +10 dBm burst. At first-article bring-up, repeat at the J2 3V3 pin. Weak-signal packet-loss test in the enclosure.
+- Select the exact F1 part (cold and hot voltage drop, startup inrush, fault clearing) and decide the 5 V input protection (proposed options in the 2026-12-09 independent electrical review section).
 - Check the legend on the Gerber/manufacturer preview: legibility of the 0.8 mm text, nothing clipped by mask openings, polarity marks on D1, D2, C2, C4 and C5.
-- Independent electrical review: real pinouts, supply capacity/voltage drop, partial-power SPI, startup/reset, protection, actual component ratings and optional-population dependencies.
+- Independent electrical review: done 2026-12-09; see that section. Remaining actions are listed there.
 - Verify keepouts, ground/return geometry, mechanical clearance, ignored DRC rules, actual standard fabrication capability and drill count.
 - Run native checks on the current checkout and inspect fresh Gerbers. Do not label hardware release-ready solely from prior validation.
 

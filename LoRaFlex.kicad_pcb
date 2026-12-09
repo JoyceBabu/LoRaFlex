@@ -16393,6 +16393,17 @@
 			)
 		)
 	)
+	(gr_text "SHUNTS <->"
+		(at 36.6 4 0)
+		(layer "F.SilkS")
+		(uuid "84633574-8202-49cb-ac3e-874f8c3495b7")
+		(effects
+			(font
+				(size 0.8 0.6)
+				(thickness 0.12)
+			)
+		)
+	)
 	(gr_text "IO0 SEL"
 		(at 38.735 29.6 0)
 		(layer "F.SilkS")
