@@ -16,6 +16,8 @@ Record validation evidence against the exact checkout in a separate release-spec
 python3 firmware/validate_pinmap.py
 python3 firmware/validate_source.py
 python3 firmware/test_pump_model.py
+python3 firmware/test_tx_power.py
+python3 firmware/test_protocol.py
 ./validate_kicad.sh
 ```
 
@@ -37,4 +39,4 @@ mpremote fs cp firmware/board_config.py :board_config.py
 mpremote run firmware/board_selftest.py
 ```
 
-Expect repeated SX1278 RegVersion 0x12 (120 samples over ~60 s), register readback, optional expander, LED and override checks. Log actual bench results separately from host syntax and reference-model checks. Test two-node ping/ACK, repeated packets, range and supply variation. Measure sleep current at battery input and test wake sources. Verify each IO with safe loads, then application logic and independent hardware interlock per PUMP_SAFETY.md. No actual pump until qualified review and tests pass.
+Expect repeated SX1278 RegVersion 0x12 (120 samples over ~60 s), register readback, optional expander, LED and override checks. Log actual bench results separately from host syntax and reference-model checks. Test two-node ping/ACK, repeated packets, range and supply variation. Check transmit-power adaptation on air: the configured default after boot, escalation to the cap but not beyond it when the peer is shielded or switched off, STOP at the cap, return to the default once the obstruction is removed, and the conducted level at the cap measured or verified against the antenna gain used for the ERP calculation. Measure sleep current at battery input and test wake sources. Verify each IO with safe loads, then application logic and independent hardware interlock per PUMP_SAFETY.md. No actual pump until qualified review and tests pass.

@@ -7,7 +7,7 @@ The initial application is a wireless water pump controller, targeting approxima
 ## Features
 
 - ESP32-C3 Super Mini with removable header/socket connections.
-- RA-02B 433 MHz LoRa radio interface using a shared SPI bus.
+- RA-02B 433 MHz LoRa radio interface using a shared SPI bus. In India, operate within G.S.R. 347(E): 433.05-434.79 MHz, at most 10 mW e.r.p. and 10 % duty cycle ([requirements](docs/REQUIREMENTS.md)).
 - Optional MCP23S17 16-bit GPIO expander.
 - Passive jumper bank for signal isolation and GPIO remapping, plus a one-shunt GPIO0 source selector.
 - Two dedicated native IO pins and two conditioned dry-contact inputs on keyed connectors.

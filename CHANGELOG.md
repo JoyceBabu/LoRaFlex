@@ -6,6 +6,11 @@ This file records significant release-level changes to LoRaFlex. Git retains the
 
 Initial development; no manufacturing release recorded.
 
+### Firmware
+
+- Adaptive transmit-power policy with a reference controller: start at 2 dBm, reach the legal e.r.p. cap within 30 s while the peer does not answer, step back down when margin allows, STOP always at the cap.
+- New radio frame format (protocol 1.0) with a reference codec: major and minor version in every frame, units of different major versions refuse to interoperate, and the ACK carries the RSSI and SNR of the acknowledged packet. Not compatible with the earlier bench firmware.
+
 ### Hardware (pin map and connectors changed; earlier jumper settings and harnesses do not apply)
 
 - JP1 reduced to eight rows on a 2x8 header (odd pins MCU side): EXP_CS moved from GPIO1 to GPIO2, the override input renamed IN1.

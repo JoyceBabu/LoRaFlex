@@ -56,6 +56,23 @@ Accepted in principle by the user; not yet implemented in firmware or in a sound
 
 Open items: check the sounder supply voltage and current against the opto LED (about 1.2 V drop, 50 mA maximum; a 12 V sounder is preferred); filter pulsed piezo current with a capacitor on the opto output or by sampling several times per beep; assign the warning output and feedback input in the pump-receiver configuration.
 
+## 2026-12-09: adaptive transmit power
+
+Requested by the user, with the STOP rule, default level, ramp time, ACK change and protocol version approved on 2026-12-09: transmit at a default level and raise it automatically, up to the maximum allowed, when the other unit does not answer; reduce it again periodically so a temporary obstruction does not leave the link at high power. Implemented as a reference controller (`firmware/tx_power.py`) and frame codec (`firmware/protocol.py`); not yet in application firmware.
+
+| Decision | Status / rationale |
+|---|---|
+| Escalation | Implemented in the reference. While transmissions go unanswered the level rises linearly in dB and reaches the cap 30 s after the first unanswered one, whatever the retry spacing; the first retry uses the same level, since a single loss is often a fade. Power does not change airtime, so the existing retry limits, airtime budget and link-loss policy stay in force; at the cap, failure is handled as before. |
+| Maximum allowed | The cap is regulatory, not the radio maximum: the highest whole-dBm conducted level that keeps e.r.p. within the limit (G.S.R. 347(E) of 9 May 2022: 433.05-434.79 MHz, 10 mW e.r.p. relative to a half-wave dipole, duty cycle at most 10 %, EN 300 220; the observation interval is not stated and is taken as EN 300 220's one hour, to be confirmed) for the fitted antenna's gain in dBd and the feed loss. PA_BOOST 2-17 dBm only; the +20 dBm mode is excluded. Changing the antenna requires recalculating the cap. |
+| Step down | Implemented in the reference. With the peer's measured SNR in its authenticated ACK: 1 dB steps, at most once a minute, while at least 10 dB margin above the spreading factor's demodulation floor would remain. Without SNR reports: a 1 dB probe after 10 minutes at a raised level; a failed probe restores the previous level and doubles the hold, up to 6 hours. Never below the default. Values are initial and adjustable after field tests. |
+| STOP at the cap | Approved. STOP is sent at the cap from the first attempt, so escalation never delays it. |
+| Default level | 2 dBm, the PA_BOOST minimum: the widest adaptation range and the least current and channel use; on a weak link the cost is up to 30 s at boot, which STOP does not pay. |
+| ACK format | Implemented in the reference codec: acknowledged counter, result code, RSSI (dBm) and SNR (0.25 dB) of the acknowledged packet. |
+| Protocol version | Implemented in the reference codec. Major and minor version in the first two bytes of every frame, authenticated. Units act only on their own major version; minor versions only append optional fields that older units ignore. Another major version gets at most a frozen, unauthenticated, rate-limited 5-byte VERSION_REPORT that is only displayed. A pump receiver of another major version accepts neither START nor STOP, so its run limit and the external backstop apply until both units are updated. |
+| Per-unit, per-direction | Each unit adapts its own transmissions, including ACKs and status, because a link can be asymmetric. A responder that receives a repeat of a request it already acknowledged treats this as a lost ACK. Every reboot starts again at the default. |
+
+Open items: record the gain of the antenna actually fitted and the resulting cap; confirm the duty-cycle observation interval; field-test the ramp, step sizes and hold times; implement replay windows, counter persistence and key provisioning in the transport; equipment type approval under rule 5 of G.S.R. 347(E).
+
 ## Open before fabrication
 
 - 1:1 print fit check (printed at 100 %; the outline must measure 101.6 x 76.2 mm) of the C3, radio breakout, JST connectors, JP6 shunt in all three positions and M3 hardware.
@@ -69,5 +86,6 @@ Open items: check the sounder supply voltage and current against the opto LED (a
 
 - Actual application firmware integration, crypto/freshness persistence, link-loss and status freshness policies; tests against real implementation.
 - Exact battery module, measured sleep and TX current, wake sources.
+- Radio compliance: equipment type approval under rule 5 of G.S.R. 347(E); conducted power at the cap and antenna gain checked against 10 mW e.r.p.; duty cycle within 10 %.
 - External starter/interlock design, physical motor feedback, qualified pump safety verification.
 - Field range and regulatory compliance for the 433 MHz configuration, at legally permitted power.

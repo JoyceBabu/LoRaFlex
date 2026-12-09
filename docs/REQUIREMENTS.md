@@ -11,6 +11,7 @@ Status vocabulary: **Required** = established user requirement; **Target** = pre
 - Mandatory populated power LED, with a firmware-controlled low-power option. Battery-powered operation must be possible using external protected lithium power hardware; sleep should minimize board consumption.
 - Headers/sockets for replaceable MCU, radio and ICs where practical; removable signal links allow failed-pin remapping and troubleshooting without cutting traces.
 - Manual assembly, bare PCBs from LionCircuits, approximately ten units. Low-cost and readily available parts in India; comfortable spacing takes precedence over an arbitrary small outline.
+- Radio operation within the Indian licence-exempt rules for 433 MHz short-range devices, G.S.R. 347(E) of 9 May 2022: 433.05-434.79 MHz, at most 10 mW e.r.p. (effective radiated power relative to a half-wave dipole, so antenna gain and feed loss count), duty cycle at most 10 % (observation interval not stated; EN 300 220-1 uses one hour, to be confirmed), conforming to EN 300 220, and equipment type approval (rule 5). Firmware never exceeds the conducted level that keeps e.r.p. within the limit for the fitted antenna; see FIRMWARE.md.
 - Large maintained case-mounted override toggle for pump, not a tiny PCB switch. See PUMP_SAFETY.md.
 
 ## Targets and non-goals

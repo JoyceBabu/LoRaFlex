@@ -102,7 +102,7 @@ check_report() {  # check_report NAME FILE REGEX... : report must exist and show
 }
 
 # Host checks: file consistency and reference/unit tests, not manufacturer verification.
-for t in validate_pinmap.py validate_source.py test_pump_model.py test_zone_fill_check.py; do
+for t in validate_pinmap.py validate_source.py test_pump_model.py test_tx_power.py test_protocol.py test_zone_fill_check.py; do
   (cd "$snap/firmware" && "$PYTHON" "$t") >> "$run/host.log" 2>&1
   record "host: $t" $?
 done
