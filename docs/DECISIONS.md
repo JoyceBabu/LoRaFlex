@@ -133,7 +133,7 @@ Implemented from the approved proposal; native ERC, DRC with schematic parity an
 
 ## Open before fabrication
 
-- 1:1 print fit check of Rev 0.5 (printed at 100 %; the outline must measure 110 x 80 mm): the Super Mini and Ra-02 carrier on their headers, the JST side-entry headers (VH-2, XH-4/7/13), the right-angle LED, the MF-R075 PTC leads, DIP sockets, JP6 shunt in all four positions, the JP1 shunts and M3 hardware. The bare stand-in plate (`fitcheck/proposed-board/`) matches the placement except the passives; a 1:1 print of the Gerber copper and drill is the final check.
+- 1:1 print fit check of Rev 0.5 (printed at 100 %; the outline must measure 110 x 80 mm): the Super Mini and Ra-02 carrier on their headers, the JST side-entry headers (VH-2, XH-4/7/13), the right-angle LED, the MF-R075 PTC leads, DIP sockets, JP6 shunt in all four positions, the JP1 shunts and M3 hardware. Print the copper and drill layers of fresh Gerbers at 1:1 for this check.
 - Bench: before ordering, breadboard rail capture with the actual U1, radio carrier, F1 and D2. MCU3V3 feeds the peripherals directly (emulating JP3 1–2), Wi-Fi/BLE off, minimum input voltage, +10 dBm burst. At first-article bring-up, repeat at the J2 3V3 pin. Weak-signal packet-loss test in the enclosure.
 - Select the exact F1 part (cold and hot voltage drop, startup inrush, fault clearing) and decide the 5 V input protection (proposed options in the 2026-12-09 independent electrical review section).
 - Check the legend on the Gerber/manufacturer preview: legibility of the 0.8 mm text, nothing clipped by mask openings, polarity marks on D1, D2, C2, C4 and C5.
