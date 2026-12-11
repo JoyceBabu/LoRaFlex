@@ -27,6 +27,7 @@ The board is designed for low-cost, manual assembly and repair, with through-hol
 | `LoRaFlex.kicad_sch` | Circuit schematic |
 | `LoRaFlex.kicad_pcb` | PCB layout |
 | `LoRaFlex.kicad_dru` | Custom design rules |
+| `cad/` | Design source (`design.py`) and generators for the schematic, PCB placement, BOM and silkscreen legends |
 | `LoRaFlex.kicad_sym`, `LoRaFlex.pretty/` | Project-local symbol and footprint libraries |
 | `sym-lib-table`, `fp-lib-table` | Local library configuration |
 | `BOM.csv` | Bill of materials and component population information |

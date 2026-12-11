@@ -18,5 +18,5 @@ Status vocabulary: **Required** = established user requirement; **Target** = pre
 
 - Display support through I²C/SPI, audio through external UART/I²S modules, camera through compatible SPI/UART modules. These are expansion goals, not guarantees that all can operate simultaneously. No live audio/video over narrowband LoRa; compressed snapshots are experimental. No dedicated onboard camera, speaker amplifier, charger, relay bank or crossbar.
 - Regulated 5 V input or USB; no direct raw lithium, 12/24 V or mains input. Input protection should be proportionate to real risks.
-- Board outline around 101.6 × 76.2 mm is reference only. Optimize total cost after layout and fabrication quotes; do not crowd connectors.
+- Board outline around 110 × 80 mm (Rev 0.5) is reference only. Optimize total cost after layout and fabrication quotes; do not crowd connectors.
 - Low-power remote may sleep; mains-powered pump receiver normally listens continuously. Unsolicited status cannot reach a sleeping radio. Clarify status freshness and listening policy before deploying.

@@ -1,49 +1,66 @@
 Reference,Description,Population,Notes
-U1,ESP32-C3 Super Mini,Base,"Two 1x8 female headers, rows 15.24 mm (measured on a breadboard: rows c-g); module 22.5 x 18 mm, USB-C 1.5 mm beyond the module edge at the board top edge; antenna end over the PCB antenna keepout"
-J2,RA-02 breakout socket,Base,"Two 1x8 2.54 mm female headers, rows 25.4 mm apart (measured: breadboard rows a-i); 7SEMI-style Ra-02 carrier about 28 x 20 mm, chip side up with its header pins soldered pointing down; IPEX at the pin 1 corner, toward the board top edge"
-JP1,Signal mapping 2x8 header,Base,"2x8 2.54 mm male header + 8 shunts; odd pins MCU side, even pins peripheral side; rows SCK, MOSI, MISO, RAD_CS, RAD_RST, EXP_CS, LED_CTL, IN1. Leave a row open to free its GPIO"
-JP6,GPIO0 selector,Base,"1x3 2.54 mm male header (pins 2-1-3) + 1 single pin below pin 1 (pin 4) + 1 shunt; centre pin 1 to exactly one of RAD IRQ/BUSY, EXP INTA, IN2; leave open when unused. Check shunt fit in all three positions"
-J18,Radio DIO1 / GND,Optional,1x2 2.54 mm header; DIO1 for manual remap by fly-wire
-J16,IO1 / IO2 port,Optional,"JST-XH 4-pin vertical (B4B-XH-A), GND / IO1 / IO2 / MCU3V3; 3.3 V logic, short harness only"
-R8,1k IO1 series,Base,"1/4 W metal film, 6.3 x 2.5 mm body, 7.62 mm lead pitch"
-R9,1k IO2 series,Base,"1/4 W metal film, 7.62 mm lead pitch"
-R10,47k IO1 pull-down,Base,"Mandatory default-OFF bias on GPIO3; 1/4 W, 7.62 mm pitch"
-R11,47k IO2 pull-down,Base,"Mandatory default-OFF bias on GPIO1; 1/4 W, 7.62 mm pitch"
-R12,10k GPIO2 strap pull-up,Base,"Keeps the GPIO2 strapping pin high independent of the expander; 1/4 W, 7.62 mm pitch"
-U3,MCP23S17-E/SP,Optional,"28-pin DIP in a 7.62 mm socket; when fitted also fit C3, R4 and R5 and keep JP3 selecting a source (powered from SYS3V3)"
-J4,Port B,Optional,"1x10 2.54 mm header; pin 1 SYS3V3, pin 2 GND, then GPB0-7"
-J5,Port A,Optional,"1x10 2.54 mm header; pin 1 SYS3V3, pin 2 GND, then GPA0-7"
-C3,100nF expander bypass,Optional,"Required with U3; ceramic, 2.5 mm pitch, body up to 3.0 x 1.6 mm; placed at U3 pins 9/10"
-R4,10k EXP_CS pull-up,Optional,"Required with U3; 1/4 W, 7.62 mm pitch"
-R5,10k EXP_RST pull-up,Optional,"Required with U3; 1/4 W, 7.62 mm pitch"
-J6,SPI breakout,Base,"1x5 2.54 mm header below J2: GND, SYS3V3, SCK, MOSI, MISO (no chip select)"
-J3,Native left,Base,1x8 2.54 mm header mirroring U1 left row
-J14,Native right,Base,1x8 2.54 mm header mirroring U1 right row
-J8,5V external input,Base,"JST-VH 2-pin vertical (B2P-VH): pin 1 EXT5V, pin 2 GND; left board edge"
-JP2,External 5V enable - REMOVE for USB,Base,2-pin header + shunt; OPEN whenever USB is connected (the module provides no USB/external isolation)
-F1,0.5-1A fuse (size to load),Required for external DC; not needed for USB only,"Radial fuse or PTC, 5.08 mm pitch, body up to 7.5 x 3.2 mm; choose after measured load, low resistance preferred"
-D2,1N5817 Schottky,Required for external DC; not needed for USB only,"DO-41, 7.62 mm lead pitch; pin 1 cathode (band, square pad, K on silk) at the right end, pin 2 anode at the left end beside F1"
-C5,100uF 10V external bulk,Optional,"Radial electrolytic, >=10 V, 5 mm diameter, 2.5 mm pitch; pin 1 positive"
-J15,IN1 override contact,Optional,"JST-XH 2-pin vertical (B2B-XH-A): pin 1 IN1_CONTACT, pin 2 GND; dry contact closed = REMOTE permitted"
-R6,4.7k IN1 pull-up,Optional,"Required with J15; to MCU3V3; 1/4 W, 7.62 mm pitch"
-R7,1k IN1 series,Optional,"Required with J15; 1/4 W, 7.62 mm pitch"
-C6,100nF IN1 filter,Optional,"Recommended with J15; ceramic, 2.5 mm pitch; values to be confirmed against contact and threshold margins"
-J17,IN2 feedback contact,Optional,"JST-XH 3-pin vertical (B3B-XH-A): pin 1 IN2_CONTACT, pins 2-3 GND (cable shield/drain); NC mirror contact: low = dropout confirmed"
-R13,4.7k IN2 pull-up,Optional,"Required with J17; to MCU3V3; 1/4 W, 7.62 mm pitch"
-R14,1k IN2 series,Optional,"Required with J17; 1/4 W, 7.62 mm pitch"
-C7,100nF IN2 filter,Optional,"Recommended with J17; ceramic, 2.5 mm pitch"
-J9,Regulator IN GND OUT,Optional,"1x3 2.54 mm header: pin 1 MCU5V (IN), pin 2 GND, pin 3 EXT3V3 (OUT); verify the regulator's pin order; never insert LD1117/AMS1117/MCP1700 directly"
-C4,10uF regulator output,Optional,"Radial electrolytic, 5 mm diameter, 2.5 mm pitch, >=10 V; check the regulator's stability (ESR) requirement"
-JP3,3V3 source MCU SYS EXT,Base,"1x3 header + 1 shunt: 1-2 module regulator, 2-3 J9 regulator; always fitted"
-J10,Power breakout,Base,"1x3 2.54 mm header: MCU5V, SYS3V3, GND"
-JP5,Power LED SYS LED GPIO,Base,"1x3 header + 1 shunt: 1-2 always on, 2-3 LED_CTL (firmware controlled)"
-R1,2.2k power LED,Base,"1/4 W, 7.62 mm pitch"
-D1,Power LED,Base,"3 mm LED, 2.54 mm pitch; pin 1 cathode (flat side, short lead), pin 2 anode (long lead) toward R1"
-C1,100nF radio bypass,Base,"Ceramic, 2.5 mm pitch, beside the J2 3V3/GND pins"
-C2,100uF radio bulk,Base,"Radial electrolytic, >=10 V, 5 mm diameter, 2.5 mm pitch, beside J2; pin 1 positive"
-R2,10k RAD_CS pull-up,Base,"1/4 W, 7.62 mm pitch, below J2"
-R3,10k RAD_RST pull-up,Base,"1/4 W, 7.62 mm pitch, below J2"
-J11,Expander interrupt B,Optional,"1x2 2.54 mm header: INTB, GND"
-J12,Isolated prototype grid,Optional,"60 isolated pads, 2.54 mm grid"
-J13,Proto power,Optional,"1x3 2.54 mm header: MCU5V, SYS3V3, GND"
-TP1,Power test points,Base,"1x6 2.54 mm: GND, MCU5V, MCU3V3, EXT3V3, SYS3V3, GND"
+C1,100nF,Base,"Radio bypass, at the J2 3V3/GND pins; footprint C_Disc_D3.0mm_W1.6mm_P2.50mm"
+C2,100uF 10V,Base,"Radio bulk, beside J2; pin 1 positive; footprint CP_Radial_D5.0mm_P2.50mm"
+C3,100nF,Optional,Expander bypass at U3 pins 9/10; footprint C_Disc_D3.0mm_W1.6mm_P2.50mm
+C5,220uF 25V,Base,Input bulk after D2; pin 1 positive; footprint CP_Radial_D8.0mm_P3.50mm
+C6,100nF,Optional,IN1 filter; footprint C_Disc_D3.0mm_W1.6mm_P2.50mm
+C7,100nF,Optional,IN2 filter; footprint C_Disc_D3.0mm_W1.6mm_P2.50mm
+C8,100nF,Optional,VBAT divider filter; footprint C_Disc_D3.0mm_W1.6mm_P2.50mm
+D1,Red 3mm RA,Base,"Mandatory power LED, right-angle at the left edge; diffused high-efficiency red; pin 1 cathode; footprint LED_D3.0mm_Horizontal_O1.27mm_Z2.0mm"
+D2,1N5822,Base,"Series Schottky: reverse polarity, keeps USB VBUS off the input; pin 1 cathode; footprint D_DO-201AD_P15.24mm_Horizontal"
+F1,MF-R075,Base,"Bourns MF-R075 or equivalent 0.75 A radial PTC, soldered; footprint to confirm from its datasheet; footprint Fuse_Radial_P5.08mm_L7.5mm_W3.2mm"
+J2,7SEMI Ra-02 carrier,Base,Two 1x8 gold-flash female headers; Ai-Thinker pin numbers; IPEX corner toward the top edge; footprint Ra-02_Breakout_Socket_2x8_P2.54mm_Row25.4mm
+J3,Native left,Base,Mirrors U1 GPIO5-10/20/21 row; footprint PinHeader_1x08_P2.54mm_Vertical
+J4,Port B,Optional,footprint PinHeader_1x10_P2.54mm_Vertical
+J5,Port A,Optional,footprint PinHeader_1x10_P2.54mm_Vertical
+J6,SPI,Base,SPI breakout (no chip select); footprint PinHeader_1x05_P2.54mm_Vertical
+J8,J_PWR 5V in,Base,"JST-VH 2 side-entry, regulated 5 V only (J8 pin order); footprint JST_VH_S2P-VH_1x02_P3.96mm_Horizontal"
+J9,Regulator,Optional,IN GND OUT for a regulator module with its own input and output capacitors; verify the module pin order; footprint PinSocket_1x03_P2.54mm_Vertical
+J10,Power breakout,Base,Within budget; never relay coils; footprint PinHeader_1x03_P2.54mm_Vertical
+J11,INTB,Optional,footprint PinHeader_1x02_P2.54mm_Vertical
+J13,Proto power,Optional,footprint PinHeader_1x03_P2.54mm_Vertical
+J14,Native right,Base,Mirrors U1 5V/G/3.3/GPIO4-0 row; footprint PinHeader_1x08_P2.54mm_Vertical
+J18,DIO1,Optional,Radio DIO1 for remapping by fly-wire; footprint PinHeader_1x02_P2.54mm_Vertical
+J20,J_FIELD,Optional,JST-XH 13 side-entry; NC between signals (section 6.3); footprint JST_XH_S13B-XH-A_1x13_P2.50mm_Horizontal
+J21,J_IO,Optional,JST-XH 7 side-entry; not fitted on pump receivers; footprint JST_XH_S7B-XH-A_1x07_P2.50mm_Horizontal
+J22,J_I2C,Optional,JST-XH 4 side-entry; display; excludes the status LED and EXP_CS; footprint JST_XH_S4B-XH-A_1x04_P2.50mm_Horizontal
+J23,J_VBAT,Optional,Switched battery side; footprint PinHeader_1x02_P2.54mm_Vertical
+JP1,Signal mapping,Base,"8 rows of 1x2 on 5.08 mm pitch + 8 shunts; rows SCK, MOSI, MISO, RCS, RRST, ECS, LED, IN1; footprint JP1_2x8_P2.54mm_Row5.08mm"
+JP2,EXT PWR,Base,Remove for USB service; footprint PinHeader_1x02_P2.54mm_Vertical
+JP3,3V3 select,Base,"Exactly one shunt: 1-2 module, 2-3 J9; footprint PinHeader_1x03_P2.54mm_Vertical"
+JP5,LED mode,Base,"1-2 always on, 2-3 LED_CTL; footprint PinHeader_1x03_P2.54mm_Vertical"
+JP6,GPIO0 selector,Base,"Cross header + 1 shunt: centre GPIO0 to exactly one of DIO0, INTA, IN2, VBAT; footprint GPIO0_TSelector"
+R1,2.2k,Base,Power LED; footprint R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+R2,10k,Base,RAD_CS pull-up (radio deselected when the RCS row is open); footprint R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+R3,10k,Base,RAD_RST pull-up; footprint R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+R4,10k,Optional,EXP_CS pull-up (expander deselected); footprint R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+R5,10k,Optional,EXP_RST pull-up; footprint R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+R6,4.7k,Optional,IN1 pull-up; footprint R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+R7,1k,Optional,IN1 contact series; footprint R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+R8,220,Optional,START output series; footprint R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+R9,220,Optional,PERMIT output series; footprint R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+R10,10k,Base,START default-off pull-down; footprint R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+R11,10k,Base,PERMIT default-off pull-down; footprint R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+R12,10k,Base,GPIO2 strap pull-up (WARN off); footprint R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+R13,4.7k,Optional,IN2 pull-up; footprint R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+R14,1k,Optional,IN2 contact series; footprint R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+R15,470,Base,"SCK series, peripheral side of JP1 (partial-power limit); footprint R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+R16,470,Base,MOSI series; footprint R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+R17,470,Base,RAD_CS series; footprint R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+R18,470,Base,RAD_RST series; footprint R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+R19,470,Optional,EXP_CS series; footprint R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+R20,1k,Optional,Lid status LED anode feed; footprint R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+R21,10k,Optional,GPIO9 strap pull-up: fit only if the Super Mini lacks UR6; footprint R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+R22,10k,Base,GPIO8 strap pull-up (WFB); footprint R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+R23,220,Optional,WARN output series (active low); footprint R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+R24,1k,Optional,WFB contact series; footprint R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+R25,100,Optional,Button feed; footprint R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+R26,1k,Optional,START button series; footprint R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+R27,1k,Optional,STOP button series; footprint R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+R28,47,Optional,LED feed; footprint R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+R29,470,Optional,Pump-status LED (active low); footprint R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+R30,470,Optional,Override LED (active low); footprint R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+R31,1M,Optional,VBAT divider top; footprint R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+R32,1M,Optional,VBAT divider bottom; footprint R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+U1,ESP32-C3 Super Mini,Base,Two 1x8 gold-flash female headers; USB-C face flush with the left edge; antenna end over the keep-out; footprint ESP32-C3_SuperMini_Socket_2x8_P2.54mm_Row15.24mm
+U3,MCP23S17-E/SP,Optional,Machined-pin socket; hypothetical for the pump; footprint DIP-28_W7.62mm_Socket

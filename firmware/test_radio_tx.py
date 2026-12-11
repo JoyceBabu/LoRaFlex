@@ -74,7 +74,7 @@ class Gate(unittest.TestCase):
         self.tx = Transmitter(self.r, lambda: self.t[0], at.DutyCycle(), max_dbm=10)
 
     def test_cap_from_config(self):
-        self.assertEqual(configured_cap(), 10)          # radio_config: 0 dBd, no feed loss
+        self.assertEqual(configured_cap(), 15)          # radio_config: -5.18 dBd, no feed loss
 
     def test_routine_at_level_stop_at_cap(self):
         f = bytes(p.FRAME_LEN)

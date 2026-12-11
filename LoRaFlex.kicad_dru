@@ -6,12 +6,10 @@
 (rule "Review board edge clearance"
     (constraint edge_clearance (min 0.50mm)))
 
-# These three PTH pads have explicit routed ground tracks (U3.10 on B.Cu, J4.2 on
-# F.Cu, J2.16 on both layers) and take pour on B.Cu. Do not attach a redundant isolated F.Cu
-# pour to them; without this rule the F.Cu fill leaves J2.16 starved. Retain the
-# normal thermal policy on B.Cu and all other pads. This is a copper-fill rule,
-# not a DRC severity or exclusion.
-(rule "Back-routed ground pads - no front pour attachment"
-    (layer "F.Cu")
-    (condition "A.Type == 'Pad' && ((A.memberOfFootprint('U3') && A.Pad_Number == '10') || (A.memberOfFootprint('J2') && A.Pad_Number == '16') || (A.memberOfFootprint('J4') && A.Pad_Number == '2'))")
-    (constraint zone_connection none))
+# Rev 0.5: these four GND pads (optional parts: U3 socket pin 10, J4/J5 port headers, J9 regulator
+# socket) are connected to GND by routed tracks; the tracks leave room for only one thermal spoke from
+# the pour. One spoke plus the track is an adequate connection, so the two-spoke minimum is relaxed for
+# these pads only. Physical effect: none on connectivity; slightly less pour attachment on these pins.
+(rule "Track-connected GND pads - one pour spoke"
+    (condition "A.Type == 'Pad' && A.NetName == '/GND' && (A.memberOfFootprint('U3') || A.memberOfFootprint('J4') || A.memberOfFootprint('J5') || A.memberOfFootprint('J9'))")
+    (constraint min_resolved_spokes 1))

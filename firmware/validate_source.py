@@ -1,11 +1,11 @@
 """Independent static source checks. Native KiCad zone fill/ERC/DRC are still required.
-Run against this project's PCB as supplied; graph checks use its 0.635mm routing grid.
+Run against this project's PCB as supplied.
 """
 from collections import defaultdict
 from pathlib import Path
 import math
 from kicad_reader import load_sexpr, items, item, value, prop, net_name, pad_geometry, pad_distance, point_segment_distance
-EXPECTED_PADS = 267  # through-hole pads with a schematic pin
+EXPECTED_PADS = 276  # through-hole pads with a schematic pin
 
 ROOT = Path(__file__).resolve().parents[1]
 b = load_sexpr(ROOT/'LoRaFlex.kicad_pcb')
@@ -83,10 +83,10 @@ for ref,fp in footprints.items():
         if p[2]!='thru_hole':continue
         actual[(ref,p[1])]=net_name(p,nets)
 assert actual==expected, [(k,actual.get(k),expected.get(k)) for k in actual.keys()|expected.keys() if actual.get(k)!=expected.get(k)]
-assert len(actual)==EXPECTED_PADS and len(nc)==64, (len(actual), len(nc))
-assert {k for k,n in actual.items() if n.startswith('unconnected-(')} == {('J12',str(i)) for i in range(1,61)} | {('J2',str(i)) for i in (7,8,10,11)}
+assert len(actual)==EXPECTED_PADS and len(nc)==10, (len(actual), len(nc))  # Ra-02 DIO2-5, six J_FIELD NC positions
+assert {k for k,n in actual.items() if n.startswith('unconnected-(')} == {('J2',str(i)) for i in (7,8,10,11)} | {('J20',str(i)) for i in (2,4,6,8,10,12)}
 dnp=sum(value(x,'dnp')=='yes' for x in instances.values())
-print(f'PASS: {len(actual)} schematic pins and PCB pads agree by source inspection; 64 intentional no-connects have distinct nets; {dnp} DNP attributes and symbol associations agree.')
+print(f'PASS: {len(actual)} schematic pins and PCB pads agree by source inspection; {len(nc)} intentional no-connects have distinct nets; {dnp} DNP attributes and symbol associations agree.')
 
 # Check that every net is one connected piece of tracks, vias and pads, using exact
 # geometry (rotated pad shapes, track end points). Copper zones are not counted.
@@ -122,20 +122,20 @@ def connected(net):
 functional=sorted(n for n in set(actual.values()) if not n.startswith('unconnected-('))
 for n in functional:
     assert connected(n)==1,(n,'not one connected piece of tracks, vias and pads')
-for k in [('U3','10'),('J2','16'),('J4','2')]:
+for k in [('U3','10'),('J4','2'),('J5','2'),('J9','2')]:
     g=geometry[k]; assert actual[k]=='/GND'
-    # These pads take no F.Cu pour (LoRaFlex.kicad_dru), so an explicit routed ground track must reach them.
+    # These pads may attach to the pour with one spoke (LoRaFlex.kicad_dru), so a routed ground track must reach them.
     assert any(s[0]=='/GND' and (min(pad_distance(g,*p) for p in ((s[2],s[3]),(s[4],s[5])))<=TOL or
                point_segment_distance(g['x'],g['y'],*s[2:6])<=s[6]/2+TOL) for s in segs),(k,'no explicit ground track')
-print(f'PASS: all {len(functional)} functional nets are single connected pieces of tracks/vias/pads; the three pads excluded from F.Cu pour have explicit ground tracks. No copper-zone fill assumed.')
+print(f'PASS: all {len(functional)} functional nets are single connected pieces of tracks/vias/pads; the four one-spoke GND pads have explicit ground tracks. No copper-zone fill assumed.')
 
 # Check four mechanical footprints against their local library and preserve geometry.
 mount=load_sexpr(ROOT/'LoRaFlex.pretty/MountingHole_3.2mm_M3_Local.kicad_mod')
-for ref,xy in {'H1':(3.175,3.175),'H2':(98.425,3.175),'H3':(3.175,73.025),'H4':(98.425,73.025)}.items():
+for ref,xy in {'H1':(4.0,4.0),'H2':(106.0,4.0),'H3':(4.0,76.0),'H4':(106.0,76.0)}.items():
     fp=footprints[ref];assert fp[1]=='LoRaFlex:'+mount[1] and coords(fp,'at')==xy
     p=item(fp,'pad');q=item(mount,'pad')
     assert p[1:4]==q[1:4] and p[2]=='np_thru_hole'
     for key in ('at','size','drill','layers'):assert item(p,key)==item(q,key),(ref,key)
     assert value(p,'drill')=='3.2' and item(fp,'attr')==item(mount,'attr')
-print('PASS: H1-H4 use the matching local 3.2mm NPTH library footprint; original coordinates retained.')
+print('PASS: H1-H4 use the matching local 3.2mm NPTH library footprint; 4 mm from each corner of the 110 x 80 mm board.')
 print('LIMIT: native KiCad parsing, copper refill, ERC, DRC, and physical verification have not been replaced by these checks.')
