@@ -15,11 +15,13 @@ Initial development; no manufacturing release recorded.
 
 ### Hardware revision 0.5 (new board; Rev 0.4 harnesses, jumper settings and enclosures do not apply)
 
-- New 110 x 80 mm layout from the approved redesign proposal: all cable connectors side-entry on the bottom edge (J8 5 V, J20 J_FIELD, J21 J_IO, J22 J_I2C), LoRa carrier at the top edge, Super Mini rotated with its USB-C flush with the left edge, power LED D1 right-angle at the left edge.
-- Pump field interface: logic-level START (GPIO3), PERMIT (GPIO1) and WARN (GPIO2, active low) outputs and dry-contact IN1, IN2 and WFB (GPIO8) inputs on one 13-pin J20 with an unused position between signals; the interface box needs an opto-isolated relay module with high-level-trigger START and PERMIT channels. J15, J16 and J17 are gone.
+- New 110 x 80 mm layout from the approved redesign proposal: all cable connectors side-entry on the bottom edge (J8 5 V, J20 J_FIELD_OUT, J25 J_FIELD_IN, J21 J_IO, J22 J_I2C), LoRa carrier at the top edge, Super Mini rotated with its USB-C flush with the left edge, power LED D1 right-angle at the left edge.
+- Pump field interface: logic-level START (GPIO3), PERMIT (GPIO1) and WARN (GPIO2, active low) outputs and dry-contact IN1, IN2 and WFB (GPIO8) inputs with an unused position between signals; the interface box needs an opto-isolated relay module with high-level-trigger START and PERMIT channels. J15, J16 and J17 are gone.
+- Field interface split into J20 (JST-XH 8 side-entry, outputs: 1 START, 3 PERMIT, 5 WARN, 7 GND) and J25 (JST-XH 7 side-entry, inputs: 1 IN1, 3 IN2, 5 WFB, 7 GND) in place of one 13-pin J20, because 13-pin XH parts are hard to obtain; Rev 0.5 field harnesses change (two plugs, XHP-8 and XHP-7).
+- 100 nF capacitors (C1, C3, C6, C7, C8) now 5.0 mm lead pitch, matching the locally available parts.
 - EXP_CS moved from GPIO2 to GPIO9; 470 Ohm series resistors on the bus lines after JP1; START/PERMIT pull-downs 10 kOhm; GPIO8 strap pull-up added.
 - JP6 gains a fourth position (VBAT sense divider on J23). Handheld buttons and LEDs on J21; optional display on J22; optional receiver lid status LED on a soldered lead (J24, GPIO9).
-- F1 is a soldered MF-R075-class PTC; C4 removed (J9 takes a regulator module with its own capacitors); prototype grid J12 removed.
+- F1 is a soldered Bourns MF-R090 PTC (0.9 A hold); C4 removed (J9 takes a regulator module with its own capacitors); prototype grid J12 removed.
 - Schematic, placement, BOM and silkscreen legends are generated from `cad/design.py`; the board is routed with Freerouting.
 
 ### Hardware revision 0.4 (pin map and connectors changed; earlier jumper settings and harnesses do not apply)

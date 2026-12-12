@@ -5,7 +5,7 @@ from collections import defaultdict
 from pathlib import Path
 import math
 from kicad_reader import load_sexpr, items, item, value, prop, net_name, pad_geometry, pad_distance, point_segment_distance
-EXPECTED_PADS = 276  # through-hole pads with a schematic pin
+EXPECTED_PADS = 278  # through-hole pads with a schematic pin
 
 ROOT = Path(__file__).resolve().parents[1]
 b = load_sexpr(ROOT/'LoRaFlex.kicad_pcb')
@@ -83,8 +83,8 @@ for ref,fp in footprints.items():
         if p[2]!='thru_hole':continue
         actual[(ref,p[1])]=net_name(p,nets)
 assert actual==expected, [(k,actual.get(k),expected.get(k)) for k in actual.keys()|expected.keys() if actual.get(k)!=expected.get(k)]
-assert len(actual)==EXPECTED_PADS and len(nc)==10, (len(actual), len(nc))  # Ra-02 DIO2-5, six J_FIELD NC positions
-assert {k for k,n in actual.items() if n.startswith('unconnected-(')} == {('J2',str(i)) for i in (7,8,10,11)} | {('J20',str(i)) for i in (2,4,6,8,10,12)}
+assert len(actual)==EXPECTED_PADS and len(nc)==11, (len(actual), len(nc))  # Ra-02 DIO2-5, J20 and J25 NC positions
+assert {k for k,n in actual.items() if n.startswith('unconnected-(')} == {('J2',str(i)) for i in (7,8,10,11)} | {('J20',str(i)) for i in (2,4,6,8)} | {('J25',str(i)) for i in (2,4,6)}
 dnp=sum(value(x,'dnp')=='yes' for x in instances.values())
 print(f'PASS: {len(actual)} schematic pins and PCB pads agree by source inspection; {len(nc)} intentional no-connects have distinct nets; {dnp} DNP attributes and symbol associations agree.')
 

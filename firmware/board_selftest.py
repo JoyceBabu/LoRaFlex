@@ -94,7 +94,7 @@ def expander_test(spi, cs):
 
 def switch_test():
     p = Pin(c.PINS['IN1'], Pin.IN, Pin.PULL_UP)
-    print('Toggle REMOTE/LOCAL several times, then unplug the IN1 contact from J20 (pin 7). Test lasts 30 sec.')
+    print('Toggle REMOTE/LOCAL several times, then unplug the IN1 contact from J25 (pin 1). Test lasts 30 sec.')
     print('LOW = REMOTE permitted; HIGH = LOCAL/inhibit (including disconnected).')
     start = time.ticks_ms()
     seen = set()

@@ -2,7 +2,7 @@
 
 ## Boundaries
 
-C3 controls SX1278 and optional MCP23S17 via shared SPI and independent CS. Native pins remain accessible for hardware interfaces, ADC, PWM and interrupts; expanded GPIOs handle slow digital inputs/outputs. The jumper bank (JP1) disconnects default MCU assignments and allows manual remapping; a separate selector (JP6) gives GPIO0 to one interrupt or input source. Native IO without jumper paths serves the two applications: on the pump receiver, START, PERMIT and WARN outputs and IN1, IN2 and WFB dry-contact inputs on J20 (J_FIELD); on remotes and the handheld, START and STOP buttons and two status LEDs on J21 (J_IO). External modules handle relays, the motor starter, displays, audio, camera and battery charging.
+C3 controls SX1278 and optional MCP23S17 via shared SPI and independent CS. Native pins remain accessible for hardware interfaces, ADC, PWM and interrupts; expanded GPIOs handle slow digital inputs/outputs. The jumper bank (JP1) disconnects default MCU assignments and allows manual remapping; a separate selector (JP6) gives GPIO0 to one interrupt or input source. Native IO without jumper paths serves the two applications: on the pump receiver, START, PERMIT and WARN outputs and IN1, IN2 and WFB dry-contact inputs on J20 (J_FIELD_OUT) and J25 (J_FIELD_IN); on remotes and the handheld, START and STOP buttons and two status LEDs on J21 (J_IO). External modules handle relays, the motor starter, displays, audio, camera and battery charging.
 
 Power: external regulated 5 V (J8) -> PTC fuse -> series Schottky -> manual source link (JP2) -> MCU 5 V rail; C3 regulator or an optional regulator module on J9 -> manual 3.3 V selector (JP3) -> peripheral rail (SYS3V3), which also powers the expander whenever it is fitted. USB and external source must not be used together with the source link closed unless independently proven isolated. All logic is 3.3 V. See `docs/HARDWARE.md` for the current design.
 
@@ -10,7 +10,7 @@ Power: external regulated 5 V (J8) -> PTC fuse -> series Schottky -> manual sour
 
 | Profile | JP1 | JP6 | JP3 | JP5 | JP2 | Optional parts |
 |---|---|---|---|---|---|---|
-| Pump receiver | all except ECS | IN2 | 1-2 | 1-2 | fitted; removed for service | F1, D2, J8, J20 and its resistors and filters (R6-R9, R13, R14, R23, R24, C6, C7), optional lid status LED and lead (R20, J24); R21 only if the Super Mini lacks UR6. Not: U3, J21, J22, J9 |
+| Pump receiver | all except ECS | IN2 | 1-2 | 1-2 | fitted; removed for service | F1, D2, J8, J20 and J25 and their resistors and filters (R6-R9, R13, R14, R23, R24, C6, C7), optional lid status LED and lead (R20, J24); R21 only if the Super Mini lacks UR6. Not: U3, J21, J22, J9 |
 | Pump receiver + expander (hypothetical) | all | IN2 | 1-2 | 1-2 | same | + U3, C3, R4, R5, R19, J4, J5, J11; no lid status LED |
 | Remote (USB) | all except ECS, IN1 | open or DIO0 | 1-2 | 2-3 | not fitted | J21 with R25-R30 |
 | Battery switch (handheld) | all except ECS, IN1 | VBAT | 1-2 | 2-3 | fitted (power switch off before USB) | F1, D2, J8, J23, R31, R32, C8, J21 with R25-R30, optional J22; module UR7 removed |

@@ -1,14 +1,14 @@
 Reference,Description,Population,Notes
-C1,100nF,Base,"Radio bypass, at the J2 3V3/GND pins; footprint C_Disc_D3.0mm_W1.6mm_P2.50mm"
+C1,100nF,Base,"Radio bypass, at the J2 3V3/GND pins; footprint C_Disc_D5.0mm_W2.5mm_P5.00mm"
 C2,100uF 10V,Base,"Radio bulk, beside J2; pin 1 positive; footprint CP_Radial_D5.0mm_P2.50mm"
-C3,100nF,Optional,Expander bypass at U3 pins 9/10; footprint C_Disc_D3.0mm_W1.6mm_P2.50mm
+C3,100nF,Optional,Expander bypass at U3 pins 9/10; footprint C_Disc_D5.0mm_W2.5mm_P5.00mm
 C5,220uF 25V,Base,Input bulk after D2; pin 1 positive; footprint CP_Radial_D8.0mm_P3.50mm
-C6,100nF,Optional,IN1 filter; footprint C_Disc_D3.0mm_W1.6mm_P2.50mm
-C7,100nF,Optional,IN2 filter; footprint C_Disc_D3.0mm_W1.6mm_P2.50mm
-C8,100nF,Optional,VBAT divider filter; footprint C_Disc_D3.0mm_W1.6mm_P2.50mm
+C6,100nF,Optional,IN1 filter; footprint C_Disc_D5.0mm_W2.5mm_P5.00mm
+C7,100nF,Optional,IN2 filter; footprint C_Disc_D5.0mm_W2.5mm_P5.00mm
+C8,100nF,Optional,VBAT divider filter; footprint C_Disc_D5.0mm_W2.5mm_P5.00mm
 D1,Red 3mm RA,Base,"Mandatory power LED, right-angle at the left edge; diffused high-efficiency red; pin 1 cathode; footprint LED_D3.0mm_Horizontal_O1.27mm_Z2.0mm"
 D2,1N5822,Base,"Series Schottky: reverse polarity, keeps USB VBUS off the input; pin 1 cathode; footprint D_DO-201AD_P15.24mm_Horizontal"
-F1,MF-R075,Base,"Bourns MF-R075 or equivalent 0.75 A radial PTC, soldered; footprint to confirm from its datasheet; footprint Fuse_Radial_P5.08mm_L7.5mm_W3.2mm"
+F1,MF-R090,Base,"Bourns MF-R090 radial PTC (0.9 A hold, 1.8 A trip), soldered; footprint to confirm from its datasheet; footprint Fuse_Radial_P5.08mm_L7.5mm_W3.2mm"
 J2,7SEMI Ra-02 carrier,Base,Two 1x8 gold-flash female headers; Ai-Thinker pin numbers; IPEX corner toward the top edge; footprint Ra-02_Breakout_Socket_2x8_P2.54mm_Row25.4mm
 J3,Native left,Base,Mirrors U1 GPIO5-10/20/21 row; footprint PinHeader_1x08_P2.54mm_Vertical
 J4,Port B,Optional,footprint PinHeader_1x10_P2.54mm_Vertical
@@ -21,10 +21,11 @@ J11,INTB,Optional,footprint PinHeader_1x02_P2.54mm_Vertical
 J13,Proto power,Optional,footprint PinHeader_1x03_P2.54mm_Vertical
 J14,Native right,Base,Mirrors U1 5V/G/3.3/GPIO4-0 row; footprint PinHeader_1x08_P2.54mm_Vertical
 J18,DIO1,Optional,Radio DIO1 for remapping by fly-wire; footprint PinHeader_1x02_P2.54mm_Vertical
-J20,J_FIELD,Optional,JST-XH 13 side-entry; NC between signals (section 6.3); footprint JST_XH_S13B-XH-A_1x13_P2.50mm_Horizontal
+J20,J_FIELD_OUT,Optional,"JST-XH 8 side-entry, field outputs to the relay module; NC between signals (section 6.3); footprint JST_XH_S8B-XH-A_1x08_P2.50mm_Horizontal"
 J21,J_IO,Optional,JST-XH 7 side-entry; not fitted on pump receivers; footprint JST_XH_S7B-XH-A_1x07_P2.50mm_Horizontal
 J22,J_I2C,Optional,JST-XH 4 side-entry; display; excludes the status LED and EXP_CS; footprint JST_XH_S4B-XH-A_1x04_P2.50mm_Horizontal
 J23,J_VBAT,Optional,Switched battery side; footprint PinHeader_1x02_P2.54mm_Vertical
+J25,J_FIELD_IN,Optional,"JST-XH 7 side-entry, dry-contact field inputs; NC between signals (section 6.3); footprint JST_XH_S7B-XH-A_1x07_P2.50mm_Horizontal"
 JP1,Signal mapping,Base,"8 rows of 1x2 on 5.08 mm pitch + 8 shunts; rows SCK, MOSI, MISO, RCS, RRST, ECS, LED, IN1; footprint JP1_2x8_P2.54mm_Row5.08mm"
 JP2,EXT PWR,Base,Remove for USB service; footprint PinHeader_1x02_P2.54mm_Vertical
 JP3,3V3 select,Base,"Exactly one shunt: 1-2 module, 2-3 J9; footprint PinHeader_1x03_P2.54mm_Vertical"
@@ -64,3 +65,11 @@ R31,1M,Optional,VBAT divider top; footprint R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62m
 R32,1M,Optional,VBAT divider bottom; footprint R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
 U1,ESP32-C3 Super Mini,Base,Two 1x8 gold-flash female headers; USB-C face flush with the left edge; antenna end over the keep-out; footprint ESP32-C3_SuperMini_Socket_2x8_P2.54mm_Row15.24mm
 U3,MCP23S17-E/SP,Optional,Machined-pin socket; hypothetical for the pump; footprint DIP-28_W7.62mm_Socket
+SH1,2.54 mm shunt x12,Base,"Accessory, not on the PCB; Gold-flash 2.54 mm shunts: JP1 rows per profile (up to 8), one each on JP2, JP3, JP5 and JP6"
+J8_P,JST VHR-2N + 2x SVH-21T-P1.1,Base,"Accessory, not on the PCB; Mating plug for J8; 18-22 AWG crimp contacts"
+J20_P,JST XHP-8 + 4x SXH-001T-P0.6,Optional,"Accessory, not on the PCB; Mating plug for J20 (outputs); contacts for pins 1, 3, 5, 7 only, 22-28 AWG"
+J25_P,JST XHP-7 + 4x SXH-001T-P0.6,Optional,"Accessory, not on the PCB; Mating plug for J25 (inputs); contacts for pins 1, 3, 5, 7 only, 22-28 AWG"
+J21_P,JST XHP-7 + 7x SXH-001T-P0.6,Optional,"Accessory, not on the PCB; Mating plug for J21; 22-28 AWG crimp contacts"
+J22_P,JST XHP-4 + 4x SXH-001T-P0.6,Optional,"Accessory, not on the PCB; Mating plug for J22; 22-28 AWG crimp contacts"
+ANT1,"433 MHz antenna, SMA male",Base,"Accessory, not on the PCB; BAT Wireless BW433JWX108-7KJ (datasheet/Antenna.pdf) or equal; a different antenna needs its gain in firmware/radio_config.py"
+ANT1_C,IPEX1 to SMA female pigtail,Base,"Accessory, not on the PCB; Radio carrier IPEX to the antenna; true SMA, not RP-SMA; bulkhead thread for an enclosure wall; receiver 5 cm, handheld 15 cm"

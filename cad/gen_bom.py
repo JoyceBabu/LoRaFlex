@@ -1,6 +1,7 @@
 """Generate BOM.csv from cad/design.py (Reference, Description, Population, Notes). Usage: python3 cad/gen_bom.py
 
-Bare pads and holes (test points, mounting and tie holes, the lid-lead pads) are not BOM lines. Population is
+Bare pads and holes (test points, mounting and tie holes, the lid-lead pads) are not BOM lines. Off-board
+accessories (shunts, mating plugs, antenna and pigtail) come from design.ACCESSORIES and follow the board parts. Population is
 Base (every board) or Optional (per profile, see docs/ARCHITECTURE.md). Footprint names come from the design.
 """
 import csv
@@ -26,6 +27,8 @@ for p in sorted(d.PARTS, key=lambda p: natural(p['ref'])):
     fp = p['fp'].split(':', 1)[1]
     notes = '; '.join(x for x in (p['desc'], 'footprint ' + fp) if x)
     rows.append([p['ref'], p['value'], p['pop'], notes])
+for ref, value, pop, notes in d.ACCESSORIES:   # off-board items, after the board parts
+    rows.append([ref, value, pop, 'Accessory, not on the PCB; ' + notes])
 with (ROOT / 'BOM.csv').open('w', newline='') as f:
     w = csv.writer(f, lineterminator='\n')
     w.writerow(['Reference', 'Description', 'Population', 'Notes'])

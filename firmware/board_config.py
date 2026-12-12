@@ -11,7 +11,7 @@ PINS = {
 # None leaves the selector open (radio polled). Pump profile: 'IN2'. Battery switch: 'VBAT_SENSE'.
 GPIO0_SOURCE = None
 # Native IO, no jumper path: 10 kOhm default-off pull-downs. Pump receiver: START pulse and PERMIT on
-# J20 (J_FIELD) through 220 Ohm; remote/handheld: START and STOP buttons on J21 (J_IO) through 1 kOhm.
+# J20 (J_FIELD_OUT) through 220 Ohm; remote/handheld: START and STOP buttons on J21 (J_IO) through 1 kOhm.
 # The diagnostics never drive these pins.
 IO1_GPIO = 3   # START (output on the pump receiver, button on the handheld)
 IO2_GPIO = 1   # PERMIT (output on the pump receiver), STOP button on the handheld
@@ -20,7 +20,7 @@ WFB_GPIO = 8   # warning feedback input, low = sounder current (10 kOhm strap pu
 SPI_ID = 1
 SPI_HZ = 100_000
 EXPANDER_PRESENT = False  # Enable only if U3 is fitted (powered from SYS3V3) and the ECS row is fitted.
-IN1_PRESENT = False  # Override sense: J20, R6, R7 (C6 optional) and the IN1 row fitted.
+IN1_PRESENT = False  # Override sense: J25 (pin 1), R6, R7 (C6 optional) and the IN1 row fitted.
 LED_CONTROL_PRESENT = False  # LED_CTL row fitted AND JP5 centre-to-LED_CTL.
 # Receiver lid status LED on GPIO9, active low (J24 lead, R20). GPIO9 is also EXP_CS and the J22 SCL line:
 # never enable the status LED together with the expander.

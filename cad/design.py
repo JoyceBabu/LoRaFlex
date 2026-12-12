@@ -10,7 +10,7 @@ REV = '0.5'
 TITLE = 'LoRaFlex'
 
 R_FP = 'LoRaFlex:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal'
-C_FP = 'LoRaFlex:C_Disc_D3.0mm_W1.6mm_P2.50mm'
+C_FP = 'LoRaFlex:C_Disc_D5.0mm_W2.5mm_P5.00mm'
 CP5_FP = 'LoRaFlex:CP_Radial_D5.0mm_P2.50mm'
 TP_FP = 'LoRaFlex:TestPoint_THTPad_D2.0mm_Drill1.0mm'
 
@@ -111,8 +111,8 @@ part('J11', 'INTB', hdr(2), {1: 'EXP_INTB', 2: 'GND'}, '', 'Optional')
 # ---- Power ----------------------------------------------------------------------------------------------
 part('J8', 'J_PWR 5V in', 'LoRaFlex:JST_VH_S2P-VH_1x02_P3.96mm_Horizontal', {1: 'EXT5V', 2: 'GND'},
      'JST-VH 2 side-entry, regulated 5 V only (J8 pin order)')
-part('F1', 'MF-R075', 'LoRaFlex:Fuse_Radial_P5.08mm_L7.5mm_W3.2mm', {1: 'EXT5V', 2: 'FUSED5V'},
-     'Bourns MF-R075 or equivalent 0.75 A radial PTC, soldered; footprint to confirm from its datasheet')
+part('F1', 'MF-R090', 'LoRaFlex:Fuse_Radial_P5.08mm_L7.5mm_W3.2mm', {1: 'EXT5V', 2: 'FUSED5V'},
+     'Bourns MF-R090 radial PTC (0.9 A hold, 1.8 A trip), soldered; footprint to confirm from its datasheet')
 part('D2', '1N5822', 'LoRaFlex:D_DO-201AD_P15.24mm_Horizontal', {1: 'PROT5V', 2: 'FUSED5V'},
      'Series Schottky: reverse polarity, keeps USB VBUS off the input; pin 1 cathode', names={'1': 'K', '2': 'A'})
 part('C5', '220uF 25V', 'LoRaFlex:CP_Radial_D8.0mm_P3.50mm', {1: 'PROT5V', 2: 'GND'},
@@ -155,10 +155,16 @@ R('R14', '1k', 'IN2', 'IN2_C', 'IN2 contact series', 'Optional')
 R('R13', '4.7k', 'MCU3V3', 'IN2', 'IN2 pull-up', 'Optional')
 C('C7', '100nF', 'IN2', 'GND', 'IN2 filter', 'Optional')
 R('R24', '1k', 'GPIO8', 'WFB_C', 'WFB contact series', 'Optional')
-part('J20', 'J_FIELD', 'LoRaFlex:JST_XH_S13B-XH-A_1x13_P2.50mm_Horizontal',
-     seq(['START', None, 'PERMIT', None, 'WARN', None, 'IN1_C', None, 'IN2_C', None, 'WFB_C', None, 'GND']),
-     'JST-XH 13 side-entry; NC between signals (section 6.3)', 'Optional',
-     names=seq(['START', 'NC', 'PERMIT', 'NC', 'WARN', 'NC', 'IN1', 'NC', 'IN2', 'NC', 'WFB', 'NC', 'GND']))
+# Outputs on the 8-pin, inputs on the 7-pin: XH shrouds are not size-keyed, and only a smaller plug can be forced
+# into a larger header, so the relay-module plug can never land on the input pull-ups (DECISIONS 2026-12-12).
+part('J20', 'J_FIELD_OUT', 'LoRaFlex:JST_XH_S8B-XH-A_1x08_P2.50mm_Horizontal',
+     seq(['START', None, 'PERMIT', None, 'WARN', None, 'GND', None]),
+     'JST-XH 8 side-entry, field outputs to the relay module; NC between signals (section 6.3)', 'Optional',
+     names=seq(['START', 'NC', 'PERMIT', 'NC', 'WARN', 'NC', 'GND', 'NC']))
+part('J25', 'J_FIELD_IN', 'LoRaFlex:JST_XH_S7B-XH-A_1x07_P2.50mm_Horizontal',
+     seq(['IN1_C', None, 'IN2_C', None, 'WFB_C', None, 'GND']),
+     'JST-XH 7 side-entry, dry-contact field inputs; NC between signals (section 6.3)', 'Optional',
+     names=seq(['IN1', 'NC', 'IN2', 'NC', 'WFB', 'NC', 'GND']))
 for n in ('START', 'PERMIT', 'WARN', 'WFB_C', 'IN1_C', 'IN2_C'):
     TP('TP_' + n.replace('_C', ''), n, 'Field signal')
 TP('TP_FIELD_GND', 'GND', '')
@@ -199,6 +205,26 @@ for i in (1, 2):
 NON_BOM = ('TestPoint', 'MountingHole', 'TieHole', 'SolderWire')   # bare pads and holes: no BOM line
 for _p in PARTS:
     _p['bom'] = not any(k in _p['fp'] for k in NON_BOM)
+
+# ---- Off-board accessories (BOM lines only: no footprint, symbol or net) -----------------------------------------------------
+# (ref, value, population, notes). The ref names the board part the accessory mates with.
+ACCESSORIES = [
+    ('SH1', '2.54 mm shunt x12', 'Base',
+     'Gold-flash 2.54 mm shunts: JP1 rows per profile (up to 8), one each on JP2, JP3, JP5 and JP6'),
+    ('J8_P', 'JST VHR-2N + 2x SVH-21T-P1.1', 'Base', 'Mating plug for J8; 18-22 AWG crimp contacts'),
+    ('J20_P', 'JST XHP-8 + 4x SXH-001T-P0.6', 'Optional',
+     'Mating plug for J20 (outputs); contacts for pins 1, 3, 5, 7 only, 22-28 AWG'),
+    ('J25_P', 'JST XHP-7 + 4x SXH-001T-P0.6', 'Optional',
+     'Mating plug for J25 (inputs); contacts for pins 1, 3, 5, 7 only, 22-28 AWG'),
+    ('J21_P', 'JST XHP-7 + 7x SXH-001T-P0.6', 'Optional', 'Mating plug for J21; 22-28 AWG crimp contacts'),
+    ('J22_P', 'JST XHP-4 + 4x SXH-001T-P0.6', 'Optional', 'Mating plug for J22; 22-28 AWG crimp contacts'),
+    ('ANT1', '433 MHz antenna, SMA male', 'Base',
+     'BAT Wireless BW433JWX108-7KJ (datasheet/Antenna.pdf) or equal; a different antenna needs its gain in '
+     'firmware/radio_config.py'),
+    ('ANT1_C', 'IPEX1 to SMA female pigtail', 'Base',
+     'Radio carrier IPEX to the antenna; true SMA, not RP-SMA; bulkhead thread for an enclosure wall; '
+     'receiver 5 cm, handheld 15 cm'),
+]
 
 
 def nets():

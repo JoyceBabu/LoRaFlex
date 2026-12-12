@@ -53,8 +53,10 @@ seq('R12', ['GPIO2', 'MCU3V3']); seq('R22', ['MCU3V3', 'GPIO8'])
 assert (c.IO1_GPIO, c.IO2_GPIO, c.WARN_GPIO, c.WFB_GPIO) == (3, 1, 2, 8)
 assert not any(k[0] == 'JP1' and v in ('GPIO3', 'GPIO1', 'GPIO2', 'GPIO8') for k, v in actual.items()), \
     'native IO GPIO on the jumper bank'
-# Field interface J20 (J_FIELD): logic outputs and dry-contact inputs, NC between every signal (proposal 6.3).
-seq('J20', ['START', '', 'PERMIT', '', 'WARN', '', 'IN1_C', '', 'IN2_C', '', 'WFB_C', '', 'GND'])
+# Field interface, NC between every signal (proposal 6.3): logic outputs on the 8-pin J20 (J_FIELD_OUT) and
+# dry-contact inputs on the 7-pin J25 (J_FIELD_IN); outputs on the larger header (DECISIONS 2026-12-12).
+seq('J20', ['START', '', 'PERMIT', '', 'WARN', '', 'GND', ''])
+seq('J25', ['IN1_C', '', 'IN2_C', '', 'WFB_C', '', 'GND'])
 seq('R8', ['GPIO3', 'START']); seq('R9', ['GPIO1', 'PERMIT']); seq('R23', ['GPIO2', 'WARN'])
 seq('R6', ['MCU3V3', 'IN1']); seq('R7', ['IN1', 'IN1_C']); seq('C6', ['IN1', 'GND'])
 seq('R13', ['MCU3V3', 'IN2']); seq('R14', ['IN2', 'IN2_C']); seq('C7', ['IN2', 'GND'])
@@ -84,5 +86,5 @@ active = [x for x in c.PINS.values() if x is not None] + ([0] if c.GPIO0_SOURCE 
 native = [c.IO1_GPIO, c.IO2_GPIO, c.WARN_GPIO, c.WFB_GPIO]
 assert len(active) == len(set(active)) and not set(native) & set(active)
 print(f'PASS: {len(actual)} PCB pads match PIN_MAP.csv; module pinouts, 8 jumper rows with bus series resistors, '
-      'GPIO0 selector, native IO, J_FIELD, J_IO, J_I2C, status lead and power chain match the Rev 0.5 mapping.')
+      'GPIO0 selector, native IO, J_FIELD_OUT/IN, J_IO, J_I2C, status lead and power chain match the Rev 0.5 mapping.')
 print('PASS: default profile has no duplicate GPIO allocation. Actual shunts and physical modules NOT verified.')

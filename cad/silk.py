@@ -18,7 +18,7 @@ NS = uuid.UUID('0b4c7c52-6f0b-4d4e-9a39-6a3f2b9d5e11')
 LABELS = [
     ('LoRaFlex Rev ' + d.REV, 84.0, 42.0, 1.5),
     ('5 V ONLY - NO MAINS OR MOTOR CURRENT', 86.0, 46.0, 0.8),
-    ('J20: 3.3 V LOGIC AND DRY CONTACTS', 86.0, 47.6, 0.8),
+    ('J20 J25: 3.3 V LOGIC AND DRY CONTACTS', 86.0, 47.6, 0.8),
     ('C3 ANT KEEP-OUT', 22.55, 35.0, 0.8),
     ('< USB', 4.6, 35.0, 1.0),                     # U1 orientation: USB-C end at the left board edge
     ('IO0 SEL', 62.0, 30.2, 0.8), ('L DIO0 R INTA', 62.0, 31.4, 0.8), ('D IN2 U VBAT', 62.0, 32.6, 0.8),
@@ -33,7 +33,8 @@ for i, name in enumerate(['SCK', 'MOSI', 'MISO', 'RCS', 'RRST', 'ECS', 'LED']): 
     LABELS.append((name, 41.27, 26.0 + 5.08 * i + 2.54, 0.8))
 LABELS.append(('IN1', 41.27, 63.9, 0.8))           # last JP1 row, just above the J21 pin legend
 # connector pin legends, above the side-entry headers (pin 1 at the footprint origin, pins along +x)
-for x0, pitch, names in ((69.0, 2.5, ['ST', '', 'PM', '', 'WN', '', 'I1', '', 'I2', '', 'FB', '', 'G']),
+for x0, pitch, names in ((59.0, 2.5, ['ST', '', 'PM', '', 'WN', '', 'G', '']),     # J20 field outputs
+                         (84.0, 2.5, ['I1', '', 'I2', '', 'FB', '', 'G']),         # J25 field inputs
                          (37.5, 2.5, ['G', 'B+', 'ST', 'SP', 'L+', 'PS', 'OV']),
                          (23.5, 2.5, ['G', '3V', 'SC', 'SD'])):
     for k, n in enumerate(names):
