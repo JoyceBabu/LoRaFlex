@@ -4,15 +4,6 @@ This file records significant release-level changes to LoRaFlex. Git retains the
 
 ## Unreleased
 
-Initial development; no manufacturing release recorded.
-
-### Firmware
-
-- Adaptive transmit-power policy with a reference controller: start at 2 dBm, reach the legal e.r.p. cap within 30 s while the peer does not answer, step back down when margin allows, STOP always at the cap.
-- Antenna gain set for the BAT Wireless BW433JWX108-7KJ whip (−5.18 dBd): the legal transmit cap rises from 10 to 15 dBm conducted, within 10 mW e.r.p. Units with a different antenna need their own gain before use.
-- Radio code for MicroPython: polled SX1278 driver with per-frame power, protocol 1.0 link (encrypted, authenticated, versioned; units of different major versions refuse to interoperate; requests and replies carry RSSI, SNR and unanswered counts), and a one-hour 10 % duty-cycle budget. Not compatible with the earlier bench firmware; existing pairings are reused.
-- Breadboard pump/switch bench firmware ported to the radio code with adaptive transmit power; firmware run limit 29 minutes.
-
 ### Hardware revision 0.5 (new board; Rev 0.4 harnesses, jumper settings and enclosures do not apply)
 
 - New 110 x 80 mm layout from the approved redesign proposal: all cable connectors side-entry on the bottom edge (J8 5 V, J20 J_FIELD_OUT, J25 J_FIELD_IN, J21 J_IO, J22 J_I2C), LoRa carrier at the top edge, Super Mini rotated with its USB-C flush with the left edge, power LED D1 right-angle at the left edge.
@@ -23,6 +14,17 @@ Initial development; no manufacturing release recorded.
 - JP6 gains a fourth position (VBAT sense divider on J23). Handheld buttons and LEDs on J21; optional display on J22; optional receiver lid status LED on a soldered lead (J24, GPIO9).
 - F1 is a soldered Bourns MF-R090 PTC (0.9 A hold); C4 removed (J9 takes a regulator module with its own capacitors); prototype grid J12 removed.
 - Schematic, placement, BOM and silkscreen legends are generated from `cad/design.py`; the board is routed with Freerouting.
+
+## v0.4
+
+Initial development; no manufacturing release recorded.
+
+### Firmware
+
+- Adaptive transmit-power policy with a reference controller: start at 2 dBm, reach the legal e.r.p. cap within 30 s while the peer does not answer, step back down when margin allows, STOP always at the cap.
+- Antenna gain set for the BAT Wireless BW433JWX108-7KJ whip (−5.18 dBd): the legal transmit cap rises from 10 to 15 dBm conducted, within 10 mW e.r.p. Units with a different antenna need their own gain before use.
+- Radio code for MicroPython: polled SX1278 driver with per-frame power, protocol 1.0 link (encrypted, authenticated, versioned; units of different major versions refuse to interoperate; requests and replies carry RSSI, SNR and unanswered counts), and a one-hour 10 % duty-cycle budget. Not compatible with the earlier bench firmware; existing pairings are reused.
+- Breadboard pump/switch bench firmware ported to the radio code with adaptive transmit power; firmware run limit 29 minutes.
 
 ### Hardware revision 0.4 (pin map and connectors changed; earlier jumper settings and harnesses do not apply)
 
