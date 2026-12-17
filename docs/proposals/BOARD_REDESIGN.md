@@ -384,6 +384,8 @@ One JST-XH 13-pin side-entry connector (S13B-XH-A). Empty cavities in the plug a
 
 ## 8. Portable rechargeable switch
 
+> Superseded for the power chain: the handheld uses three replaceable AA cells and no charger (`docs/DECISIONS.md`, 2026-12-16). Sections 8.2–8.4 still apply.
+
 ### 8.1 Power chain (external to the PCB)
 
 ```

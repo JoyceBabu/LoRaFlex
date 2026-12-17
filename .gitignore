@@ -13,3 +13,8 @@ __pycache__/
 firmware.old/
 imgs/
 hardware/
+
+# Site-specific installation notes (local only, not public)
+/docs/PUMP_STARTER.md
+# Vendor datasheets: copyright, local only; link to the vendor copies instead
+/datasheet/

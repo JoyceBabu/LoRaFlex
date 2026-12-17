@@ -219,7 +219,7 @@ ACCESSORIES = [
     ('J21_P', 'JST XHP-7 + 7x SXH-001T-P0.6', 'Optional', 'Mating plug for J21; 22-28 AWG crimp contacts'),
     ('J22_P', 'JST XHP-4 + 4x SXH-001T-P0.6', 'Optional', 'Mating plug for J22; 22-28 AWG crimp contacts'),
     ('ANT1', '433 MHz antenna, SMA male', 'Base',
-     'BAT Wireless BW433JWX108-7KJ (datasheet/Antenna.pdf) or equal; a different antenna needs its gain in '
+     'BAT Wireless BW433JWX108-7KJ (datasheet https://datasheet.lcsc.com/datasheet/pdf/a31eb25bd562599e63ee1b58f66a36a6.pdf) or equal; a different antenna needs its gain in '
      'firmware/radio_config.py'),
     ('ANT1_C', 'IPEX1 to SMA female pigtail', 'Base',
      'Radio carrier IPEX to the antenna; true SMA, not RP-SMA; bulkhead thread for an enclosure wall; '

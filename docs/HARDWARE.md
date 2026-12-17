@@ -36,3 +36,11 @@ Reference: two layers, 110 x 80 mm, connectors on the bottom edge (side-entry), 
 Ground pours: 0.20 mm clearance, 0.20 mm minimum width, thermal reliefs (0.5 mm gap and spokes), islands removed, one stitching via beside J10 pin 3. `LoRaFlex.kicad_dru` allows one thermal spoke on four track-connected GND pads of optional parts (U3.10, J4.2, J5.2, J9.2); reverify after routing changes and do not simply suppress starved thermals. U1/J2 sockets, connectors, jumpers and passives are passive in the schematic, so ERC cannot see conflicts made through jumper links, and clean ERC does not verify component ratings.
 
 Silkscreen legends: JP1 row names below each row; JP6 `IO0 SEL` with L/R/D/U positions; `5V EN` (JP2), `MCU SYS EXT` (JP3), `IN G OUT` (J9), `ON | CTL` (JP5), `LID LED` (J24), `< USB` (U1 orientation), `5V` at J8 pin 1; pin legends above J20 (ST, PM, WN, G), J25 (I1, I2, FB, G), J21 (G, B+, ST, SP, L+, PS, OV) and J22 (G, 3V, SC, SD); the low-voltage warning. D1 and D2: pad 1 is the cathode (band, flat side, square pad; K on D2).
+
+## Datasheets
+
+Vendor datasheets are copyright and are not stored in the repository; use the vendor copies. A local `datasheet/` folder is ignored by Git.
+
+- ESP32-C3 (chip on the Super Mini): <https://documentation.espressif.com/esp32-c3_datasheet_en.pdf>
+- 7SEMI Ra-02 (SX1278) carrier: <https://evelta.com/content/datasheets/004-7Semi-LoRa-ra-02.pdf>
+- BAT Wireless BW433JWX108-7KJ antenna: <https://datasheet.lcsc.com/datasheet/pdf/a31eb25bd562599e63ee1b58f66a36a6.pdf>
